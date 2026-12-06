@@ -147,3 +147,111 @@ captured_utc,commence_time,minutes_to_kickoff,event_id,away_team,home_team,book,
 2026-12-04T01:10:00Z,2026-12-04T01:15:00Z,5.0,06e52a676b516186989e3b181a37c8a7,Kansas City Chiefs,Los Angeles Rams,betmgm,player_rush_yds,Emmett Johnson,Under,21.5,-110,2026-12-04T01:08:22Z
 2026-12-04T01:10:00Z,2026-12-04T01:15:00Z,5.0,06e52a676b516186989e3b181a37c8a7,Kansas City Chiefs,Los Angeles Rams,betmgm,player_rush_yds,Kenneth Walker III,Over,59.5,-135,2026-12-04T01:08:22Z
 2026-12-04T01:10:00Z,2026-12-04T01:15:00Z,5.0,06e52a676b516186989e3b181a37c8a7,Kansas City Chiefs,Los Angeles Rams,betmgm,player_rush_yds,Kenneth Walker III,Under,59.5,100,2026-12-04T01:08:22Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,draftkings,player_pass_yds,Jordan Love,Over,265.5,-112,2026-12-06T17:54:16Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,draftkings,player_pass_yds,Jordan Love,Under,265.5,-112,2026-12-06T17:54:16Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,draftkings,player_pass_yds,Spencer Rattler,Over,203.5,-111,2026-12-06T17:54:16Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,draftkings,player_pass_yds,Spencer Rattler,Under,203.5,-113,2026-12-06T17:54:16Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,draftkings,player_reception_yds,Christian Watson,Over,74.5,-114,2026-12-06T17:54:16Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,draftkings,player_reception_yds,Christian Watson,Under,74.5,-110,2026-12-06T17:54:16Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,draftkings,player_reception_yds,Matthew Golden,Over,71.5,-111,2026-12-06T17:54:16Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,draftkings,player_reception_yds,Matthew Golden,Under,71.5,-113,2026-12-06T17:54:16Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,draftkings,player_reception_yds,Chris Olave,Over,62.5,-110,2026-12-06T17:54:16Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,draftkings,player_reception_yds,Chris Olave,Under,62.5,-114,2026-12-06T17:54:16Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,draftkings,player_reception_yds,Jordyn Tyson,Over,40.5,-111,2026-12-06T17:54:16Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,draftkings,player_reception_yds,Jordyn Tyson,Under,40.5,-113,2026-12-06T17:54:16Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,draftkings,player_reception_yds,Tucker Kraft,Over,36.5,-113,2026-12-06T17:54:16Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,draftkings,player_reception_yds,Tucker Kraft,Under,36.5,-111,2026-12-06T17:54:16Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,draftkings,player_reception_yds,Devaughn Vele,Over,25.5,-115,2026-12-06T17:54:16Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,draftkings,player_reception_yds,Devaughn Vele,Under,25.5,-109,2026-12-06T17:54:16Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,draftkings,player_reception_yds,Savion Williams,Over,22.5,-113,2026-12-06T17:54:16Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,draftkings,player_reception_yds,Savion Williams,Under,22.5,-111,2026-12-06T17:54:16Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,draftkings,player_reception_yds,Juwan Johnson,Over,20.5,-116,2026-12-06T17:54:16Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,draftkings,player_reception_yds,Juwan Johnson,Under,20.5,-108,2026-12-06T17:54:16Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,draftkings,player_reception_yds,Josh Jacobs,Over,13.5,-109,2026-12-06T17:54:16Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,draftkings,player_reception_yds,Josh Jacobs,Under,13.5,-115,2026-12-06T17:54:16Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,draftkings,player_reception_yds,Travis Etienne Jr.,Over,10.5,-107,2026-12-06T17:54:16Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,draftkings,player_reception_yds,Travis Etienne Jr.,Under,10.5,-117,2026-12-06T17:54:16Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,draftkings,player_reception_yds,Noah Fant,Over,6.5,-113,2026-12-06T17:54:16Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,draftkings,player_reception_yds,Noah Fant,Under,6.5,-111,2026-12-06T17:54:16Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,draftkings,player_rush_yds,Josh Jacobs,Over,59.5,-111,2026-12-06T17:54:16Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,draftkings,player_rush_yds,Josh Jacobs,Under,59.5,-113,2026-12-06T17:54:16Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,draftkings,player_rush_yds,Travis Etienne Jr.,Over,46.5,-112,2026-12-06T17:54:16Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,draftkings,player_rush_yds,Travis Etienne Jr.,Under,46.5,-112,2026-12-06T17:54:16Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,draftkings,player_rush_yds,Audric Estime,Over,18.5,-111,2026-12-06T17:54:16Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,draftkings,player_rush_yds,Audric Estime,Under,18.5,-113,2026-12-06T17:54:16Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,draftkings,player_rush_yds,Spencer Rattler,Over,15.5,-116,2026-12-06T17:54:16Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,draftkings,player_rush_yds,Spencer Rattler,Under,15.5,-108,2026-12-06T17:54:16Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,draftkings,player_rush_yds,Kaleb Johnson,Over,12.5,-110,2026-12-06T17:54:16Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,draftkings,player_rush_yds,Kaleb Johnson,Under,12.5,-114,2026-12-06T17:54:16Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,draftkings,player_rush_yds,Savion Williams,Over,4.5,-106,2026-12-06T17:54:16Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,draftkings,player_rush_yds,Savion Williams,Under,4.5,-119,2026-12-06T17:54:16Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,draftkings,player_rush_yds,Jordan Love,Over,2.5,-104,2026-12-06T17:54:16Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,draftkings,player_rush_yds,Jordan Love,Under,2.5,-121,2026-12-06T17:54:16Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,fanduel,player_pass_yds,Spencer Rattler,Over,205.5,-113,2026-12-06T17:54:55Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,fanduel,player_pass_yds,Spencer Rattler,Under,205.5,-113,2026-12-06T17:54:55Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,fanduel,player_pass_yds,Jordan Love,Over,262.5,-113,2026-12-06T17:54:55Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,fanduel,player_pass_yds,Jordan Love,Under,262.5,-113,2026-12-06T17:54:55Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,fanduel,player_reception_yds,Tucker Kraft,Over,34.5,-113,2026-12-06T17:54:55Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,fanduel,player_reception_yds,Tucker Kraft,Under,34.5,-113,2026-12-06T17:54:55Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,fanduel,player_reception_yds,Matthew Golden,Over,71.5,-113,2026-12-06T17:54:55Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,fanduel,player_reception_yds,Matthew Golden,Under,71.5,-113,2026-12-06T17:54:55Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,fanduel,player_reception_yds,Josh Jacobs,Over,12.5,-113,2026-12-06T17:54:55Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,fanduel,player_reception_yds,Josh Jacobs,Under,12.5,-113,2026-12-06T17:54:55Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,fanduel,player_reception_yds,Christian Watson,Over,70.5,-113,2026-12-06T17:54:55Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,fanduel,player_reception_yds,Christian Watson,Under,70.5,-113,2026-12-06T17:54:55Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,fanduel,player_reception_yds,Travis Etienne Jr.,Over,10.5,-113,2026-12-06T17:54:55Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,fanduel,player_reception_yds,Travis Etienne Jr.,Under,10.5,-113,2026-12-06T17:54:55Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,fanduel,player_reception_yds,Noah Fant,Over,6.5,-120,2026-12-06T17:54:55Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,fanduel,player_reception_yds,Noah Fant,Under,6.5,-106,2026-12-06T17:54:55Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,fanduel,player_reception_yds,Juwan Johnson,Over,18.5,-113,2026-12-06T17:54:55Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,fanduel,player_reception_yds,Juwan Johnson,Under,18.5,-113,2026-12-06T17:54:55Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,fanduel,player_reception_yds,Savion Williams,Over,20.5,-113,2026-12-06T17:54:55Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,fanduel,player_reception_yds,Savion Williams,Under,20.5,-113,2026-12-06T17:54:55Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,fanduel,player_reception_yds,Devaughn Vele,Over,23.5,-113,2026-12-06T17:54:55Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,fanduel,player_reception_yds,Devaughn Vele,Under,23.5,-113,2026-12-06T17:54:55Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,fanduel,player_reception_yds,Jordyn Tyson,Over,40.5,-113,2026-12-06T17:54:55Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,fanduel,player_reception_yds,Jordyn Tyson,Under,40.5,-113,2026-12-06T17:54:55Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,fanduel,player_reception_yds,Chris Olave,Over,64.5,-113,2026-12-06T17:54:55Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,fanduel,player_reception_yds,Chris Olave,Under,64.5,-113,2026-12-06T17:54:55Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,fanduel,player_rush_yds,Kaleb Johnson,Over,11.5,-113,2026-12-06T17:54:55Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,fanduel,player_rush_yds,Kaleb Johnson,Under,11.5,-113,2026-12-06T17:54:55Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,fanduel,player_rush_yds,Spencer Rattler,Over,16.5,-113,2026-12-06T17:54:55Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,fanduel,player_rush_yds,Spencer Rattler,Under,16.5,-113,2026-12-06T17:54:55Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,fanduel,player_rush_yds,Audric Estime,Over,17.5,-113,2026-12-06T17:54:55Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,fanduel,player_rush_yds,Audric Estime,Under,17.5,-113,2026-12-06T17:54:55Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,fanduel,player_rush_yds,Josh Jacobs,Over,56.5,-113,2026-12-06T17:54:55Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,fanduel,player_rush_yds,Josh Jacobs,Under,56.5,-113,2026-12-06T17:54:55Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,fanduel,player_rush_yds,Travis Etienne Jr.,Over,46.5,-113,2026-12-06T17:54:55Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,fanduel,player_rush_yds,Travis Etienne Jr.,Under,46.5,-113,2026-12-06T17:54:55Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,fanduel,player_rush_yds,Jordan Love,Over,2.5,-106,2026-12-06T17:54:55Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,fanduel,player_rush_yds,Jordan Love,Under,2.5,-120,2026-12-06T17:54:55Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,betmgm,player_pass_yds,Jordan Love,Over,262.5,-115,2026-12-06T17:54:45Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,betmgm,player_pass_yds,Jordan Love,Under,262.5,-115,2026-12-06T17:54:45Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,betmgm,player_pass_yds,Spencer Rattler,Over,207.5,100,2026-12-06T17:54:45Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,betmgm,player_pass_yds,Spencer Rattler,Under,207.5,-135,2026-12-06T17:54:45Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,betmgm,player_reception_yds,Travis Etienne Jr.,Over,10.5,-120,2026-12-06T17:54:45Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,betmgm,player_reception_yds,Travis Etienne Jr.,Under,10.5,-110,2026-12-06T17:54:45Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,betmgm,player_reception_yds,Chris Olave,Over,64.5,-115,2026-12-06T17:54:45Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,betmgm,player_reception_yds,Chris Olave,Under,64.5,-115,2026-12-06T17:54:45Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,betmgm,player_reception_yds,Devaughn Vele,Over,25.5,-111,2026-12-06T17:54:45Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,betmgm,player_reception_yds,Devaughn Vele,Under,25.5,-120,2026-12-06T17:54:45Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,betmgm,player_reception_yds,Christian Watson,Over,71.5,-115,2026-12-06T17:54:45Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,betmgm,player_reception_yds,Christian Watson,Under,71.5,-115,2026-12-06T17:54:45Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,betmgm,player_reception_yds,Savion Williams,Over,19.5,-111,2026-12-06T17:54:45Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,betmgm,player_reception_yds,Savion Williams,Under,19.5,-118,2026-12-06T17:54:45Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,betmgm,player_reception_yds,Juwan Johnson,Over,18.5,-120,2026-12-06T17:54:45Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,betmgm,player_reception_yds,Juwan Johnson,Under,18.5,-111,2026-12-06T17:54:45Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,betmgm,player_reception_yds,Jordyn Tyson,Over,38.5,-115,2026-12-06T17:54:45Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,betmgm,player_reception_yds,Jordyn Tyson,Under,38.5,-115,2026-12-06T17:54:45Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,betmgm,player_reception_yds,Tucker Kraft,Over,35.5,-111,2026-12-06T17:54:45Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,betmgm,player_reception_yds,Tucker Kraft,Under,35.5,-118,2026-12-06T17:54:45Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,betmgm,player_reception_yds,Noah Fant,Over,7.5,-111,2026-12-06T17:54:45Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,betmgm,player_reception_yds,Noah Fant,Under,7.5,-120,2026-12-06T17:54:45Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,betmgm,player_reception_yds,Matthew Golden,Over,71.5,-115,2026-12-06T17:54:45Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,betmgm,player_reception_yds,Matthew Golden,Under,71.5,-115,2026-12-06T17:54:45Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,betmgm,player_rush_yds,Travis Etienne Jr.,Over,46.5,-115,2026-12-06T17:54:45Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,betmgm,player_rush_yds,Travis Etienne Jr.,Under,46.5,-115,2026-12-06T17:54:45Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,betmgm,player_rush_yds,Audric Estime,Over,17.5,-120,2026-12-06T17:54:45Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,betmgm,player_rush_yds,Audric Estime,Under,17.5,-110,2026-12-06T17:54:45Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,betmgm,player_rush_yds,Josh Jacobs,Over,56.5,-115,2026-12-06T17:54:45Z
+2026-12-06T17:55:02Z,2026-12-06T18:00:00Z,5.0,1ccb61b811b7aae4270df22a67e6459f,Green Bay Packers,New Orleans Saints,betmgm,player_rush_yds,Josh Jacobs,Under,56.5,-115,2026-12-06T17:54:45Z
