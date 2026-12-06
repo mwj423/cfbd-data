@@ -1223,3 +1223,237 @@ captured_utc,commence_time,minutes_to_kickoff,event_id,away_team,home_team,book,
 2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,betmgm,player_rush_yds,Kyle McCord,Under,6.5,-110,2026-12-06T21:02:56Z
 2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,betmgm,player_rush_yds,Ollie Gordon II,Over,52.5,-115,2026-12-06T21:02:56Z
 2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,betmgm,player_rush_yds,Ollie Gordon II,Under,52.5,-115,2026-12-06T21:02:56Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,draftkings,player_pass_yds,Josh Allen,Over,230.5,-112,2026-12-06T21:19:51Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,draftkings,player_pass_yds,Josh Allen,Under,230.5,-112,2026-12-06T21:19:51Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,draftkings,player_pass_yds,Tommy DeVito,Over,175.5,-112,2026-12-06T21:19:51Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,draftkings,player_pass_yds,Tommy DeVito,Under,175.5,-112,2026-12-06T21:19:51Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,draftkings,player_reception_yds,DJ Moore,Over,56.5,-110,2026-12-06T21:19:51Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,draftkings,player_reception_yds,DJ Moore,Under,56.5,-114,2026-12-06T21:19:51Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,draftkings,player_reception_yds,Dalton Kincaid,Over,38.5,-114,2026-12-06T21:19:51Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,draftkings,player_reception_yds,Dalton Kincaid,Under,38.5,-110,2026-12-06T21:19:51Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,draftkings,player_reception_yds,Khalil Shakir,Over,36.5,-111,2026-12-06T21:19:51Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,draftkings,player_reception_yds,Khalil Shakir,Under,36.5,-113,2026-12-06T21:19:51Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,draftkings,player_reception_yds,Hunter Henry,Over,27.5,-115,2026-12-06T21:19:51Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,draftkings,player_reception_yds,Hunter Henry,Under,27.5,-109,2026-12-06T21:19:51Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,draftkings,player_reception_yds,Mack Hollins,Over,27.5,-113,2026-12-06T21:19:51Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,draftkings,player_reception_yds,Mack Hollins,Under,27.5,-111,2026-12-06T21:19:51Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,draftkings,player_reception_yds,DeMario Douglas,Over,27.5,-111,2026-12-06T21:19:51Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,draftkings,player_reception_yds,DeMario Douglas,Under,27.5,-113,2026-12-06T21:19:51Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,draftkings,player_reception_yds,Rhamondre Stevenson,Over,21.5,-112,2026-12-06T21:19:51Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,draftkings,player_reception_yds,Rhamondre Stevenson,Under,21.5,-112,2026-12-06T21:19:51Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,draftkings,player_reception_yds,Eli Raridon,Over,20.5,-109,2026-12-06T21:19:51Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,draftkings,player_reception_yds,Eli Raridon,Under,20.5,-115,2026-12-06T21:19:51Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,draftkings,player_reception_yds,Romeo Doubs,Over,18.5,-109,2026-12-06T21:19:51Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,draftkings,player_reception_yds,Romeo Doubs,Under,18.5,-115,2026-12-06T21:19:51Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,draftkings,player_reception_yds,Ty Johnson,Over,17.5,-116,2026-12-06T21:19:51Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,draftkings,player_reception_yds,Ty Johnson,Under,17.5,-108,2026-12-06T21:19:51Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,draftkings,player_reception_yds,Dawson Knox,Over,8.5,-106,2026-12-06T21:19:51Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,draftkings,player_reception_yds,Dawson Knox,Under,8.5,-118,2026-12-06T21:19:51Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,draftkings,player_reception_yds,James Cook,Over,6.5,-118,2026-12-06T21:19:51Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,draftkings,player_reception_yds,James Cook,Under,6.5,-107,2026-12-06T21:19:51Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,draftkings,player_rush_yds,James Cook,Over,90.5,-110,2026-12-06T21:19:51Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,draftkings,player_rush_yds,James Cook,Under,90.5,-114,2026-12-06T21:19:51Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,draftkings,player_rush_yds,Rhamondre Stevenson,Over,52.5,-111,2026-12-06T21:19:51Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,draftkings,player_rush_yds,Rhamondre Stevenson,Under,52.5,-113,2026-12-06T21:19:51Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,draftkings,player_rush_yds,Josh Allen,Over,25.5,-116,2026-12-06T21:19:51Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,draftkings,player_rush_yds,Josh Allen,Under,25.5,-109,2026-12-06T21:19:51Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,draftkings,player_rush_yds,Tommy DeVito,Over,18.5,-106,2026-12-06T21:19:51Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,draftkings,player_rush_yds,Tommy DeVito,Under,18.5,-118,2026-12-06T21:19:51Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,draftkings,player_rush_yds,Corey Kiner,Over,14.5,-111,2026-12-06T21:19:51Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,draftkings,player_rush_yds,Corey Kiner,Under,14.5,-113,2026-12-06T21:19:51Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,draftkings,player_rush_yds,Ray Davis,Over,6.5,-107,2026-12-06T21:19:51Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,draftkings,player_rush_yds,Ray Davis,Under,6.5,-117,2026-12-06T21:19:51Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,fanduel,player_pass_yds,Josh Allen,Over,227.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,fanduel,player_pass_yds,Josh Allen,Under,227.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,fanduel,player_pass_yds,Tommy DeVito,Over,175.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,fanduel,player_pass_yds,Tommy DeVito,Under,175.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,fanduel,player_reception_yds,DeMario Douglas,Over,26.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,fanduel,player_reception_yds,DeMario Douglas,Under,26.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,fanduel,player_reception_yds,Hunter Henry,Over,27.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,fanduel,player_reception_yds,Hunter Henry,Under,27.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,fanduel,player_reception_yds,DJ Moore,Over,53.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,fanduel,player_reception_yds,DJ Moore,Under,53.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,fanduel,player_reception_yds,Romeo Doubs,Over,18.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,fanduel,player_reception_yds,Romeo Doubs,Under,18.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,fanduel,player_reception_yds,Rhamondre Stevenson,Over,21.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,fanduel,player_reception_yds,Rhamondre Stevenson,Under,21.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,fanduel,player_reception_yds,Kyle Williams,Over,10.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,fanduel,player_reception_yds,Kyle Williams,Under,10.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,fanduel,player_reception_yds,Ty Johnson,Over,18.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,fanduel,player_reception_yds,Ty Johnson,Under,18.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,fanduel,player_reception_yds,Eli Raridon,Over,19.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,fanduel,player_reception_yds,Eli Raridon,Under,19.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,fanduel,player_reception_yds,Mack Hollins,Over,25.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,fanduel,player_reception_yds,Mack Hollins,Under,25.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,fanduel,player_reception_yds,Dawson Knox,Over,9.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,fanduel,player_reception_yds,Dawson Knox,Under,9.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,fanduel,player_reception_yds,James Cook,Over,7.5,108,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,fanduel,player_reception_yds,James Cook,Under,7.5,-138,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,fanduel,player_reception_yds,Dalton Kincaid,Over,36.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,fanduel,player_reception_yds,Dalton Kincaid,Under,36.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,fanduel,player_reception_yds,Khalil Shakir,Over,39.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,fanduel,player_reception_yds,Khalil Shakir,Under,39.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,fanduel,player_rush_yds,Tommy DeVito,Over,19.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,fanduel,player_rush_yds,Tommy DeVito,Under,19.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,fanduel,player_rush_yds,Ray Davis,Over,6.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,fanduel,player_rush_yds,Ray Davis,Under,6.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,fanduel,player_rush_yds,Corey Kiner,Over,14.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,fanduel,player_rush_yds,Corey Kiner,Under,14.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,fanduel,player_rush_yds,Rhamondre Stevenson,Over,53.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,fanduel,player_rush_yds,Rhamondre Stevenson,Under,53.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,fanduel,player_rush_yds,James Cook,Over,89.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,fanduel,player_rush_yds,James Cook,Under,89.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,fanduel,player_rush_yds,Josh Allen,Over,25.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,fanduel,player_rush_yds,Josh Allen,Under,25.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,betmgm,player_pass_yds,Josh Allen,Over,225.5,-115,2026-12-06T21:18:30Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,betmgm,player_pass_yds,Josh Allen,Under,225.5,-115,2026-12-06T21:18:30Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,betmgm,player_pass_yds,Tommy DeVito,Over,178.5,110,2026-12-06T21:18:30Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,betmgm,player_pass_yds,Tommy DeVito,Under,178.5,-150,2026-12-06T21:18:30Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,betmgm,player_reception_yds,Ty Johnson,Over,17.5,-111,2026-12-06T21:18:30Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,betmgm,player_reception_yds,Ty Johnson,Under,17.5,-118,2026-12-06T21:18:30Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,betmgm,player_reception_yds,Dawson Knox,Over,9.5,-115,2026-12-06T21:18:30Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,betmgm,player_reception_yds,Dawson Knox,Under,9.5,-115,2026-12-06T21:18:30Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,betmgm,player_reception_yds,Eli Raridon,Over,19.5,-111,2026-12-06T21:18:30Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,betmgm,player_reception_yds,Eli Raridon,Under,19.5,-120,2026-12-06T21:18:30Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,betmgm,player_reception_yds,James Cook,Over,6.5,-120,2026-12-06T21:18:30Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,betmgm,player_reception_yds,James Cook,Under,6.5,-110,2026-12-06T21:18:30Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,betmgm,player_reception_yds,Dalton Kincaid,Over,36.5,-135,2026-12-06T21:18:30Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,betmgm,player_reception_yds,Dalton Kincaid,Under,36.5,100,2026-12-06T21:18:30Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,betmgm,player_reception_yds,Mack Hollins,Over,27.5,-115,2026-12-06T21:18:30Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,betmgm,player_reception_yds,Mack Hollins,Under,27.5,-115,2026-12-06T21:18:30Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,betmgm,player_reception_yds,DeMario Douglas,Over,27.5,-115,2026-12-06T21:18:30Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,betmgm,player_reception_yds,DeMario Douglas,Under,27.5,-115,2026-12-06T21:18:30Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,betmgm,player_reception_yds,Rhamondre Stevenson,Over,20.5,-115,2026-12-06T21:18:30Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,betmgm,player_reception_yds,Rhamondre Stevenson,Under,20.5,-115,2026-12-06T21:18:30Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,betmgm,player_reception_yds,Khalil Shakir,Over,40.5,-115,2026-12-06T21:18:30Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,betmgm,player_reception_yds,Khalil Shakir,Under,40.5,-115,2026-12-06T21:18:30Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,betmgm,player_reception_yds,Hunter Henry,Over,26.5,-125,2026-12-06T21:18:30Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,betmgm,player_reception_yds,Hunter Henry,Under,26.5,-105,2026-12-06T21:18:30Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,betmgm,player_reception_yds,DJ Moore,Over,57.5,-115,2026-12-06T21:18:30Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,betmgm,player_reception_yds,DJ Moore,Under,57.5,-115,2026-12-06T21:18:30Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,betmgm,player_reception_yds,Romeo Doubs,Over,19.5,-111,2026-12-06T21:18:30Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,betmgm,player_reception_yds,Romeo Doubs,Under,19.5,-120,2026-12-06T21:18:30Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,betmgm,player_rush_yds,Rhamondre Stevenson,Over,52.5,-111,2026-12-06T21:18:30Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,betmgm,player_rush_yds,Rhamondre Stevenson,Under,52.5,-120,2026-12-06T21:18:30Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,betmgm,player_rush_yds,James Cook,Over,91.5,-115,2026-12-06T21:18:30Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,betmgm,player_rush_yds,James Cook,Under,91.5,-115,2026-12-06T21:18:30Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,betmgm,player_rush_yds,Tommy DeVito,Over,18.5,-120,2026-12-06T21:18:30Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,betmgm,player_rush_yds,Tommy DeVito,Under,18.5,-110,2026-12-06T21:18:30Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,betmgm,player_rush_yds,Josh Allen,Over,25.5,-120,2026-12-06T21:18:30Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,4116dbff75ab7957b69c2152f204b74d,Buffalo Bills,New England Patriots,betmgm,player_rush_yds,Josh Allen,Under,25.5,-110,2026-12-06T21:18:30Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,draftkings,player_pass_yds,Kirk Cousins,Over,241.5,-111,2026-12-06T21:18:43Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,draftkings,player_pass_yds,Kirk Cousins,Under,241.5,-113,2026-12-06T21:18:43Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,draftkings,player_pass_yds,Bryce Young,Over,228.5,-111,2026-12-06T21:18:43Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,draftkings,player_pass_yds,Bryce Young,Under,228.5,-113,2026-12-06T21:18:43Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,draftkings,player_reception_yds,Justin Jefferson,Over,86.5,-110,2026-12-06T21:18:43Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,draftkings,player_reception_yds,Justin Jefferson,Under,86.5,-114,2026-12-06T21:18:43Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,draftkings,player_reception_yds,Tetairoa McMillan,Over,59.5,-110,2026-12-06T21:18:43Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,draftkings,player_reception_yds,Tetairoa McMillan,Under,59.5,-114,2026-12-06T21:18:43Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,draftkings,player_reception_yds,Jalen Coker,Over,49.5,-110,2026-12-06T21:18:43Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,draftkings,player_reception_yds,Jalen Coker,Under,49.5,-115,2026-12-06T21:18:43Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,draftkings,player_reception_yds,T.J. Hockenson,Over,47.5,-114,2026-12-06T21:18:43Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,draftkings,player_reception_yds,T.J. Hockenson,Under,47.5,-110,2026-12-06T21:18:43Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,draftkings,player_reception_yds,Jordan Addison,Over,43.5,-115,2026-12-06T21:18:43Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,draftkings,player_reception_yds,Jordan Addison,Under,43.5,-109,2026-12-06T21:18:43Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,draftkings,player_reception_yds,Darren Waller,Over,22.5,-113,2026-12-06T21:18:43Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,draftkings,player_reception_yds,Darren Waller,Under,22.5,-111,2026-12-06T21:18:43Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,draftkings,player_reception_yds,Tommy Tremble,Over,18.5,-108,2026-12-06T21:18:43Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,draftkings,player_reception_yds,Tommy Tremble,Under,18.5,-116,2026-12-06T21:18:43Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,draftkings,player_reception_yds,Chuba Hubbard,Over,16.5,-111,2026-12-06T21:18:43Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,draftkings,player_reception_yds,Chuba Hubbard,Under,16.5,-113,2026-12-06T21:18:43Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,draftkings,player_reception_yds,Mitchell Evans,Over,12.5,-107,2026-12-06T21:18:43Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,draftkings,player_reception_yds,Mitchell Evans,Under,12.5,-117,2026-12-06T21:18:43Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,draftkings,player_reception_yds,Aaron Jones,Over,7.5,-114,2026-12-06T21:18:43Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,draftkings,player_reception_yds,Aaron Jones,Under,7.5,-110,2026-12-06T21:18:43Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,draftkings,player_reception_yds,John Metchie III,Over,6.5,-119,2026-12-06T21:18:43Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,draftkings,player_reception_yds,John Metchie III,Under,6.5,-105,2026-12-06T21:18:43Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,draftkings,player_reception_yds,Jordan Mason,Over,3.5,-114,2026-12-06T21:18:43Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,draftkings,player_reception_yds,Jordan Mason,Under,3.5,-110,2026-12-06T21:18:43Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,draftkings,player_rush_yds,Chuba Hubbard,Over,72.5,-113,2026-12-06T21:18:43Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,draftkings,player_rush_yds,Chuba Hubbard,Under,72.5,-111,2026-12-06T21:18:43Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,draftkings,player_rush_yds,Jordan Mason,Over,58.5,-110,2026-12-06T21:18:43Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,draftkings,player_rush_yds,Jordan Mason,Under,58.5,-114,2026-12-06T21:18:43Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,draftkings,player_rush_yds,Aaron Jones,Over,39.5,-110,2026-12-06T21:18:43Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,draftkings,player_rush_yds,Aaron Jones,Under,39.5,-114,2026-12-06T21:18:43Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,draftkings,player_rush_yds,Jonathon Brooks,Over,6.5,-105,2026-12-06T21:18:43Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,draftkings,player_rush_yds,Jonathon Brooks,Under,6.5,-120,2026-12-06T21:18:43Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,draftkings,player_rush_yds,Bryce Young,Over,2.5,-122,2026-12-06T21:18:43Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,draftkings,player_rush_yds,Bryce Young,Under,2.5,-103,2026-12-06T21:18:43Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,draftkings,player_rush_yds,Kirk Cousins,Over,0.5,102,2026-12-06T21:18:43Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,draftkings,player_rush_yds,Kirk Cousins,Under,0.5,-128,2026-12-06T21:18:43Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,fanduel,player_pass_yds,Kirk Cousins,Over,242.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,fanduel,player_pass_yds,Kirk Cousins,Under,242.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,fanduel,player_pass_yds,Bryce Young,Over,232.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,fanduel,player_pass_yds,Bryce Young,Under,232.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,fanduel,player_reception_yds,Aaron Jones,Over,7.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,fanduel,player_reception_yds,Aaron Jones,Under,7.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,fanduel,player_reception_yds,John Metchie III,Over,7.5,-102,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,fanduel,player_reception_yds,John Metchie III,Under,7.5,-125,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,fanduel,player_reception_yds,Jalen Coker,Over,49.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,fanduel,player_reception_yds,Jalen Coker,Under,49.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,fanduel,player_reception_yds,Tommy Tremble,Over,17.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,fanduel,player_reception_yds,Tommy Tremble,Under,17.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,fanduel,player_reception_yds,Darren Waller,Over,23.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,fanduel,player_reception_yds,Darren Waller,Under,23.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,fanduel,player_reception_yds,Mitchell Evans,Over,11.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,fanduel,player_reception_yds,Mitchell Evans,Under,11.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,fanduel,player_reception_yds,Tetairoa McMillan,Over,59.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,fanduel,player_reception_yds,Tetairoa McMillan,Under,59.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,fanduel,player_reception_yds,Justin Jefferson,Over,82.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,fanduel,player_reception_yds,Justin Jefferson,Under,82.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,fanduel,player_reception_yds,Jordan Addison,Over,45.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,fanduel,player_reception_yds,Jordan Addison,Under,45.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,fanduel,player_reception_yds,T.J. Hockenson,Over,46.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,fanduel,player_reception_yds,T.J. Hockenson,Under,46.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,fanduel,player_reception_yds,Chuba Hubbard,Over,16.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,fanduel,player_reception_yds,Chuba Hubbard,Under,16.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,fanduel,player_reception_yds,Jordan Mason,Over,2.5,102,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,fanduel,player_reception_yds,Jordan Mason,Under,2.5,-130,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,fanduel,player_rush_yds,Bryce Young,Over,2.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,fanduel,player_rush_yds,Bryce Young,Under,2.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,fanduel,player_rush_yds,Jonathon Brooks,Over,6.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,fanduel,player_rush_yds,Jonathon Brooks,Under,6.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,fanduel,player_rush_yds,Kirk Cousins,Over,0.5,-106,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,fanduel,player_rush_yds,Kirk Cousins,Under,0.5,-120,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,fanduel,player_rush_yds,Jordan Mason,Over,54.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,fanduel,player_rush_yds,Jordan Mason,Under,54.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,fanduel,player_rush_yds,Aaron Jones,Over,40.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,fanduel,player_rush_yds,Aaron Jones,Under,40.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,fanduel,player_rush_yds,Chuba Hubbard,Over,68.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,fanduel,player_rush_yds,Chuba Hubbard,Under,68.5,-113,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,betmgm,player_pass_yds,Kirk Cousins,Over,237.5,-125,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,betmgm,player_pass_yds,Kirk Cousins,Under,237.5,-105,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,betmgm,player_pass_yds,Bryce Young,Over,224.5,-115,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,betmgm,player_pass_yds,Bryce Young,Under,224.5,-115,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,betmgm,player_reception_yds,Jalen Coker,Over,48.5,-115,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,betmgm,player_reception_yds,Jalen Coker,Under,48.5,-115,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,betmgm,player_reception_yds,Aaron Jones,Over,7.5,-105,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,betmgm,player_reception_yds,Aaron Jones,Under,7.5,-125,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,betmgm,player_reception_yds,Tommy Tremble,Over,17.5,-120,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,betmgm,player_reception_yds,Tommy Tremble,Under,17.5,-110,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,betmgm,player_reception_yds,Mitchell Evans,Over,12.5,-115,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,betmgm,player_reception_yds,Mitchell Evans,Under,12.5,-115,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,betmgm,player_reception_yds,Jordan Mason,Over,1.5,-120,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,betmgm,player_reception_yds,Jordan Mason,Under,1.5,-110,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,betmgm,player_reception_yds,Justin Jefferson,Over,83.5,-115,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,betmgm,player_reception_yds,Justin Jefferson,Under,83.5,-115,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,betmgm,player_reception_yds,Tetairoa McMillan,Over,59.5,-115,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,betmgm,player_reception_yds,Tetairoa McMillan,Under,59.5,-115,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,betmgm,player_reception_yds,John Metchie III,Over,8.5,105,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,betmgm,player_reception_yds,John Metchie III,Under,8.5,-140,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,betmgm,player_reception_yds,Chuba Hubbard,Over,16.5,-115,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,betmgm,player_reception_yds,Chuba Hubbard,Under,16.5,-115,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,betmgm,player_reception_yds,Darren Waller,Over,26.5,105,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,betmgm,player_reception_yds,Darren Waller,Under,26.5,-140,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,betmgm,player_reception_yds,T.J. Hockenson,Over,47.5,-111,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,betmgm,player_reception_yds,T.J. Hockenson,Under,47.5,-118,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,betmgm,player_reception_yds,Jordan Addison,Over,42.5,-115,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,betmgm,player_reception_yds,Jordan Addison,Under,42.5,-115,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,betmgm,player_rush_yds,Chuba Hubbard,Over,70.5,-115,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,betmgm,player_rush_yds,Chuba Hubbard,Under,70.5,-115,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,betmgm,player_rush_yds,Aaron Jones,Over,41.5,-111,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,betmgm,player_rush_yds,Aaron Jones,Under,41.5,-120,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,betmgm,player_rush_yds,Jordan Mason,Over,55.5,-115,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,betmgm,player_rush_yds,Jordan Mason,Under,55.5,-115,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,betmgm,player_rush_yds,Jonathon Brooks,Over,6.5,-120,2026-12-06T21:19:46Z
+2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,betmgm,player_rush_yds,Jonathon Brooks,Under,6.5,-111,2026-12-06T21:19:46Z
