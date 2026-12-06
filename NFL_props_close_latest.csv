@@ -993,3 +993,233 @@ captured_utc,commence_time,minutes_to_kickoff,event_id,away_team,home_team,book,
 2026-12-06T18:00:02Z,2026-12-06T18:05:00Z,5.0,ae3429e95ee704c7fd001cade20072d0,Washington Commanders,Tennessee Titans,betmgm,player_rush_yds,Cam Ward,Under,15.5,-120,2026-12-06T17:58:05Z
 2026-12-06T18:00:02Z,2026-12-06T18:05:00Z,5.0,ae3429e95ee704c7fd001cade20072d0,Washington Commanders,Tennessee Titans,betmgm,player_rush_yds,Rachaad White,Over,9.5,-115,2026-12-06T17:58:05Z
 2026-12-06T18:00:02Z,2026-12-06T18:05:00Z,5.0,ae3429e95ee704c7fd001cade20072d0,Washington Commanders,Tennessee Titans,betmgm,player_rush_yds,Rachaad White,Under,9.5,-115,2026-12-06T17:58:05Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,draftkings,player_pass_yds,Joe Milton,Over,208.5,-113,2026-12-06T21:04:08Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,draftkings,player_pass_yds,Joe Milton,Under,208.5,-111,2026-12-06T21:04:08Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,draftkings,player_pass_yds,Kedon Slovis,Over,175.5,-112,2026-12-06T21:04:08Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,draftkings,player_pass_yds,Kedon Slovis,Under,175.5,-112,2026-12-06T21:04:08Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,draftkings,player_reception_yds,DeVonta Smith,Over,71.5,-113,2026-12-06T21:04:08Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,draftkings,player_reception_yds,DeVonta Smith,Under,71.5,-111,2026-12-06T21:04:08Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,draftkings,player_reception_yds,Trey McBride,Over,54.5,-111,2026-12-06T21:04:08Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,draftkings,player_reception_yds,Trey McBride,Under,54.5,-113,2026-12-06T21:04:08Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,draftkings,player_reception_yds,Makai Lemon,Over,36.5,-114,2026-12-06T21:04:08Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,draftkings,player_reception_yds,Makai Lemon,Under,36.5,-110,2026-12-06T21:04:08Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,draftkings,player_reception_yds,Simi Fehoko,Over,30.5,-114,2026-12-06T21:04:08Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,draftkings,player_reception_yds,Simi Fehoko,Under,30.5,-110,2026-12-06T21:04:08Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,draftkings,player_reception_yds,Darius Cooper,Over,24.5,-115,2026-12-06T21:04:08Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,draftkings,player_reception_yds,Darius Cooper,Under,24.5,-109,2026-12-06T21:04:08Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,draftkings,player_reception_yds,Harrison Wallace III,Over,23.5,-110,2026-12-06T21:04:08Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,draftkings,player_reception_yds,Harrison Wallace III,Under,23.5,-115,2026-12-06T21:04:08Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,draftkings,player_reception_yds,Zach Ertz,Over,11.5,-113,2026-12-06T21:04:08Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,draftkings,player_reception_yds,Zach Ertz,Under,11.5,-111,2026-12-06T21:04:08Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,draftkings,player_reception_yds,Eli Stowers,Over,9.5,-110,2026-12-06T21:04:08Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,draftkings,player_reception_yds,Eli Stowers,Under,9.5,-115,2026-12-06T21:04:08Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,draftkings,player_reception_yds,Elijah Higgins,Over,9.5,-107,2026-12-06T21:04:08Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,draftkings,player_reception_yds,Elijah Higgins,Under,9.5,-117,2026-12-06T21:04:08Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,draftkings,player_reception_yds,Tyler Allgeier,Over,9.5,-107,2026-12-06T21:04:08Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,draftkings,player_reception_yds,Tyler Allgeier,Under,9.5,-117,2026-12-06T21:04:08Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,draftkings,player_reception_yds,Elijah Moore,Over,6.5,-119,2026-12-06T21:04:08Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,draftkings,player_reception_yds,Elijah Moore,Under,6.5,-106,2026-12-06T21:04:08Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,draftkings,player_reception_yds,Will Shipley,Over,6.5,-111,2026-12-06T21:04:08Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,draftkings,player_reception_yds,Will Shipley,Under,6.5,-113,2026-12-06T21:04:08Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,draftkings,player_reception_yds,Saquon Barkley,Over,5.5,-106,2026-12-06T21:04:08Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,draftkings,player_reception_yds,Saquon Barkley,Under,5.5,-119,2026-12-06T21:04:08Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,draftkings,player_rush_yds,Tyler Allgeier,Over,62.5,-112,2026-12-06T21:04:08Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,draftkings,player_rush_yds,Tyler Allgeier,Under,62.5,-112,2026-12-06T21:04:08Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,draftkings,player_rush_yds,Saquon Barkley,Over,53.5,-114,2026-12-06T21:04:08Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,draftkings,player_rush_yds,Saquon Barkley,Under,53.5,-110,2026-12-06T21:04:08Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,draftkings,player_rush_yds,Joe Milton,Over,27.5,-107,2026-12-06T21:04:08Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,draftkings,player_rush_yds,Joe Milton,Under,27.5,-117,2026-12-06T21:04:08Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,draftkings,player_rush_yds,Will Shipley,Over,22.5,-108,2026-12-06T21:04:08Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,draftkings,player_rush_yds,Will Shipley,Under,22.5,-117,2026-12-06T21:04:08Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,draftkings,player_rush_yds,Evan Hull,Over,7.5,-118,2026-12-06T21:04:08Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,draftkings,player_rush_yds,Evan Hull,Under,7.5,-106,2026-12-06T21:04:08Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,draftkings,player_rush_yds,Kedon Slovis,Over,5.5,-115,2026-12-06T21:04:08Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,draftkings,player_rush_yds,Kedon Slovis,Under,5.5,-109,2026-12-06T21:04:08Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,fanduel,player_pass_yds,Kedon Slovis,Over,177.5,-113,2026-12-06T21:02:57Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,fanduel,player_pass_yds,Kedon Slovis,Under,177.5,-113,2026-12-06T21:02:57Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,fanduel,player_pass_yds,Joe Milton,Over,210.5,-113,2026-12-06T21:02:57Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,fanduel,player_pass_yds,Joe Milton,Under,210.5,-113,2026-12-06T21:02:57Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,fanduel,player_reception_yds,Darius Cooper,Over,24.5,-113,2026-12-06T21:02:57Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,fanduel,player_reception_yds,Darius Cooper,Under,24.5,-113,2026-12-06T21:02:57Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,fanduel,player_reception_yds,Trey McBride,Over,54.5,-113,2026-12-06T21:02:57Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,fanduel,player_reception_yds,Trey McBride,Under,54.5,-113,2026-12-06T21:02:57Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,fanduel,player_reception_yds,Simi Fehoko,Over,29.5,-113,2026-12-06T21:02:57Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,fanduel,player_reception_yds,Simi Fehoko,Under,29.5,-113,2026-12-06T21:02:57Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,fanduel,player_reception_yds,Tyler Allgeier,Over,8.5,-113,2026-12-06T21:02:57Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,fanduel,player_reception_yds,Tyler Allgeier,Under,8.5,-113,2026-12-06T21:02:57Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,fanduel,player_reception_yds,Saquon Barkley,Over,5.5,-102,2026-12-06T21:02:57Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,fanduel,player_reception_yds,Saquon Barkley,Under,5.5,-125,2026-12-06T21:02:57Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,fanduel,player_reception_yds,Harrison Wallace III,Over,24.5,-113,2026-12-06T21:02:57Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,fanduel,player_reception_yds,Harrison Wallace III,Under,24.5,-113,2026-12-06T21:02:57Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,fanduel,player_reception_yds,Elijah Moore,Over,6.5,-113,2026-12-06T21:02:57Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,fanduel,player_reception_yds,Elijah Moore,Under,6.5,-113,2026-12-06T21:02:57Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,fanduel,player_reception_yds,Makai Lemon,Over,37.5,-113,2026-12-06T21:02:57Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,fanduel,player_reception_yds,Makai Lemon,Under,37.5,-113,2026-12-06T21:02:57Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,fanduel,player_reception_yds,Zach Ertz,Over,10.5,-113,2026-12-06T21:02:57Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,fanduel,player_reception_yds,Zach Ertz,Under,10.5,-113,2026-12-06T21:02:57Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,fanduel,player_reception_yds,Will Shipley,Over,5.5,-113,2026-12-06T21:02:57Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,fanduel,player_reception_yds,Will Shipley,Under,5.5,-113,2026-12-06T21:02:57Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,fanduel,player_reception_yds,Elijah Higgins,Over,8.5,-113,2026-12-06T21:02:57Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,fanduel,player_reception_yds,Elijah Higgins,Under,8.5,-113,2026-12-06T21:02:57Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,fanduel,player_reception_yds,DeVonta Smith,Over,71.5,-113,2026-12-06T21:02:57Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,fanduel,player_reception_yds,DeVonta Smith,Under,71.5,-113,2026-12-06T21:02:57Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,fanduel,player_reception_yds,Eli Stowers,Over,8.5,-113,2026-12-06T21:02:57Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,fanduel,player_reception_yds,Eli Stowers,Under,8.5,-113,2026-12-06T21:02:57Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,fanduel,player_rush_yds,Evan Hull,Over,8.5,-113,2026-12-06T21:02:57Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,fanduel,player_rush_yds,Evan Hull,Under,8.5,-113,2026-12-06T21:02:57Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,fanduel,player_rush_yds,Will Shipley,Over,19.5,-113,2026-12-06T21:02:57Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,fanduel,player_rush_yds,Will Shipley,Under,19.5,-113,2026-12-06T21:02:57Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,fanduel,player_rush_yds,Joe Milton,Over,25.5,-113,2026-12-06T21:02:57Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,fanduel,player_rush_yds,Joe Milton,Under,25.5,-113,2026-12-06T21:02:57Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,fanduel,player_rush_yds,Kedon Slovis,Over,5.5,-128,2026-12-06T21:02:57Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,fanduel,player_rush_yds,Kedon Slovis,Under,5.5,100,2026-12-06T21:02:57Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,fanduel,player_rush_yds,Tyler Allgeier,Over,62.5,-113,2026-12-06T21:02:57Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,fanduel,player_rush_yds,Tyler Allgeier,Under,62.5,-113,2026-12-06T21:02:57Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,fanduel,player_rush_yds,Saquon Barkley,Over,51.5,-113,2026-12-06T21:02:57Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,fanduel,player_rush_yds,Saquon Barkley,Under,51.5,-113,2026-12-06T21:02:57Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,betmgm,player_pass_yds,Joe Milton,Over,212.5,-115,2026-12-06T21:03:04Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,betmgm,player_pass_yds,Joe Milton,Under,212.5,-115,2026-12-06T21:03:04Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,betmgm,player_pass_yds,Kedon Slovis,Over,179.5,-110,2026-12-06T21:03:04Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,betmgm,player_pass_yds,Kedon Slovis,Under,179.5,-120,2026-12-06T21:03:04Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,betmgm,player_reception_yds,Trey McBride,Over,55.5,-115,2026-12-06T21:03:04Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,betmgm,player_reception_yds,Trey McBride,Under,55.5,-115,2026-12-06T21:03:04Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,betmgm,player_reception_yds,Elijah Higgins,Over,8.5,-120,2026-12-06T21:03:04Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,betmgm,player_reception_yds,Elijah Higgins,Under,8.5,-110,2026-12-06T21:03:04Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,betmgm,player_reception_yds,Harrison Wallace III,Over,25.5,-115,2026-12-06T21:03:04Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,betmgm,player_reception_yds,Harrison Wallace III,Under,25.5,-115,2026-12-06T21:03:04Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,betmgm,player_reception_yds,Simi Fehoko,Over,30.5,-115,2026-12-06T21:03:04Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,betmgm,player_reception_yds,Simi Fehoko,Under,30.5,-115,2026-12-06T21:03:04Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,betmgm,player_reception_yds,Tyler Allgeier,Over,8.5,-120,2026-12-06T21:03:04Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,betmgm,player_reception_yds,Tyler Allgeier,Under,8.5,-110,2026-12-06T21:03:04Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,betmgm,player_reception_yds,Will Shipley,Over,5.5,-125,2026-12-06T21:03:04Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,betmgm,player_reception_yds,Will Shipley,Under,5.5,-105,2026-12-06T21:03:04Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,betmgm,player_reception_yds,Eli Stowers,Over,8.5,-120,2026-12-06T21:03:04Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,betmgm,player_reception_yds,Eli Stowers,Under,8.5,-110,2026-12-06T21:03:04Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,betmgm,player_reception_yds,Makai Lemon,Over,35.5,-115,2026-12-06T21:03:04Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,betmgm,player_reception_yds,Makai Lemon,Under,35.5,-115,2026-12-06T21:03:04Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,betmgm,player_reception_yds,Darius Cooper,Over,24.5,-120,2026-12-06T21:03:04Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,betmgm,player_reception_yds,Darius Cooper,Under,24.5,-111,2026-12-06T21:03:04Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,betmgm,player_reception_yds,DeVonta Smith,Over,72.5,-110,2026-12-06T21:03:04Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,betmgm,player_reception_yds,DeVonta Smith,Under,72.5,-120,2026-12-06T21:03:04Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,betmgm,player_reception_yds,Saquon Barkley,Over,5.5,-115,2026-12-06T21:03:04Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,betmgm,player_reception_yds,Saquon Barkley,Under,5.5,-115,2026-12-06T21:03:04Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,betmgm,player_reception_yds,Zach Ertz,Over,11.5,-120,2026-12-06T21:03:04Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,betmgm,player_reception_yds,Zach Ertz,Under,11.5,-110,2026-12-06T21:03:04Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,betmgm,player_reception_yds,Elijah Moore,Over,6.5,-120,2026-12-06T21:03:04Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,betmgm,player_reception_yds,Elijah Moore,Under,6.5,-110,2026-12-06T21:03:04Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,betmgm,player_rush_yds,Kedon Slovis,Over,5.5,-115,2026-12-06T21:03:04Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,betmgm,player_rush_yds,Kedon Slovis,Under,5.5,-115,2026-12-06T21:03:04Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,betmgm,player_rush_yds,Joe Milton,Over,27.5,-115,2026-12-06T21:03:04Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,betmgm,player_rush_yds,Joe Milton,Under,27.5,-115,2026-12-06T21:03:04Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,betmgm,player_rush_yds,Will Shipley,Over,19.5,-111,2026-12-06T21:03:04Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,betmgm,player_rush_yds,Will Shipley,Under,19.5,-118,2026-12-06T21:03:04Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,betmgm,player_rush_yds,Tyler Allgeier,Over,61.5,-115,2026-12-06T21:03:04Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,betmgm,player_rush_yds,Tyler Allgeier,Under,61.5,-115,2026-12-06T21:03:04Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,betmgm,player_rush_yds,Evan Hull,Over,8.5,-125,2026-12-06T21:03:04Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,betmgm,player_rush_yds,Evan Hull,Under,8.5,-105,2026-12-06T21:03:04Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,betmgm,player_rush_yds,Saquon Barkley,Over,52.5,-115,2026-12-06T21:03:04Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,f4897f48a5351881280f7598bd826408,Philadelphia Eagles,Arizona Cardinals,betmgm,player_rush_yds,Saquon Barkley,Under,52.5,-115,2026-12-06T21:03:04Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,draftkings,player_pass_yds,Bo Nix,Over,203.5,-113,2026-12-06T21:04:03Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,draftkings,player_pass_yds,Bo Nix,Under,203.5,-111,2026-12-06T21:04:03Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,draftkings,player_pass_yds,Kyle McCord,Over,143.5,-111,2026-12-06T21:04:03Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,draftkings,player_pass_yds,Kyle McCord,Under,143.5,-113,2026-12-06T21:04:03Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,draftkings,player_reception_yds,Jaylen Waddle,Over,40.5,-112,2026-12-06T21:04:03Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,draftkings,player_reception_yds,Jaylen Waddle,Under,40.5,-112,2026-12-06T21:04:03Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,draftkings,player_reception_yds,Caleb Douglas,Over,38.5,-113,2026-12-06T21:04:03Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,draftkings,player_reception_yds,Caleb Douglas,Under,38.5,-111,2026-12-06T21:04:03Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,draftkings,player_reception_yds,Greg Dulcich,Over,24.5,-116,2026-12-06T21:04:03Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,draftkings,player_reception_yds,Greg Dulcich,Under,24.5,-108,2026-12-06T21:04:03Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,draftkings,player_reception_yds,Courtland Sutton,Over,24.5,-115,2026-12-06T21:04:03Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,draftkings,player_reception_yds,Courtland Sutton,Under,24.5,-109,2026-12-06T21:04:03Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,draftkings,player_reception_yds,Pat Bryant,Over,24.5,-115,2026-12-06T21:04:03Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,draftkings,player_reception_yds,Pat Bryant,Under,24.5,-109,2026-12-06T21:04:03Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,draftkings,player_reception_yds,RJ Harvey,Over,18.5,-111,2026-12-06T21:04:03Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,draftkings,player_reception_yds,RJ Harvey,Under,18.5,-113,2026-12-06T21:04:03Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,draftkings,player_reception_yds,Evan Engram,Over,18.5,-108,2026-12-06T21:04:03Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,draftkings,player_reception_yds,Evan Engram,Under,18.5,-116,2026-12-06T21:04:03Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,draftkings,player_reception_yds,Chris Bell,Over,17.5,-111,2026-12-06T21:04:03Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,draftkings,player_reception_yds,Chris Bell,Under,17.5,-113,2026-12-06T21:04:03Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,draftkings,player_reception_yds,Jonah Coleman,Over,17.5,-108,2026-12-06T21:04:03Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,draftkings,player_reception_yds,Jonah Coleman,Under,17.5,-116,2026-12-06T21:04:03Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,draftkings,player_reception_yds,Ollie Gordon II,Over,14.5,-114,2026-12-06T21:04:03Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,draftkings,player_reception_yds,Ollie Gordon II,Under,14.5,-110,2026-12-06T21:04:03Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,draftkings,player_reception_yds,Kevin Coleman Jr.,Over,12.5,-106,2026-12-06T21:04:03Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,draftkings,player_reception_yds,Kevin Coleman Jr.,Under,12.5,-118,2026-12-06T21:04:03Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,draftkings,player_rush_yds,Jonah Coleman,Over,77.5,-113,2026-12-06T21:04:03Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,draftkings,player_rush_yds,Jonah Coleman,Under,77.5,-111,2026-12-06T21:04:03Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,draftkings,player_rush_yds,Ollie Gordon II,Over,51.5,-113,2026-12-06T21:04:03Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,draftkings,player_rush_yds,Ollie Gordon II,Under,51.5,-111,2026-12-06T21:04:03Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,draftkings,player_rush_yds,RJ Harvey,Over,17.5,-107,2026-12-06T21:04:03Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,draftkings,player_rush_yds,RJ Harvey,Under,17.5,-117,2026-12-06T21:04:03Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,draftkings,player_rush_yds,Bo Nix,Over,8.5,-105,2026-12-06T21:04:03Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,draftkings,player_rush_yds,Bo Nix,Under,8.5,-119,2026-12-06T21:04:03Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,draftkings,player_rush_yds,Kyle McCord,Over,6.5,-117,2026-12-06T21:04:03Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,draftkings,player_rush_yds,Kyle McCord,Under,6.5,-107,2026-12-06T21:04:03Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,fanduel,player_pass_yds,Bo Nix,Over,201.5,-113,2026-12-06T21:02:29Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,fanduel,player_pass_yds,Bo Nix,Under,201.5,-113,2026-12-06T21:02:29Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,fanduel,player_pass_yds,Kyle McCord,Over,140.5,-113,2026-12-06T21:02:29Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,fanduel,player_pass_yds,Kyle McCord,Under,140.5,-113,2026-12-06T21:02:29Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,fanduel,player_reception_yds,Chris Bell,Over,18.5,-113,2026-12-06T21:02:29Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,fanduel,player_reception_yds,Chris Bell,Under,18.5,-113,2026-12-06T21:02:29Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,fanduel,player_reception_yds,Jaylen Waddle,Over,39.5,-113,2026-12-06T21:02:29Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,fanduel,player_reception_yds,Jaylen Waddle,Under,39.5,-113,2026-12-06T21:02:29Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,fanduel,player_reception_yds,Jonah Coleman,Over,17.5,-113,2026-12-06T21:02:29Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,fanduel,player_reception_yds,Jonah Coleman,Under,17.5,-113,2026-12-06T21:02:29Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,fanduel,player_reception_yds,Evan Engram,Over,16.5,-113,2026-12-06T21:02:29Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,fanduel,player_reception_yds,Evan Engram,Under,16.5,-113,2026-12-06T21:02:29Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,fanduel,player_reception_yds,Greg Dulcich,Over,23.5,-113,2026-12-06T21:02:29Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,fanduel,player_reception_yds,Greg Dulcich,Under,23.5,-113,2026-12-06T21:02:29Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,fanduel,player_reception_yds,Pat Bryant,Over,25.5,-113,2026-12-06T21:02:29Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,fanduel,player_reception_yds,Pat Bryant,Under,25.5,-113,2026-12-06T21:02:29Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,fanduel,player_reception_yds,RJ Harvey,Over,16.5,-113,2026-12-06T21:02:29Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,fanduel,player_reception_yds,RJ Harvey,Under,16.5,-113,2026-12-06T21:02:29Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,fanduel,player_reception_yds,Kevin Coleman Jr.,Over,10.5,-113,2026-12-06T21:02:29Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,fanduel,player_reception_yds,Kevin Coleman Jr.,Under,10.5,-113,2026-12-06T21:02:29Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,fanduel,player_reception_yds,Ollie Gordon II,Over,14.5,-113,2026-12-06T21:02:29Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,fanduel,player_reception_yds,Ollie Gordon II,Under,14.5,-113,2026-12-06T21:02:29Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,fanduel,player_reception_yds,Courtland Sutton,Over,23.5,-113,2026-12-06T21:02:29Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,fanduel,player_reception_yds,Courtland Sutton,Under,23.5,-113,2026-12-06T21:02:29Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,fanduel,player_reception_yds,Caleb Douglas,Over,38.5,-113,2026-12-06T21:02:29Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,fanduel,player_reception_yds,Caleb Douglas,Under,38.5,-113,2026-12-06T21:02:29Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,fanduel,player_rush_yds,Jonah Coleman,Over,76.5,-113,2026-12-06T21:02:29Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,fanduel,player_rush_yds,Jonah Coleman,Under,76.5,-113,2026-12-06T21:02:29Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,fanduel,player_rush_yds,Ollie Gordon II,Over,52.5,-113,2026-12-06T21:02:29Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,fanduel,player_rush_yds,Ollie Gordon II,Under,52.5,-113,2026-12-06T21:02:29Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,fanduel,player_rush_yds,Bo Nix,Over,7.5,-113,2026-12-06T21:02:29Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,fanduel,player_rush_yds,Bo Nix,Under,7.5,-113,2026-12-06T21:02:29Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,fanduel,player_rush_yds,RJ Harvey,Over,15.5,-113,2026-12-06T21:02:29Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,fanduel,player_rush_yds,RJ Harvey,Under,15.5,-113,2026-12-06T21:02:29Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,betmgm,player_pass_yds,Kyle McCord,Over,144.5,-115,2026-12-06T21:02:56Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,betmgm,player_pass_yds,Kyle McCord,Under,144.5,-115,2026-12-06T21:02:56Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,betmgm,player_pass_yds,Bo Nix,Over,205.5,-115,2026-12-06T21:02:56Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,betmgm,player_pass_yds,Bo Nix,Under,205.5,-115,2026-12-06T21:02:56Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,betmgm,player_reception_yds,Jonah Coleman,Over,16.5,-115,2026-12-06T21:02:56Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,betmgm,player_reception_yds,Jonah Coleman,Under,16.5,-115,2026-12-06T21:02:56Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,betmgm,player_reception_yds,Jaylen Waddle,Over,42.5,-111,2026-12-06T21:02:56Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,betmgm,player_reception_yds,Jaylen Waddle,Under,42.5,-118,2026-12-06T21:02:56Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,betmgm,player_reception_yds,Pat Bryant,Over,25.5,-115,2026-12-06T21:02:56Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,betmgm,player_reception_yds,Pat Bryant,Under,25.5,-115,2026-12-06T21:02:56Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,betmgm,player_reception_yds,Caleb Douglas,Over,39.5,-115,2026-12-06T21:02:56Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,betmgm,player_reception_yds,Caleb Douglas,Under,39.5,-115,2026-12-06T21:02:56Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,betmgm,player_reception_yds,Evan Engram,Over,18.5,-110,2026-12-06T21:02:56Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,betmgm,player_reception_yds,Evan Engram,Under,18.5,-120,2026-12-06T21:02:56Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,betmgm,player_reception_yds,Chris Bell,Over,18.5,-111,2026-12-06T21:02:56Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,betmgm,player_reception_yds,Chris Bell,Under,18.5,-120,2026-12-06T21:02:56Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,betmgm,player_reception_yds,Kevin Coleman Jr.,Over,12.5,-110,2026-12-06T21:02:56Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,betmgm,player_reception_yds,Kevin Coleman Jr.,Under,12.5,-120,2026-12-06T21:02:56Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,betmgm,player_reception_yds,Courtland Sutton,Over,25.5,-111,2026-12-06T21:02:56Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,betmgm,player_reception_yds,Courtland Sutton,Under,25.5,-118,2026-12-06T21:02:56Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,betmgm,player_reception_yds,Greg Dulcich,Over,24.5,-111,2026-12-06T21:02:56Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,betmgm,player_reception_yds,Greg Dulcich,Under,24.5,-120,2026-12-06T21:02:56Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,betmgm,player_reception_yds,RJ Harvey,Over,17.5,-115,2026-12-06T21:02:56Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,betmgm,player_reception_yds,RJ Harvey,Under,17.5,-115,2026-12-06T21:02:56Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,betmgm,player_reception_yds,Ollie Gordon II,Over,14.5,-115,2026-12-06T21:02:56Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,betmgm,player_reception_yds,Ollie Gordon II,Under,14.5,-115,2026-12-06T21:02:56Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,betmgm,player_rush_yds,Jonah Coleman,Over,77.5,-115,2026-12-06T21:02:56Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,betmgm,player_rush_yds,Jonah Coleman,Under,77.5,-115,2026-12-06T21:02:56Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,betmgm,player_rush_yds,RJ Harvey,Over,15.5,-115,2026-12-06T21:02:56Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,betmgm,player_rush_yds,RJ Harvey,Under,15.5,-115,2026-12-06T21:02:56Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,betmgm,player_rush_yds,Kyle McCord,Over,6.5,-120,2026-12-06T21:02:56Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,betmgm,player_rush_yds,Kyle McCord,Under,6.5,-110,2026-12-06T21:02:56Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,betmgm,player_rush_yds,Ollie Gordon II,Over,52.5,-115,2026-12-06T21:02:56Z
+2026-12-06T21:05:02Z,2026-12-06T21:10:00Z,5.0,9a55467e1cd6310ae2af20d8154612e1,Miami Dolphins,Denver Broncos,betmgm,player_rush_yds,Ollie Gordon II,Under,52.5,-115,2026-12-06T21:02:56Z
