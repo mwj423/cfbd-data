@@ -1457,3 +1457,137 @@ captured_utc,commence_time,minutes_to_kickoff,event_id,away_team,home_team,book,
 2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,betmgm,player_rush_yds,Jordan Mason,Under,55.5,-115,2026-12-06T21:19:46Z
 2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,betmgm,player_rush_yds,Jonathon Brooks,Over,6.5,-120,2026-12-06T21:19:46Z
 2026-12-06T21:20:02Z,2026-12-06T21:25:00Z,5.0,c186c605febd6370b292469c9151cfb3,Carolina Panthers,Minnesota Vikings,betmgm,player_rush_yds,Jonathon Brooks,Under,6.5,-111,2026-12-06T21:19:46Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,draftkings,player_pass_yds,C.J. Stroud,Over,218.5,-112,2026-12-07T01:14:53Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,draftkings,player_pass_yds,C.J. Stroud,Under,218.5,-112,2026-12-07T01:14:53Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,draftkings,player_pass_yds,Mason Rudolph,Over,159.5,-111,2026-12-07T01:14:53Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,draftkings,player_pass_yds,Mason Rudolph,Under,159.5,-113,2026-12-07T01:14:53Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,draftkings,player_reception_yds,Nico Collins,Over,59.5,-110,2026-12-07T01:14:53Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,draftkings,player_reception_yds,Nico Collins,Under,59.5,-114,2026-12-07T01:14:53Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,draftkings,player_reception_yds,DK Metcalf,Over,31.5,-110,2026-12-07T01:14:53Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,draftkings,player_reception_yds,DK Metcalf,Under,31.5,-114,2026-12-07T01:14:53Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,draftkings,player_reception_yds,Tank Dell,Over,25.5,-112,2026-12-07T01:14:53Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,draftkings,player_reception_yds,Tank Dell,Under,25.5,-112,2026-12-07T01:14:53Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,draftkings,player_reception_yds,Xavier Hutchinson,Over,24.5,-115,2026-12-07T01:14:53Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,draftkings,player_reception_yds,Xavier Hutchinson,Under,24.5,-109,2026-12-07T01:14:53Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,draftkings,player_reception_yds,Dalton Schultz,Over,24.5,-112,2026-12-07T01:14:53Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,draftkings,player_reception_yds,Dalton Schultz,Under,24.5,-112,2026-12-07T01:14:53Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,draftkings,player_reception_yds,Germie Bernard,Over,22.5,-115,2026-12-07T01:14:53Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,draftkings,player_reception_yds,Germie Bernard,Under,22.5,-109,2026-12-07T01:14:53Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,draftkings,player_reception_yds,Marvin Harrison Jr.,Over,22.5,-112,2026-12-07T01:14:53Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,draftkings,player_reception_yds,Marvin Harrison Jr.,Under,22.5,-112,2026-12-07T01:14:53Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,draftkings,player_reception_yds,Pat Freiermuth,Over,15.5,-114,2026-12-07T01:14:53Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,draftkings,player_reception_yds,Pat Freiermuth,Under,15.5,-110,2026-12-07T01:14:53Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,draftkings,player_reception_yds,Jaylen Warren,Over,15.5,-112,2026-12-07T01:14:53Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,draftkings,player_reception_yds,Jaylen Warren,Under,15.5,-112,2026-12-07T01:14:53Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,draftkings,player_reception_yds,Michael Pittman Jr.,Over,15.5,-112,2026-12-07T01:14:53Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,draftkings,player_reception_yds,Michael Pittman Jr.,Under,15.5,-112,2026-12-07T01:14:53Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,draftkings,player_reception_yds,Darnell Washington,Over,11.5,-115,2026-12-07T01:14:53Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,draftkings,player_reception_yds,Darnell Washington,Under,11.5,-109,2026-12-07T01:14:53Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,draftkings,player_reception_yds,Woody Marks,Over,10.5,-119,2026-12-07T01:14:53Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,draftkings,player_reception_yds,Woody Marks,Under,10.5,-105,2026-12-07T01:14:53Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,draftkings,player_reception_yds,David Montgomery,Over,9.5,-113,2026-12-07T01:14:53Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,draftkings,player_reception_yds,David Montgomery,Under,9.5,-111,2026-12-07T01:14:53Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,draftkings,player_reception_yds,Rico Dowdle,Over,8.5,-116,2026-12-07T01:14:53Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,draftkings,player_reception_yds,Rico Dowdle,Under,8.5,-108,2026-12-07T01:14:53Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,draftkings,player_reception_yds,Roman Wilson,Over,1.5,-113,2026-12-07T01:14:53Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,draftkings,player_reception_yds,Roman Wilson,Under,1.5,-111,2026-12-07T01:14:53Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,draftkings,player_rush_yds,Jaylen Warren,Over,62.5,-110,2026-12-07T01:14:53Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,draftkings,player_rush_yds,Jaylen Warren,Under,62.5,-114,2026-12-07T01:14:53Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,draftkings,player_rush_yds,David Montgomery,Over,39.5,-114,2026-12-07T01:14:53Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,draftkings,player_rush_yds,David Montgomery,Under,39.5,-110,2026-12-07T01:14:53Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,draftkings,player_rush_yds,Rico Dowdle,Over,36.5,-108,2026-12-07T01:14:53Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,draftkings,player_rush_yds,Rico Dowdle,Under,36.5,-116,2026-12-07T01:14:53Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,draftkings,player_rush_yds,Woody Marks,Over,25.5,-110,2026-12-07T01:14:53Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,draftkings,player_rush_yds,Woody Marks,Under,25.5,-114,2026-12-07T01:14:53Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,draftkings,player_rush_yds,C.J. Stroud,Over,12.5,-118,2026-12-07T01:14:53Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,draftkings,player_rush_yds,C.J. Stroud,Under,12.5,-106,2026-12-07T01:14:53Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,draftkings,player_rush_yds,Mason Rudolph,Over,5.5,-119,2026-12-07T01:14:53Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,draftkings,player_rush_yds,Mason Rudolph,Under,5.5,-105,2026-12-07T01:14:53Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,fanduel,player_pass_yds,Mason Rudolph,Over,159.5,-113,2026-12-07T01:14:30Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,fanduel,player_pass_yds,Mason Rudolph,Under,159.5,-113,2026-12-07T01:14:30Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,fanduel,player_pass_yds,C.J. Stroud,Over,215.5,-113,2026-12-07T01:14:30Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,fanduel,player_pass_yds,C.J. Stroud,Under,215.5,-113,2026-12-07T01:14:30Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,fanduel,player_reception_yds,Darnell Washington,Over,13.5,-113,2026-12-07T01:14:30Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,fanduel,player_reception_yds,Darnell Washington,Under,13.5,-113,2026-12-07T01:14:30Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,fanduel,player_reception_yds,Woody Marks,Over,10.5,-113,2026-12-07T01:14:30Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,fanduel,player_reception_yds,Woody Marks,Under,10.5,-113,2026-12-07T01:14:30Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,fanduel,player_reception_yds,Jaylen Warren,Over,15.5,-113,2026-12-07T01:14:30Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,fanduel,player_reception_yds,Jaylen Warren,Under,15.5,-113,2026-12-07T01:14:30Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,fanduel,player_reception_yds,DK Metcalf,Over,32.5,-113,2026-12-07T01:14:30Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,fanduel,player_reception_yds,DK Metcalf,Under,32.5,-113,2026-12-07T01:14:30Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,fanduel,player_reception_yds,Pat Freiermuth,Over,15.5,-113,2026-12-07T01:14:30Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,fanduel,player_reception_yds,Pat Freiermuth,Under,15.5,-113,2026-12-07T01:14:30Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,fanduel,player_reception_yds,Michael Pittman Jr.,Over,16.5,-113,2026-12-07T01:14:30Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,fanduel,player_reception_yds,Michael Pittman Jr.,Under,16.5,-113,2026-12-07T01:14:30Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,fanduel,player_reception_yds,Marvin Harrison Jr.,Over,22.5,-113,2026-12-07T01:14:30Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,fanduel,player_reception_yds,Marvin Harrison Jr.,Under,22.5,-113,2026-12-07T01:14:30Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,fanduel,player_reception_yds,Rico Dowdle,Over,8.5,-113,2026-12-07T01:14:30Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,fanduel,player_reception_yds,Rico Dowdle,Under,8.5,-113,2026-12-07T01:14:30Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,fanduel,player_reception_yds,Dalton Schultz,Over,23.5,-113,2026-12-07T01:14:30Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,fanduel,player_reception_yds,Dalton Schultz,Under,23.5,-113,2026-12-07T01:14:30Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,fanduel,player_reception_yds,David Montgomery,Over,9.5,-113,2026-12-07T01:14:30Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,fanduel,player_reception_yds,David Montgomery,Under,9.5,-113,2026-12-07T01:14:30Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,fanduel,player_reception_yds,Nico Collins,Over,56.5,-113,2026-12-07T01:14:30Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,fanduel,player_reception_yds,Nico Collins,Under,56.5,-113,2026-12-07T01:14:30Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,fanduel,player_reception_yds,Germie Bernard,Over,23.5,-113,2026-12-07T01:14:30Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,fanduel,player_reception_yds,Germie Bernard,Under,23.5,-113,2026-12-07T01:14:30Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,fanduel,player_reception_yds,Roman Wilson,Over,4.5,102,2026-12-07T01:14:30Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,fanduel,player_reception_yds,Roman Wilson,Under,4.5,-130,2026-12-07T01:14:30Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,fanduel,player_reception_yds,Xavier Hutchinson,Over,22.5,-113,2026-12-07T01:14:30Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,fanduel,player_reception_yds,Xavier Hutchinson,Under,22.5,-113,2026-12-07T01:14:30Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,fanduel,player_rush_yds,C.J. Stroud,Over,12.5,-113,2026-12-07T01:14:30Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,fanduel,player_rush_yds,C.J. Stroud,Under,12.5,-113,2026-12-07T01:14:30Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,fanduel,player_rush_yds,David Montgomery,Over,40.5,-113,2026-12-07T01:14:30Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,fanduel,player_rush_yds,David Montgomery,Under,40.5,-113,2026-12-07T01:14:30Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,fanduel,player_rush_yds,Jaylen Warren,Over,62.5,-113,2026-12-07T01:14:30Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,fanduel,player_rush_yds,Jaylen Warren,Under,62.5,-113,2026-12-07T01:14:30Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,fanduel,player_rush_yds,Rico Dowdle,Over,36.5,-113,2026-12-07T01:14:30Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,fanduel,player_rush_yds,Rico Dowdle,Under,36.5,-113,2026-12-07T01:14:30Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,fanduel,player_rush_yds,Woody Marks,Over,25.5,-113,2026-12-07T01:14:30Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,fanduel,player_rush_yds,Woody Marks,Under,25.5,-113,2026-12-07T01:14:30Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,fanduel,player_rush_yds,Mason Rudolph,Over,6.5,-120,2026-12-07T01:14:30Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,fanduel,player_rush_yds,Mason Rudolph,Under,6.5,-106,2026-12-07T01:14:30Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,betmgm,player_pass_yds,C.J. Stroud,Over,218.5,-115,2026-12-07T01:14:24Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,betmgm,player_pass_yds,C.J. Stroud,Under,218.5,-115,2026-12-07T01:14:24Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,betmgm,player_pass_yds,Mason Rudolph,Over,159.5,-115,2026-12-07T01:14:24Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,betmgm,player_pass_yds,Mason Rudolph,Under,159.5,-115,2026-12-07T01:14:24Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,betmgm,player_reception_yds,Dalton Schultz,Over,24.5,-115,2026-12-07T01:14:24Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,betmgm,player_reception_yds,Dalton Schultz,Under,24.5,-115,2026-12-07T01:14:24Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,betmgm,player_reception_yds,Rico Dowdle,Over,8.5,-115,2026-12-07T01:14:24Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,betmgm,player_reception_yds,Rico Dowdle,Under,8.5,-115,2026-12-07T01:14:24Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,betmgm,player_reception_yds,Xavier Hutchinson,Over,24.5,-115,2026-12-07T01:14:24Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,betmgm,player_reception_yds,Xavier Hutchinson,Under,24.5,-115,2026-12-07T01:14:24Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,betmgm,player_reception_yds,Marvin Harrison Jr.,Over,23.5,-115,2026-12-07T01:14:24Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,betmgm,player_reception_yds,Marvin Harrison Jr.,Under,23.5,-115,2026-12-07T01:14:24Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,betmgm,player_reception_yds,Jaylen Warren,Over,15.5,-115,2026-12-07T01:14:24Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,betmgm,player_reception_yds,Jaylen Warren,Under,15.5,-115,2026-12-07T01:14:24Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,betmgm,player_reception_yds,Pat Freiermuth,Over,16.5,-110,2026-12-07T01:14:24Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,betmgm,player_reception_yds,Pat Freiermuth,Under,16.5,-120,2026-12-07T01:14:24Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,betmgm,player_reception_yds,Michael Pittman Jr.,Over,15.5,-111,2026-12-07T01:14:24Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,betmgm,player_reception_yds,Michael Pittman Jr.,Under,15.5,-118,2026-12-07T01:14:24Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,betmgm,player_reception_yds,Nico Collins,Over,57.5,-115,2026-12-07T01:14:24Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,betmgm,player_reception_yds,Nico Collins,Under,57.5,-115,2026-12-07T01:14:24Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,betmgm,player_reception_yds,Darnell Washington,Over,13.5,-115,2026-12-07T01:14:24Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,betmgm,player_reception_yds,Darnell Washington,Under,13.5,-115,2026-12-07T01:14:24Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,betmgm,player_reception_yds,David Montgomery,Over,9.5,-120,2026-12-07T01:14:24Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,betmgm,player_reception_yds,David Montgomery,Under,9.5,-110,2026-12-07T01:14:24Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,betmgm,player_reception_yds,Germie Bernard,Over,23.5,-115,2026-12-07T01:14:24Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,betmgm,player_reception_yds,Germie Bernard,Under,23.5,-115,2026-12-07T01:14:24Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,betmgm,player_reception_yds,DK Metcalf,Over,31.5,-118,2026-12-07T01:14:24Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,betmgm,player_reception_yds,DK Metcalf,Under,31.5,-111,2026-12-07T01:14:24Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,betmgm,player_reception_yds,Woody Marks,Over,9.5,-125,2026-12-07T01:14:24Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,betmgm,player_reception_yds,Woody Marks,Under,9.5,-105,2026-12-07T01:14:24Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,betmgm,player_reception_yds,Roman Wilson,Over,1.5,-118,2026-12-07T01:14:24Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,betmgm,player_reception_yds,Roman Wilson,Under,1.5,-111,2026-12-07T01:14:24Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,betmgm,player_rush_yds,Mason Rudolph,Over,5.5,-120,2026-12-07T01:14:24Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,betmgm,player_rush_yds,Mason Rudolph,Under,5.5,-110,2026-12-07T01:14:24Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,betmgm,player_rush_yds,Jaylen Warren,Over,62.5,100,2026-12-07T01:14:24Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,betmgm,player_rush_yds,Jaylen Warren,Under,62.5,-135,2026-12-07T01:14:24Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,betmgm,player_rush_yds,C.J. Stroud,Over,12.5,-125,2026-12-07T01:14:24Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,betmgm,player_rush_yds,C.J. Stroud,Under,12.5,-105,2026-12-07T01:14:24Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,betmgm,player_rush_yds,Rico Dowdle,Over,37.5,-115,2026-12-07T01:14:24Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,betmgm,player_rush_yds,Rico Dowdle,Under,37.5,-115,2026-12-07T01:14:24Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,betmgm,player_rush_yds,Woody Marks,Over,24.5,-115,2026-12-07T01:14:24Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,betmgm,player_rush_yds,Woody Marks,Under,24.5,-115,2026-12-07T01:14:24Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,betmgm,player_rush_yds,David Montgomery,Over,39.5,-120,2026-12-07T01:14:24Z
+2026-12-07T01:15:02Z,2026-12-07T01:22:00Z,7.0,26bf8e165d2d273ed0772a355f07ab16,Houston Texans,Pittsburgh Steelers,betmgm,player_rush_yds,David Montgomery,Under,39.5,-111,2026-12-07T01:14:24Z
