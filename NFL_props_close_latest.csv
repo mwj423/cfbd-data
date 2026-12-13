@@ -1833,3 +1833,361 @@ captured_utc,commence_time,minutes_to_kickoff,event_id,away_team,home_team,book,
 2026-12-11T01:15:02Z,2026-12-11T01:20:00Z,5.0,01548e41e7ba5318bb25c9bc2a32f73d,Minnesota Vikings,New England Patriots,betmgm,player_rush_yds,Jordan Mason,Under,48.5,-115,2026-12-11T01:14:35Z
 2026-12-11T01:15:02Z,2026-12-11T01:20:00Z,5.0,01548e41e7ba5318bb25c9bc2a32f73d,Minnesota Vikings,New England Patriots,betmgm,player_rush_yds,Tommy DeVito,Over,18.5,105,2026-12-11T01:14:35Z
 2026-12-11T01:15:02Z,2026-12-11T01:20:00Z,5.0,01548e41e7ba5318bb25c9bc2a32f73d,Minnesota Vikings,New England Patriots,betmgm,player_rush_yds,Tommy DeVito,Under,18.5,-140,2026-12-11T01:14:35Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,draftkings,player_pass_yds,Bryce Young,Over,247.5,-111,2026-12-13T17:55:34Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,draftkings,player_pass_yds,Bryce Young,Under,247.5,-113,2026-12-13T17:55:34Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,draftkings,player_pass_yds,Spencer Rattler,Over,186.5,-111,2026-12-13T17:55:34Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,draftkings,player_pass_yds,Spencer Rattler,Under,186.5,-113,2026-12-13T17:55:34Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,draftkings,player_reception_yds,Tetairoa McMillan,Over,69.5,-114,2026-12-13T17:55:34Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,draftkings,player_reception_yds,Tetairoa McMillan,Under,69.5,-110,2026-12-13T17:55:34Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,draftkings,player_reception_yds,Chris Olave,Over,63.5,-113,2026-12-13T17:55:34Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,draftkings,player_reception_yds,Chris Olave,Under,63.5,-111,2026-12-13T17:55:34Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,draftkings,player_reception_yds,Jalen Coker,Over,50.5,-114,2026-12-13T17:55:34Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,draftkings,player_reception_yds,Jalen Coker,Under,50.5,-110,2026-12-13T17:55:34Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,draftkings,player_reception_yds,Jordyn Tyson,Over,33.5,-109,2026-12-13T17:55:34Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,draftkings,player_reception_yds,Jordyn Tyson,Under,33.5,-115,2026-12-13T17:55:34Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,draftkings,player_reception_yds,Devaughn Vele,Over,29.5,-115,2026-12-13T17:55:34Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,draftkings,player_reception_yds,Devaughn Vele,Under,29.5,-109,2026-12-13T17:55:34Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,draftkings,player_reception_yds,Tommy Tremble,Over,26.5,-110,2026-12-13T17:55:34Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,draftkings,player_reception_yds,Tommy Tremble,Under,26.5,-114,2026-12-13T17:55:34Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,draftkings,player_reception_yds,Chuba Hubbard,Over,21.5,-113,2026-12-13T17:55:34Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,draftkings,player_reception_yds,Chuba Hubbard,Under,21.5,-111,2026-12-13T17:55:34Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,draftkings,player_reception_yds,Mitchell Evans,Over,16.5,-117,2026-12-13T17:55:34Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,draftkings,player_reception_yds,Mitchell Evans,Under,16.5,-108,2026-12-13T17:55:34Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,draftkings,player_reception_yds,Juwan Johnson,Over,13.5,-114,2026-12-13T17:55:34Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,draftkings,player_reception_yds,Juwan Johnson,Under,13.5,-110,2026-12-13T17:55:34Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,draftkings,player_reception_yds,Noah Fant,Over,13.5,-107,2026-12-13T17:55:34Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,draftkings,player_reception_yds,Noah Fant,Under,13.5,-117,2026-12-13T17:55:34Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,draftkings,player_reception_yds,Travis Etienne Jr.,Over,9.5,-116,2026-12-13T17:55:34Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,draftkings,player_reception_yds,Travis Etienne Jr.,Under,9.5,-108,2026-12-13T17:55:34Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,draftkings,player_reception_yds,John Metchie III,Over,9.5,-113,2026-12-13T17:55:34Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,draftkings,player_reception_yds,John Metchie III,Under,9.5,-111,2026-12-13T17:55:34Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,draftkings,player_reception_yds,Alvin Kamara,Over,5.5,-109,2026-12-13T17:55:34Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,draftkings,player_reception_yds,Alvin Kamara,Under,5.5,-115,2026-12-13T17:55:34Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,draftkings,player_rush_yds,Chuba Hubbard,Over,84.5,-114,2026-12-13T17:55:34Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,draftkings,player_rush_yds,Chuba Hubbard,Under,84.5,-110,2026-12-13T17:55:34Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,draftkings,player_rush_yds,Travis Etienne Jr.,Over,50.5,-111,2026-12-13T17:55:34Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,draftkings,player_rush_yds,Travis Etienne Jr.,Under,50.5,-113,2026-12-13T17:55:34Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,draftkings,player_rush_yds,Audric Estime,Over,34.5,-110,2026-12-13T17:55:34Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,draftkings,player_rush_yds,Audric Estime,Under,34.5,-114,2026-12-13T17:55:34Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,draftkings,player_rush_yds,Spencer Rattler,Over,15.5,-112,2026-12-13T17:55:34Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,draftkings,player_rush_yds,Spencer Rattler,Under,15.5,-112,2026-12-13T17:55:34Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,draftkings,player_rush_yds,Jonathon Brooks,Over,13.5,-114,2026-12-13T17:55:34Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,draftkings,player_rush_yds,Jonathon Brooks,Under,13.5,-110,2026-12-13T17:55:34Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,draftkings,player_rush_yds,Alvin Kamara,Over,2.5,-125,2026-12-13T17:55:34Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,draftkings,player_rush_yds,Alvin Kamara,Under,2.5,100,2026-12-13T17:55:34Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,draftkings,player_rush_yds,Bryce Young,Over,2.5,-108,2026-12-13T17:55:34Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,draftkings,player_rush_yds,Bryce Young,Under,2.5,-116,2026-12-13T17:55:34Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,fanduel,player_pass_yds,Bryce Young,Over,251.5,-113,2026-12-13T17:55:26Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,fanduel,player_pass_yds,Bryce Young,Under,251.5,-113,2026-12-13T17:55:26Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,fanduel,player_pass_yds,Spencer Rattler,Over,189.5,-113,2026-12-13T17:55:26Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,fanduel,player_pass_yds,Spencer Rattler,Under,189.5,-113,2026-12-13T17:55:26Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,fanduel,player_reception_yds,Juwan Johnson,Over,14.5,-113,2026-12-13T17:55:26Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,fanduel,player_reception_yds,Juwan Johnson,Under,14.5,-113,2026-12-13T17:55:26Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,fanduel,player_reception_yds,Chuba Hubbard,Over,20.5,-113,2026-12-13T17:55:26Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,fanduel,player_reception_yds,Chuba Hubbard,Under,20.5,-113,2026-12-13T17:55:26Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,fanduel,player_reception_yds,Alvin Kamara,Over,5.5,-102,2026-12-13T17:55:26Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,fanduel,player_reception_yds,Alvin Kamara,Under,5.5,-125,2026-12-13T17:55:26Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,fanduel,player_reception_yds,Travis Etienne Jr.,Over,9.5,-113,2026-12-13T17:55:26Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,fanduel,player_reception_yds,Travis Etienne Jr.,Under,9.5,-113,2026-12-13T17:55:26Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,fanduel,player_reception_yds,Noah Fant,Over,11.5,-120,2026-12-13T17:55:26Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,fanduel,player_reception_yds,Noah Fant,Under,11.5,-106,2026-12-13T17:55:26Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,fanduel,player_reception_yds,Tommy Tremble,Over,25.5,-113,2026-12-13T17:55:26Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,fanduel,player_reception_yds,Tommy Tremble,Under,25.5,-113,2026-12-13T17:55:26Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,fanduel,player_reception_yds,Mitchell Evans,Over,17.5,-113,2026-12-13T17:55:26Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,fanduel,player_reception_yds,Mitchell Evans,Under,17.5,-113,2026-12-13T17:55:26Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,fanduel,player_reception_yds,John Metchie III,Over,12.5,-113,2026-12-13T17:55:26Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,fanduel,player_reception_yds,John Metchie III,Under,12.5,-113,2026-12-13T17:55:26Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,fanduel,player_reception_yds,Tetairoa McMillan,Over,68.5,-113,2026-12-13T17:55:26Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,fanduel,player_reception_yds,Tetairoa McMillan,Under,68.5,-113,2026-12-13T17:55:26Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,fanduel,player_reception_yds,Jordyn Tyson,Over,33.5,-113,2026-12-13T17:55:26Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,fanduel,player_reception_yds,Jordyn Tyson,Under,33.5,-113,2026-12-13T17:55:26Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,fanduel,player_reception_yds,Jalen Coker,Over,50.5,-113,2026-12-13T17:55:26Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,fanduel,player_reception_yds,Jalen Coker,Under,50.5,-113,2026-12-13T17:55:26Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,fanduel,player_reception_yds,Devaughn Vele,Over,30.5,-113,2026-12-13T17:55:26Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,fanduel,player_reception_yds,Devaughn Vele,Under,30.5,-113,2026-12-13T17:55:26Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,fanduel,player_reception_yds,Chris Olave,Over,61.5,-113,2026-12-13T17:55:26Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,fanduel,player_reception_yds,Chris Olave,Under,61.5,-113,2026-12-13T17:55:26Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,fanduel,player_rush_yds,Jonathon Brooks,Over,12.5,-113,2026-12-13T17:55:26Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,fanduel,player_rush_yds,Jonathon Brooks,Under,12.5,-113,2026-12-13T17:55:26Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,fanduel,player_rush_yds,Bryce Young,Over,2.5,-115,2026-12-13T17:55:26Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,fanduel,player_rush_yds,Bryce Young,Under,2.5,-111,2026-12-13T17:55:26Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,fanduel,player_rush_yds,Travis Etienne Jr.,Over,47.5,-113,2026-12-13T17:55:26Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,fanduel,player_rush_yds,Travis Etienne Jr.,Under,47.5,-113,2026-12-13T17:55:26Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,fanduel,player_rush_yds,Alvin Kamara,Over,2.5,-128,2026-12-13T17:55:26Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,fanduel,player_rush_yds,Alvin Kamara,Under,2.5,100,2026-12-13T17:55:26Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,fanduel,player_rush_yds,Chuba Hubbard,Over,84.5,-113,2026-12-13T17:55:26Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,fanduel,player_rush_yds,Chuba Hubbard,Under,84.5,-113,2026-12-13T17:55:26Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,fanduel,player_rush_yds,Spencer Rattler,Over,15.5,-113,2026-12-13T17:55:26Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,fanduel,player_rush_yds,Spencer Rattler,Under,15.5,-113,2026-12-13T17:55:26Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,fanduel,player_rush_yds,Audric Estime,Over,35.5,-113,2026-12-13T17:55:26Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,fanduel,player_rush_yds,Audric Estime,Under,35.5,-113,2026-12-13T17:55:26Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,betmgm,player_pass_yds,Bryce Young,Over,245.5,-125,2026-12-13T17:54:33Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,betmgm,player_pass_yds,Bryce Young,Under,245.5,-105,2026-12-13T17:54:33Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,betmgm,player_pass_yds,Spencer Rattler,Over,193.5,-105,2026-12-13T17:54:33Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,betmgm,player_pass_yds,Spencer Rattler,Under,193.5,-125,2026-12-13T17:54:33Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,betmgm,player_reception_yds,Jalen Coker,Over,50.5,-115,2026-12-13T17:54:33Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,betmgm,player_reception_yds,Jalen Coker,Under,50.5,-115,2026-12-13T17:54:33Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,betmgm,player_reception_yds,Tetairoa McMillan,Over,70.5,-115,2026-12-13T17:54:33Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,betmgm,player_reception_yds,Tetairoa McMillan,Under,70.5,-115,2026-12-13T17:54:33Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,betmgm,player_reception_yds,Jordyn Tyson,Over,33.5,-115,2026-12-13T17:54:33Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,betmgm,player_reception_yds,Jordyn Tyson,Under,33.5,-115,2026-12-13T17:54:33Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,betmgm,player_reception_yds,Chuba Hubbard,Over,20.5,-120,2026-12-13T17:54:33Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,betmgm,player_reception_yds,Chuba Hubbard,Under,20.5,-110,2026-12-13T17:54:33Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,betmgm,player_reception_yds,Travis Etienne Jr.,Over,9.5,-110,2026-12-13T17:54:33Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,betmgm,player_reception_yds,Travis Etienne Jr.,Under,9.5,-120,2026-12-13T17:54:33Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,betmgm,player_reception_yds,Juwan Johnson,Over,14.5,-115,2026-12-13T17:54:33Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,betmgm,player_reception_yds,Juwan Johnson,Under,14.5,-115,2026-12-13T17:54:33Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,betmgm,player_reception_yds,Chris Olave,Over,62.5,-115,2026-12-13T17:54:33Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,betmgm,player_reception_yds,Chris Olave,Under,62.5,-115,2026-12-13T17:54:33Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,betmgm,player_reception_yds,Devaughn Vele,Over,29.5,-120,2026-12-13T17:54:33Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,betmgm,player_reception_yds,Devaughn Vele,Under,29.5,-111,2026-12-13T17:54:33Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,betmgm,player_reception_yds,Noah Fant,Over,11.5,-120,2026-12-13T17:54:33Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,betmgm,player_reception_yds,Noah Fant,Under,11.5,-110,2026-12-13T17:54:33Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,betmgm,player_reception_yds,Alvin Kamara,Over,4.5,-120,2026-12-13T17:54:33Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,betmgm,player_reception_yds,Alvin Kamara,Under,4.5,-110,2026-12-13T17:54:33Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,betmgm,player_reception_yds,John Metchie III,Over,11.5,-115,2026-12-13T17:54:33Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,betmgm,player_reception_yds,John Metchie III,Under,11.5,-115,2026-12-13T17:54:33Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,betmgm,player_reception_yds,Tommy Tremble,Over,26.5,-120,2026-12-13T17:54:33Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,betmgm,player_reception_yds,Tommy Tremble,Under,26.5,-110,2026-12-13T17:54:33Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,betmgm,player_rush_yds,Spencer Rattler,Over,17.5,100,2026-12-13T17:54:33Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,betmgm,player_rush_yds,Spencer Rattler,Under,17.5,-135,2026-12-13T17:54:33Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,betmgm,player_rush_yds,Chuba Hubbard,Over,85.5,-115,2026-12-13T17:54:33Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,betmgm,player_rush_yds,Chuba Hubbard,Under,85.5,-115,2026-12-13T17:54:33Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,betmgm,player_rush_yds,Jonathon Brooks,Over,11.5,-120,2026-12-13T17:54:33Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,betmgm,player_rush_yds,Jonathon Brooks,Under,11.5,-110,2026-12-13T17:54:33Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,betmgm,player_rush_yds,Travis Etienne Jr.,Over,48.5,-115,2026-12-13T17:54:33Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,betmgm,player_rush_yds,Travis Etienne Jr.,Under,48.5,-115,2026-12-13T17:54:33Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,betmgm,player_rush_yds,Audric Estime,Over,34.5,-120,2026-12-13T17:54:33Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,dcc7b377d3b3ec990304612bbef47d3d,New Orleans Saints,Carolina Panthers,betmgm,player_rush_yds,Audric Estime,Under,34.5,-110,2026-12-13T17:54:33Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,draftkings,player_pass_yds,C.J. Stroud,Over,260.5,-113,2026-12-13T17:54:49Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,draftkings,player_pass_yds,C.J. Stroud,Under,260.5,-111,2026-12-13T17:54:49Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,draftkings,player_pass_yds,Jayden Daniels,Over,230.5,-111,2026-12-13T17:54:49Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,draftkings,player_pass_yds,Jayden Daniels,Under,230.5,-113,2026-12-13T17:54:49Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,draftkings,player_reception_yds,Nico Collins,Over,61.5,-110,2026-12-13T17:54:49Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,draftkings,player_reception_yds,Nico Collins,Under,61.5,-114,2026-12-13T17:54:49Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,draftkings,player_reception_yds,Stefon Diggs,Over,51.5,-111,2026-12-13T17:54:49Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,draftkings,player_reception_yds,Stefon Diggs,Under,51.5,-113,2026-12-13T17:54:49Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,draftkings,player_reception_yds,Chig Okonkwo,Over,40.5,-110,2026-12-13T17:54:49Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,draftkings,player_reception_yds,Chig Okonkwo,Under,40.5,-114,2026-12-13T17:54:49Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,draftkings,player_reception_yds,Treylon Burks,Over,33.5,-114,2026-12-13T17:54:49Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,draftkings,player_reception_yds,Treylon Burks,Under,33.5,-110,2026-12-13T17:54:49Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,draftkings,player_reception_yds,Tank Dell,Over,32.5,-115,2026-12-13T17:54:49Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,draftkings,player_reception_yds,Tank Dell,Under,32.5,-110,2026-12-13T17:54:49Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,draftkings,player_reception_yds,Xavier Hutchinson,Over,32.5,-111,2026-12-13T17:54:49Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,draftkings,player_reception_yds,Xavier Hutchinson,Under,32.5,-113,2026-12-13T17:54:49Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,draftkings,player_reception_yds,Marvin Harrison Jr.,Over,30.5,-115,2026-12-13T17:54:49Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,draftkings,player_reception_yds,Marvin Harrison Jr.,Under,30.5,-109,2026-12-13T17:54:49Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,draftkings,player_reception_yds,Dalton Schultz,Over,20.5,-110,2026-12-13T17:54:49Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,draftkings,player_reception_yds,Dalton Schultz,Under,20.5,-114,2026-12-13T17:54:49Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,draftkings,player_reception_yds,Dyami Brown,Over,18.5,-112,2026-12-13T17:54:49Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,draftkings,player_reception_yds,Dyami Brown,Under,18.5,-112,2026-12-13T17:54:49Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,draftkings,player_reception_yds,Woody Marks,Over,14.5,-112,2026-12-13T17:54:49Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,draftkings,player_reception_yds,Woody Marks,Under,14.5,-111,2026-12-13T17:54:49Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,draftkings,player_reception_yds,Austin Ekeler,Over,13.5,-109,2026-12-13T17:54:49Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,draftkings,player_reception_yds,Austin Ekeler,Under,13.5,-115,2026-12-13T17:54:49Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,draftkings,player_reception_yds,Marlin Klein,Over,12.5,-117,2026-12-13T17:54:49Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,draftkings,player_reception_yds,Marlin Klein,Under,12.5,-107,2026-12-13T17:54:49Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,draftkings,player_reception_yds,Van Jefferson,Over,11.5,-108,2026-12-13T17:54:49Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,draftkings,player_reception_yds,Van Jefferson,Under,11.5,-116,2026-12-13T17:54:49Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,draftkings,player_reception_yds,Jacory Croskey-Merritt,Over,8.5,-119,2026-12-13T17:54:49Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,draftkings,player_reception_yds,Jacory Croskey-Merritt,Under,8.5,-106,2026-12-13T17:54:49Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,draftkings,player_rush_yds,Jacory Croskey-Merritt,Over,47.5,-110,2026-12-13T17:54:49Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,draftkings,player_rush_yds,Jacory Croskey-Merritt,Under,47.5,-114,2026-12-13T17:54:49Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,draftkings,player_rush_yds,Woody Marks,Over,45.5,-111,2026-12-13T17:54:49Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,draftkings,player_rush_yds,Woody Marks,Under,45.5,-113,2026-12-13T17:54:49Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,draftkings,player_rush_yds,Jayden Daniels,Over,27.5,-110,2026-12-13T17:54:49Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,draftkings,player_rush_yds,Jayden Daniels,Under,27.5,-114,2026-12-13T17:54:49Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,draftkings,player_rush_yds,Jawhar Jordan,Over,20.5,-114,2026-12-13T17:54:49Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,draftkings,player_rush_yds,Jawhar Jordan,Under,20.5,-110,2026-12-13T17:54:49Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,draftkings,player_rush_yds,Austin Ekeler,Over,15.5,-106,2026-12-13T17:54:49Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,draftkings,player_rush_yds,Austin Ekeler,Under,15.5,-118,2026-12-13T17:54:49Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,draftkings,player_rush_yds,C.J. Stroud,Over,11.5,-112,2026-12-13T17:54:49Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,draftkings,player_rush_yds,C.J. Stroud,Under,11.5,-112,2026-12-13T17:54:49Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,fanduel,player_pass_yds,C.J. Stroud,Over,262.5,-113,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,fanduel,player_pass_yds,C.J. Stroud,Under,262.5,-113,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,fanduel,player_pass_yds,Jayden Daniels,Over,233.5,-113,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,fanduel,player_pass_yds,Jayden Daniels,Under,233.5,-113,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,fanduel,player_reception_yds,Marlin Klein,Over,12.5,-113,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,fanduel,player_reception_yds,Marlin Klein,Under,12.5,-113,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,fanduel,player_reception_yds,Marvin Harrison Jr.,Over,30.5,-113,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,fanduel,player_reception_yds,Marvin Harrison Jr.,Under,30.5,-113,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,fanduel,player_reception_yds,Jacory Croskey-Merritt,Over,8.5,-113,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,fanduel,player_reception_yds,Jacory Croskey-Merritt,Under,8.5,-113,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,fanduel,player_reception_yds,Woody Marks,Over,15.5,-113,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,fanduel,player_reception_yds,Woody Marks,Under,15.5,-113,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,fanduel,player_reception_yds,Austin Ekeler,Over,12.5,-113,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,fanduel,player_reception_yds,Austin Ekeler,Under,12.5,-113,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,fanduel,player_reception_yds,Dyami Brown,Over,18.5,-113,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,fanduel,player_reception_yds,Dyami Brown,Under,18.5,-113,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,fanduel,player_reception_yds,Tank Dell,Over,33.5,-113,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,fanduel,player_reception_yds,Tank Dell,Under,33.5,-113,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,fanduel,player_reception_yds,Treylon Burks,Over,32.5,-113,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,fanduel,player_reception_yds,Treylon Burks,Under,32.5,-113,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,fanduel,player_reception_yds,Chig Okonkwo,Over,39.5,-113,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,fanduel,player_reception_yds,Chig Okonkwo,Under,39.5,-113,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,fanduel,player_reception_yds,Stefon Diggs,Over,50.5,-113,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,fanduel,player_reception_yds,Stefon Diggs,Under,50.5,-113,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,fanduel,player_reception_yds,Dalton Schultz,Over,21.5,-113,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,fanduel,player_reception_yds,Dalton Schultz,Under,21.5,-113,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,fanduel,player_reception_yds,Van Jefferson,Over,13.5,-113,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,fanduel,player_reception_yds,Van Jefferson,Under,13.5,-113,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,fanduel,player_reception_yds,Xavier Hutchinson,Over,32.5,-113,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,fanduel,player_reception_yds,Xavier Hutchinson,Under,32.5,-113,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,fanduel,player_reception_yds,Nico Collins,Over,62.5,-113,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,fanduel,player_reception_yds,Nico Collins,Under,62.5,-113,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,fanduel,player_rush_yds,Jacory Croskey-Merritt,Over,47.5,-113,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,fanduel,player_rush_yds,Jacory Croskey-Merritt,Under,47.5,-113,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,fanduel,player_rush_yds,Jayden Daniels,Over,27.5,-113,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,fanduel,player_rush_yds,Jayden Daniels,Under,27.5,-113,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,fanduel,player_rush_yds,C.J. Stroud,Over,11.5,-113,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,fanduel,player_rush_yds,C.J. Stroud,Under,11.5,-113,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,fanduel,player_rush_yds,Woody Marks,Over,46.5,-113,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,fanduel,player_rush_yds,Woody Marks,Under,46.5,-113,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,fanduel,player_rush_yds,Jawhar Jordan,Over,20.5,-113,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,fanduel,player_rush_yds,Jawhar Jordan,Under,20.5,-113,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,fanduel,player_rush_yds,Austin Ekeler,Over,14.5,-113,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,fanduel,player_rush_yds,Austin Ekeler,Under,14.5,-113,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,betmgm,player_pass_yds,Jayden Daniels,Over,228.5,-115,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,betmgm,player_pass_yds,Jayden Daniels,Under,228.5,-115,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,betmgm,player_pass_yds,C.J. Stroud,Over,261.5,-115,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,betmgm,player_pass_yds,C.J. Stroud,Under,261.5,-115,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,betmgm,player_reception_yds,Jacory Croskey-Merritt,Over,9.5,-111,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,betmgm,player_reception_yds,Jacory Croskey-Merritt,Under,9.5,-120,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,betmgm,player_reception_yds,Tank Dell,Over,33.5,-115,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,betmgm,player_reception_yds,Tank Dell,Under,33.5,-115,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,betmgm,player_reception_yds,Austin Ekeler,Over,13.5,-115,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,betmgm,player_reception_yds,Austin Ekeler,Under,13.5,-115,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,betmgm,player_reception_yds,Nico Collins,Over,64.5,-115,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,betmgm,player_reception_yds,Nico Collins,Under,64.5,-115,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,betmgm,player_reception_yds,Stefon Diggs,Over,52.5,-115,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,betmgm,player_reception_yds,Stefon Diggs,Under,52.5,-115,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,betmgm,player_reception_yds,Chig Okonkwo,Over,41.5,-115,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,betmgm,player_reception_yds,Chig Okonkwo,Under,41.5,-115,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,betmgm,player_reception_yds,Treylon Burks,Over,35.5,-111,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,betmgm,player_reception_yds,Treylon Burks,Under,35.5,-118,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,betmgm,player_reception_yds,Dalton Schultz,Over,20.5,-115,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,betmgm,player_reception_yds,Dalton Schultz,Under,20.5,-115,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,betmgm,player_reception_yds,Marlin Klein,Over,12.5,-120,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,betmgm,player_reception_yds,Marlin Klein,Under,12.5,-110,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,betmgm,player_reception_yds,Marvin Harrison Jr.,Over,29.5,-115,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,betmgm,player_reception_yds,Marvin Harrison Jr.,Under,29.5,-115,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,betmgm,player_reception_yds,Xavier Hutchinson,Over,33.5,-110,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,betmgm,player_reception_yds,Xavier Hutchinson,Under,33.5,-120,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,betmgm,player_reception_yds,Woody Marks,Over,14.5,-115,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,betmgm,player_reception_yds,Woody Marks,Under,14.5,-115,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,betmgm,player_reception_yds,Van Jefferson,Over,11.5,-115,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,betmgm,player_reception_yds,Van Jefferson,Under,11.5,-115,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,betmgm,player_reception_yds,Dyami Brown,Over,18.5,-111,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,betmgm,player_reception_yds,Dyami Brown,Under,18.5,-120,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,betmgm,player_rush_yds,C.J. Stroud,Over,10.5,-115,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,betmgm,player_rush_yds,C.J. Stroud,Under,10.5,-115,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,betmgm,player_rush_yds,Austin Ekeler,Over,14.5,-120,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,betmgm,player_rush_yds,Austin Ekeler,Under,14.5,-110,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,betmgm,player_rush_yds,Jacory Croskey-Merritt,Over,50.5,100,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,betmgm,player_rush_yds,Jacory Croskey-Merritt,Under,50.5,-135,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,betmgm,player_rush_yds,Jayden Daniels,Over,27.5,-115,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,betmgm,player_rush_yds,Jayden Daniels,Under,27.5,-115,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,betmgm,player_rush_yds,Woody Marks,Over,46.5,-120,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,betmgm,player_rush_yds,Woody Marks,Under,46.5,-111,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,betmgm,player_rush_yds,Jawhar Jordan,Over,19.5,-120,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:00:00Z,4.3,5dc9cb8fba610d682dc670ae4e7d59f3,Houston Texans,Washington Commanders,betmgm,player_rush_yds,Jawhar Jordan,Under,19.5,-110,2026-12-13T17:55:25Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,draftkings,player_pass_yds,Shedeur Sanders,Over,192.5,-113,2026-12-13T17:53:16Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,draftkings,player_pass_yds,Shedeur Sanders,Under,192.5,-111,2026-12-13T17:53:16Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,draftkings,player_pass_yds,Andy Dalton,Over,167.5,-111,2026-12-13T17:53:16Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,draftkings,player_pass_yds,Andy Dalton,Under,167.5,-113,2026-12-13T17:53:16Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,draftkings,player_reception_yds,Drake London,Over,55.5,-113,2026-12-13T17:53:16Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,draftkings,player_reception_yds,Drake London,Under,55.5,-111,2026-12-13T17:53:16Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,draftkings,player_reception_yds,Harold Fannin Jr.,Over,42.5,-110,2026-12-13T17:53:16Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,draftkings,player_reception_yds,Harold Fannin Jr.,Under,42.5,-114,2026-12-13T17:53:16Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,draftkings,player_reception_yds,KC Concepcion,Over,35.5,-115,2026-12-13T17:53:16Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,draftkings,player_reception_yds,KC Concepcion,Under,35.5,-109,2026-12-13T17:53:16Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,draftkings,player_reception_yds,Denzel Boston,Over,32.5,-110,2026-12-13T17:53:16Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,draftkings,player_reception_yds,Denzel Boston,Under,32.5,-114,2026-12-13T17:53:16Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,draftkings,player_reception_yds,Bijan Robinson,Over,29.5,-116,2026-12-13T17:53:16Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,draftkings,player_reception_yds,Bijan Robinson,Under,29.5,-109,2026-12-13T17:53:16Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,draftkings,player_reception_yds,Kyle Pitts,Over,22.5,-109,2026-12-13T17:53:16Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,draftkings,player_reception_yds,Kyle Pitts,Under,22.5,-115,2026-12-13T17:53:16Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,draftkings,player_reception_yds,Dylan Sampson,Over,19.5,-116,2026-12-13T17:53:16Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,draftkings,player_reception_yds,Dylan Sampson,Under,19.5,-108,2026-12-13T17:53:16Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,draftkings,player_reception_yds,Jahan Dotson,Over,18.5,-116,2026-12-13T17:53:16Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,draftkings,player_reception_yds,Jahan Dotson,Under,18.5,-108,2026-12-13T17:53:16Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,draftkings,player_reception_yds,Jerry Jeudy,Over,14.5,-116,2026-12-13T17:53:16Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,draftkings,player_reception_yds,Jerry Jeudy,Under,14.5,-108,2026-12-13T17:53:16Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,draftkings,player_reception_yds,Zachariah Branch,Over,8.5,-118,2026-12-13T17:53:16Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,draftkings,player_reception_yds,Zachariah Branch,Under,8.5,-106,2026-12-13T17:53:16Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,draftkings,player_rush_yds,Bijan Robinson,Over,90.5,-112,2026-12-13T17:53:16Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,draftkings,player_rush_yds,Bijan Robinson,Under,90.5,-112,2026-12-13T17:53:16Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,draftkings,player_rush_yds,Dylan Sampson,Over,42.5,-110,2026-12-13T17:53:16Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,draftkings,player_rush_yds,Dylan Sampson,Under,42.5,-114,2026-12-13T17:53:16Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,draftkings,player_rush_yds,Raheim Sanders,Over,32.5,-114,2026-12-13T17:53:16Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,draftkings,player_rush_yds,Raheim Sanders,Under,32.5,-110,2026-12-13T17:53:16Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,draftkings,player_rush_yds,Shedeur Sanders,Over,28.5,-109,2026-12-13T17:53:16Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,draftkings,player_rush_yds,Shedeur Sanders,Under,28.5,-115,2026-12-13T17:53:16Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,draftkings,player_rush_yds,Andy Dalton,Over,1.5,-107,2026-12-13T17:53:16Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,draftkings,player_rush_yds,Andy Dalton,Under,1.5,-117,2026-12-13T17:53:16Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,fanduel,player_pass_yds,Andy Dalton,Over,172.5,-113,2026-12-13T17:55:27Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,fanduel,player_pass_yds,Andy Dalton,Under,172.5,-113,2026-12-13T17:55:27Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,fanduel,player_pass_yds,Shedeur Sanders,Over,189.5,-113,2026-12-13T17:55:27Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,fanduel,player_pass_yds,Shedeur Sanders,Under,189.5,-113,2026-12-13T17:55:27Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,fanduel,player_reception_yds,Zachariah Branch,Over,9.5,-102,2026-12-13T17:55:27Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,fanduel,player_reception_yds,Zachariah Branch,Under,9.5,-125,2026-12-13T17:55:27Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,fanduel,player_reception_yds,Harold Fannin Jr.,Over,42.5,-113,2026-12-13T17:55:27Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,fanduel,player_reception_yds,Harold Fannin Jr.,Under,42.5,-113,2026-12-13T17:55:27Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,fanduel,player_reception_yds,Jerry Jeudy,Over,15.5,-113,2026-12-13T17:55:27Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,fanduel,player_reception_yds,Jerry Jeudy,Under,15.5,-113,2026-12-13T17:55:27Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,fanduel,player_reception_yds,Bijan Robinson,Over,29.5,-113,2026-12-13T17:55:27Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,fanduel,player_reception_yds,Bijan Robinson,Under,29.5,-113,2026-12-13T17:55:27Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,fanduel,player_reception_yds,Drake London,Over,56.5,-113,2026-12-13T17:55:27Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,fanduel,player_reception_yds,Drake London,Under,56.5,-113,2026-12-13T17:55:27Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,fanduel,player_reception_yds,Dylan Sampson,Over,19.5,-113,2026-12-13T17:55:27Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,fanduel,player_reception_yds,Dylan Sampson,Under,19.5,-113,2026-12-13T17:55:27Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,fanduel,player_reception_yds,Jahan Dotson,Over,18.5,-113,2026-12-13T17:55:27Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,fanduel,player_reception_yds,Jahan Dotson,Under,18.5,-113,2026-12-13T17:55:27Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,fanduel,player_reception_yds,Denzel Boston,Over,30.5,-113,2026-12-13T17:55:27Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,fanduel,player_reception_yds,Denzel Boston,Under,30.5,-113,2026-12-13T17:55:27Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,fanduel,player_reception_yds,Kyle Pitts,Over,22.5,-113,2026-12-13T17:55:27Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,fanduel,player_reception_yds,Kyle Pitts,Under,22.5,-113,2026-12-13T17:55:27Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,fanduel,player_reception_yds,KC Concepcion,Over,34.5,-113,2026-12-13T17:55:27Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,fanduel,player_reception_yds,KC Concepcion,Under,34.5,-113,2026-12-13T17:55:27Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,fanduel,player_rush_yds,Raheim Sanders,Over,29.5,-113,2026-12-13T17:55:27Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,fanduel,player_rush_yds,Raheim Sanders,Under,29.5,-113,2026-12-13T17:55:27Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,fanduel,player_rush_yds,Shedeur Sanders,Over,29.5,-113,2026-12-13T17:55:27Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,fanduel,player_rush_yds,Shedeur Sanders,Under,29.5,-113,2026-12-13T17:55:27Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,fanduel,player_rush_yds,Dylan Sampson,Over,41.5,-113,2026-12-13T17:55:27Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,fanduel,player_rush_yds,Dylan Sampson,Under,41.5,-113,2026-12-13T17:55:27Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,fanduel,player_rush_yds,Bijan Robinson,Over,89.5,-113,2026-12-13T17:55:27Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,fanduel,player_rush_yds,Bijan Robinson,Under,89.5,-113,2026-12-13T17:55:27Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,fanduel,player_rush_yds,Andy Dalton,Over,0.5,-160,2026-12-13T17:55:27Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,fanduel,player_rush_yds,Andy Dalton,Under,0.5,124,2026-12-13T17:55:27Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,betmgm,player_pass_yds,Andy Dalton,Over,171.5,-115,2026-12-13T17:55:23Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,betmgm,player_pass_yds,Andy Dalton,Under,171.5,-115,2026-12-13T17:55:23Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,betmgm,player_pass_yds,Shedeur Sanders,Over,182.5,-115,2026-12-13T17:55:23Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,betmgm,player_pass_yds,Shedeur Sanders,Under,182.5,-115,2026-12-13T17:55:23Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,betmgm,player_reception_yds,Bijan Robinson,Over,28.5,-125,2026-12-13T17:55:23Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,betmgm,player_reception_yds,Bijan Robinson,Under,28.5,-105,2026-12-13T17:55:23Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,betmgm,player_reception_yds,Denzel Boston,Over,33.5,-111,2026-12-13T17:55:23Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,betmgm,player_reception_yds,Denzel Boston,Under,33.5,-118,2026-12-13T17:55:23Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,betmgm,player_reception_yds,Harold Fannin Jr.,Over,38.5,-140,2026-12-13T17:55:23Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,betmgm,player_reception_yds,Harold Fannin Jr.,Under,38.5,105,2026-12-13T17:55:23Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,betmgm,player_reception_yds,Drake London,Over,56.5,-115,2026-12-13T17:55:23Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,betmgm,player_reception_yds,Drake London,Under,56.5,-115,2026-12-13T17:55:23Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,betmgm,player_reception_yds,Jahan Dotson,Over,20.5,-111,2026-12-13T17:55:23Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,betmgm,player_reception_yds,Jahan Dotson,Under,20.5,-120,2026-12-13T17:55:23Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,betmgm,player_reception_yds,KC Concepcion,Over,34.5,-120,2026-12-13T17:55:23Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,betmgm,player_reception_yds,KC Concepcion,Under,34.5,-111,2026-12-13T17:55:23Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,betmgm,player_reception_yds,Zachariah Branch,Over,10.5,-120,2026-12-13T17:55:23Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,betmgm,player_reception_yds,Zachariah Branch,Under,10.5,-110,2026-12-13T17:55:23Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,betmgm,player_reception_yds,Dylan Sampson,Over,19.5,-111,2026-12-13T17:55:23Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,betmgm,player_reception_yds,Dylan Sampson,Under,19.5,-120,2026-12-13T17:55:23Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,betmgm,player_reception_yds,Kyle Pitts,Over,21.5,-115,2026-12-13T17:55:23Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,betmgm,player_reception_yds,Kyle Pitts,Under,21.5,-115,2026-12-13T17:55:23Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,betmgm,player_reception_yds,Jerry Jeudy,Over,14.5,100,2026-12-13T17:55:23Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,betmgm,player_reception_yds,Jerry Jeudy,Under,14.5,-135,2026-12-13T17:55:23Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,betmgm,player_rush_yds,Bijan Robinson,Over,90.5,-115,2026-12-13T17:55:23Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,betmgm,player_rush_yds,Bijan Robinson,Under,90.5,-115,2026-12-13T17:55:23Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,betmgm,player_rush_yds,Shedeur Sanders,Over,27.5,-135,2026-12-13T17:55:23Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,betmgm,player_rush_yds,Shedeur Sanders,Under,27.5,100,2026-12-13T17:55:23Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,betmgm,player_rush_yds,Raheim Sanders,Over,31.5,-115,2026-12-13T17:55:23Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,betmgm,player_rush_yds,Raheim Sanders,Under,31.5,-115,2026-12-13T17:55:23Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,betmgm,player_rush_yds,Dylan Sampson,Over,43.5,100,2026-12-13T17:55:23Z
+2026-12-13T17:55:43Z,2026-12-13T18:03:00Z,7.3,f7fba6b1804e02292ee0ce4738484258,Atlanta Falcons,Cleveland Browns,betmgm,player_rush_yds,Dylan Sampson,Under,43.5,-135,2026-12-13T17:55:23Z
