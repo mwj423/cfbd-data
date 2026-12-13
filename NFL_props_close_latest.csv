@@ -3039,3 +3039,257 @@ captured_utc,commence_time,minutes_to_kickoff,event_id,away_team,home_team,book,
 2026-12-13T21:05:43Z,2026-12-13T21:10:00Z,4.3,484c491dc1dee090d740ba077b7d9709,Los Angeles Chargers,Las Vegas Raiders,betmgm,player_rush_yds,Mike Washington Jr.,Under,29.5,-115,2026-12-13T21:05:23Z
 2026-12-13T21:05:43Z,2026-12-13T21:10:00Z,4.3,484c491dc1dee090d740ba077b7d9709,Los Angeles Chargers,Las Vegas Raiders,betmgm,player_rush_yds,Ashton Jeanty,Over,43.5,-115,2026-12-13T21:05:23Z
 2026-12-13T21:05:43Z,2026-12-13T21:10:00Z,4.3,484c491dc1dee090d740ba077b7d9709,Los Angeles Chargers,Las Vegas Raiders,betmgm,player_rush_yds,Ashton Jeanty,Under,43.5,-115,2026-12-13T21:05:23Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,draftkings,player_pass_yds,Sam Darnold,Over,216.5,-113,2026-12-13T21:19:03Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,draftkings,player_pass_yds,Sam Darnold,Under,216.5,-111,2026-12-13T21:19:03Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,draftkings,player_pass_yds,J.J. McCarthy,Over,189.5,-113,2026-12-13T21:19:03Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,draftkings,player_pass_yds,J.J. McCarthy,Under,189.5,-111,2026-12-13T21:19:03Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,draftkings,player_reception_yds,Jaxon Smith-Njigba,Over,99.5,-114,2026-12-13T21:19:03Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,draftkings,player_reception_yds,Jaxon Smith-Njigba,Under,99.5,-110,2026-12-13T21:19:03Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,draftkings,player_reception_yds,Malik Nabers,Over,60.5,-110,2026-12-13T21:19:03Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,draftkings,player_reception_yds,Malik Nabers,Under,60.5,-114,2026-12-13T21:19:03Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,draftkings,player_reception_yds,Isaiah Likely,Over,45.5,-109,2026-12-13T21:19:03Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,draftkings,player_reception_yds,Isaiah Likely,Under,45.5,-115,2026-12-13T21:19:03Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,draftkings,player_reception_yds,Malachi Fields,Over,32.5,-109,2026-12-13T21:19:03Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,draftkings,player_reception_yds,Malachi Fields,Under,32.5,-115,2026-12-13T21:19:03Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,draftkings,player_reception_yds,AJ Barner,Over,22.5,-114,2026-12-13T21:19:03Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,draftkings,player_reception_yds,AJ Barner,Under,22.5,-110,2026-12-13T21:19:03Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,draftkings,player_reception_yds,Cooper Kupp,Over,21.5,-111,2026-12-13T21:19:03Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,draftkings,player_reception_yds,Cooper Kupp,Under,21.5,-113,2026-12-13T21:19:03Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,draftkings,player_reception_yds,Rashid Shaheed,Over,19.5,-109,2026-12-13T21:19:03Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,draftkings,player_reception_yds,Rashid Shaheed,Under,19.5,-115,2026-12-13T21:19:03Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,draftkings,player_reception_yds,Darnell Mooney,Over,16.5,-108,2026-12-13T21:19:03Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,draftkings,player_reception_yds,Darnell Mooney,Under,16.5,-116,2026-12-13T21:19:03Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,draftkings,player_reception_yds,Zach Charbonnet,Over,13.5,-111,2026-12-13T21:19:03Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,draftkings,player_reception_yds,Zach Charbonnet,Under,13.5,-113,2026-12-13T21:19:03Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,draftkings,player_reception_yds,Cam Skattebo,Over,9.5,-106,2026-12-13T21:19:03Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,draftkings,player_reception_yds,Cam Skattebo,Under,9.5,-119,2026-12-13T21:19:03Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,draftkings,player_reception_yds,Tory Horton,Over,4.5,-115,2026-12-13T21:19:03Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,draftkings,player_reception_yds,Tory Horton,Under,4.5,-109,2026-12-13T21:19:03Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,draftkings,player_rush_yds,Zach Charbonnet,Over,75.5,-111,2026-12-13T21:19:03Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,draftkings,player_rush_yds,Zach Charbonnet,Under,75.5,-113,2026-12-13T21:19:03Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,draftkings,player_rush_yds,Cam Skattebo,Over,31.5,-110,2026-12-13T21:19:03Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,draftkings,player_rush_yds,Cam Skattebo,Under,31.5,-115,2026-12-13T21:19:03Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,draftkings,player_rush_yds,Emanuel Wilson,Over,25.5,-110,2026-12-13T21:19:03Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,draftkings,player_rush_yds,Emanuel Wilson,Under,25.5,-114,2026-12-13T21:19:03Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,draftkings,player_rush_yds,Tyrone Tracy Jr.,Over,14.5,-111,2026-12-13T21:19:03Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,draftkings,player_rush_yds,Tyrone Tracy Jr.,Under,14.5,-114,2026-12-13T21:19:03Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,draftkings,player_rush_yds,J.J. McCarthy,Over,13.5,-112,2026-12-13T21:19:03Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,draftkings,player_rush_yds,J.J. McCarthy,Under,13.5,-112,2026-12-13T21:19:03Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,draftkings,player_rush_yds,Sam Darnold,Over,7.5,-105,2026-12-13T21:19:03Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,draftkings,player_rush_yds,Sam Darnold,Under,7.5,-119,2026-12-13T21:19:03Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,fanduel,player_pass_yds,J.J. McCarthy,Over,195.5,-113,2026-12-13T21:20:04Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,fanduel,player_pass_yds,J.J. McCarthy,Under,195.5,-113,2026-12-13T21:20:04Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,fanduel,player_pass_yds,Sam Darnold,Over,217.5,-113,2026-12-13T21:20:04Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,fanduel,player_pass_yds,Sam Darnold,Under,217.5,-113,2026-12-13T21:20:04Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,fanduel,player_reception_yds,Rashid Shaheed,Over,18.5,-113,2026-12-13T21:20:04Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,fanduel,player_reception_yds,Rashid Shaheed,Under,18.5,-113,2026-12-13T21:20:04Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,fanduel,player_reception_yds,Malachi Fields,Over,32.5,-113,2026-12-13T21:20:04Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,fanduel,player_reception_yds,Malachi Fields,Under,32.5,-113,2026-12-13T21:20:04Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,fanduel,player_reception_yds,AJ Barner,Over,23.5,-113,2026-12-13T21:20:04Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,fanduel,player_reception_yds,AJ Barner,Under,23.5,-113,2026-12-13T21:20:04Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,fanduel,player_reception_yds,Isaiah Likely,Over,45.5,-113,2026-12-13T21:20:04Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,fanduel,player_reception_yds,Isaiah Likely,Under,45.5,-113,2026-12-13T21:20:04Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,fanduel,player_reception_yds,Malik Nabers,Over,59.5,-113,2026-12-13T21:20:04Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,fanduel,player_reception_yds,Malik Nabers,Under,59.5,-113,2026-12-13T21:20:04Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,fanduel,player_reception_yds,Cooper Kupp,Over,19.5,-113,2026-12-13T21:20:04Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,fanduel,player_reception_yds,Cooper Kupp,Under,19.5,-113,2026-12-13T21:20:04Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,fanduel,player_reception_yds,Darnell Mooney,Over,14.5,-113,2026-12-13T21:20:04Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,fanduel,player_reception_yds,Darnell Mooney,Under,14.5,-113,2026-12-13T21:20:04Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,fanduel,player_reception_yds,Tory Horton,Over,4.5,-106,2026-12-13T21:20:04Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,fanduel,player_reception_yds,Tory Horton,Under,4.5,-120,2026-12-13T21:20:04Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,fanduel,player_reception_yds,Zach Charbonnet,Over,11.5,-113,2026-12-13T21:20:04Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,fanduel,player_reception_yds,Zach Charbonnet,Under,11.5,-113,2026-12-13T21:20:04Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,fanduel,player_reception_yds,Cam Skattebo,Over,8.5,-113,2026-12-13T21:20:04Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,fanduel,player_reception_yds,Cam Skattebo,Under,8.5,-113,2026-12-13T21:20:04Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,fanduel,player_reception_yds,Jaxon Smith-Njigba,Over,99.5,-113,2026-12-13T21:20:04Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,fanduel,player_reception_yds,Jaxon Smith-Njigba,Under,99.5,-113,2026-12-13T21:20:04Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,fanduel,player_rush_yds,Tyrone Tracy Jr.,Over,13.5,-113,2026-12-13T21:20:04Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,fanduel,player_rush_yds,Tyrone Tracy Jr.,Under,13.5,-113,2026-12-13T21:20:04Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,fanduel,player_rush_yds,Zach Charbonnet,Over,72.5,-113,2026-12-13T21:20:04Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,fanduel,player_rush_yds,Zach Charbonnet,Under,72.5,-113,2026-12-13T21:20:04Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,fanduel,player_rush_yds,Sam Darnold,Over,8.5,-102,2026-12-13T21:20:04Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,fanduel,player_rush_yds,Sam Darnold,Under,8.5,-125,2026-12-13T21:20:04Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,fanduel,player_rush_yds,Cam Skattebo,Over,30.5,-113,2026-12-13T21:20:04Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,fanduel,player_rush_yds,Cam Skattebo,Under,30.5,-113,2026-12-13T21:20:04Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,fanduel,player_rush_yds,Emanuel Wilson,Over,24.5,-113,2026-12-13T21:20:04Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,fanduel,player_rush_yds,Emanuel Wilson,Under,24.5,-113,2026-12-13T21:20:04Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,fanduel,player_rush_yds,J.J. McCarthy,Over,13.5,-113,2026-12-13T21:20:04Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,fanduel,player_rush_yds,J.J. McCarthy,Under,13.5,-113,2026-12-13T21:20:04Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,betmgm,player_pass_yds,J.J. McCarthy,Over,191.5,-110,2026-12-13T21:19:38Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,betmgm,player_pass_yds,J.J. McCarthy,Under,191.5,-120,2026-12-13T21:19:38Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,betmgm,player_pass_yds,Sam Darnold,Over,218.5,-115,2026-12-13T21:19:38Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,betmgm,player_pass_yds,Sam Darnold,Under,218.5,-115,2026-12-13T21:19:38Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,betmgm,player_reception_yds,Rashid Shaheed,Over,20.5,-115,2026-12-13T21:19:38Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,betmgm,player_reception_yds,Rashid Shaheed,Under,20.5,-115,2026-12-13T21:19:38Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,betmgm,player_reception_yds,Jaxon Smith-Njigba,Over,98.5,-115,2026-12-13T21:19:38Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,betmgm,player_reception_yds,Jaxon Smith-Njigba,Under,98.5,-115,2026-12-13T21:19:38Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,betmgm,player_reception_yds,Cam Skattebo,Over,8.5,-120,2026-12-13T21:19:38Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,betmgm,player_reception_yds,Cam Skattebo,Under,8.5,-110,2026-12-13T21:19:38Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,betmgm,player_reception_yds,Isaiah Likely,Over,44.5,-115,2026-12-13T21:19:38Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,betmgm,player_reception_yds,Isaiah Likely,Under,44.5,-115,2026-12-13T21:19:38Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,betmgm,player_reception_yds,Malachi Fields,Over,30.5,-111,2026-12-13T21:19:38Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,betmgm,player_reception_yds,Malachi Fields,Under,30.5,-118,2026-12-13T21:19:38Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,betmgm,player_reception_yds,Darnell Mooney,Over,15.5,-120,2026-12-13T21:19:38Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,betmgm,player_reception_yds,Darnell Mooney,Under,15.5,-110,2026-12-13T21:19:38Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,betmgm,player_reception_yds,AJ Barner,Over,23.5,-115,2026-12-13T21:19:38Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,betmgm,player_reception_yds,AJ Barner,Under,23.5,-115,2026-12-13T21:19:38Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,betmgm,player_reception_yds,Cooper Kupp,Over,20.5,-115,2026-12-13T21:19:38Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,betmgm,player_reception_yds,Cooper Kupp,Under,20.5,-115,2026-12-13T21:19:38Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,betmgm,player_reception_yds,Malik Nabers,Over,60.5,-115,2026-12-13T21:19:38Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,betmgm,player_reception_yds,Malik Nabers,Under,60.5,-115,2026-12-13T21:19:38Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,betmgm,player_reception_yds,Zach Charbonnet,Over,13.5,-115,2026-12-13T21:19:38Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,betmgm,player_reception_yds,Zach Charbonnet,Under,13.5,-115,2026-12-13T21:19:38Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,betmgm,player_reception_yds,Tory Horton,Over,6.5,-111,2026-12-13T21:19:38Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,betmgm,player_reception_yds,Tory Horton,Under,6.5,-118,2026-12-13T21:19:38Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,betmgm,player_rush_yds,Sam Darnold,Over,6.5,-140,2026-12-13T21:19:38Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,betmgm,player_rush_yds,Sam Darnold,Under,6.5,105,2026-12-13T21:19:38Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,betmgm,player_rush_yds,Zach Charbonnet,Over,74.5,-115,2026-12-13T21:19:38Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,betmgm,player_rush_yds,Zach Charbonnet,Under,74.5,-115,2026-12-13T21:19:38Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,betmgm,player_rush_yds,J.J. McCarthy,Over,14.5,-115,2026-12-13T21:19:38Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,betmgm,player_rush_yds,J.J. McCarthy,Under,14.5,-115,2026-12-13T21:19:38Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,betmgm,player_rush_yds,Emanuel Wilson,Over,26.5,-105,2026-12-13T21:19:38Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,betmgm,player_rush_yds,Emanuel Wilson,Under,26.5,-125,2026-12-13T21:19:38Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,betmgm,player_rush_yds,Tyrone Tracy Jr.,Over,14.5,-110,2026-12-13T21:19:38Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,betmgm,player_rush_yds,Tyrone Tracy Jr.,Under,14.5,-120,2026-12-13T21:19:38Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,betmgm,player_rush_yds,Cam Skattebo,Over,30.5,-120,2026-12-13T21:19:38Z
+2026-12-13T21:20:43Z,2026-12-13T21:25:00Z,4.3,f5ab9d8455daf9e2a6c4c443fe0cd19f,New York Giants,Seattle Seahawks,betmgm,player_rush_yds,Cam Skattebo,Under,30.5,-110,2026-12-13T21:19:38Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,draftkings,player_pass_yds,Brock Purdy,Over,255.5,-113,2026-12-13T21:20:00Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,draftkings,player_pass_yds,Brock Purdy,Under,255.5,-111,2026-12-13T21:20:00Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,draftkings,player_pass_yds,Matthew Stafford,Over,208.5,-113,2026-12-13T21:20:00Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,draftkings,player_pass_yds,Matthew Stafford,Under,208.5,-111,2026-12-13T21:20:00Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,draftkings,player_reception_yds,Mike Evans,Over,56.5,-111,2026-12-13T21:20:00Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,draftkings,player_reception_yds,Mike Evans,Under,56.5,-113,2026-12-13T21:20:00Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,draftkings,player_reception_yds,Konata Mumpfield,Over,50.5,-114,2026-12-13T21:20:00Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,draftkings,player_reception_yds,Konata Mumpfield,Under,50.5,-110,2026-12-13T21:20:00Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,draftkings,player_reception_yds,George Kittle,Over,49.5,-112,2026-12-13T21:20:00Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,draftkings,player_reception_yds,George Kittle,Under,49.5,-112,2026-12-13T21:20:00Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,draftkings,player_reception_yds,Christian McCaffrey,Over,34.5,-111,2026-12-13T21:20:00Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,draftkings,player_reception_yds,Christian McCaffrey,Under,34.5,-113,2026-12-13T21:20:00Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,draftkings,player_reception_yds,Keenan Allen,Over,30.5,-115,2026-12-13T21:20:00Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,draftkings,player_reception_yds,Keenan Allen,Under,30.5,-109,2026-12-13T21:20:00Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,draftkings,player_reception_yds,Tyler Higbee,Over,29.5,-111,2026-12-13T21:20:00Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,draftkings,player_reception_yds,Tyler Higbee,Under,29.5,-113,2026-12-13T21:20:00Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,draftkings,player_reception_yds,Deebo Samuel,Over,27.5,-110,2026-12-13T21:20:00Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,draftkings,player_reception_yds,Deebo Samuel,Under,27.5,-114,2026-12-13T21:20:00Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,draftkings,player_reception_yds,Colby Parkinson,Over,22.5,-109,2026-12-13T21:20:00Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,draftkings,player_reception_yds,Colby Parkinson,Under,22.5,-115,2026-12-13T21:20:00Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,draftkings,player_reception_yds,Kyren Williams,Over,17.5,-113,2026-12-13T21:20:00Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,draftkings,player_reception_yds,Kyren Williams,Under,17.5,-111,2026-12-13T21:20:00Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,draftkings,player_reception_yds,Blake Corum,Over,15.5,-108,2026-12-13T21:20:00Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,draftkings,player_reception_yds,Blake Corum,Under,15.5,-116,2026-12-13T21:20:00Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,draftkings,player_reception_yds,Jordan Watkins,Over,11.5,-110,2026-12-13T21:20:00Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,draftkings,player_reception_yds,Jordan Watkins,Under,11.5,-114,2026-12-13T21:20:00Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,draftkings,player_reception_yds,Max Klare,Over,11.5,-108,2026-12-13T21:20:00Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,draftkings,player_reception_yds,Max Klare,Under,11.5,-117,2026-12-13T21:20:00Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,draftkings,player_reception_yds,Tutu Atwell,Over,6.5,-110,2026-12-13T21:20:00Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,draftkings,player_reception_yds,Tutu Atwell,Under,6.5,-114,2026-12-13T21:20:00Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,draftkings,player_reception_yds,CJ Daniels,Over,6.5,-109,2026-12-13T21:20:00Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,draftkings,player_reception_yds,CJ Daniels,Under,6.5,-115,2026-12-13T21:20:00Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,draftkings,player_reception_yds,Xavier Smith,Over,5.5,-112,2026-12-13T21:20:00Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,draftkings,player_reception_yds,Xavier Smith,Under,5.5,-112,2026-12-13T21:20:00Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,draftkings,player_rush_yds,Blake Corum,Over,77.5,-114,2026-12-13T21:20:00Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,draftkings,player_rush_yds,Blake Corum,Under,77.5,-110,2026-12-13T21:20:00Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,draftkings,player_rush_yds,Christian McCaffrey,Over,55.5,-115,2026-12-13T21:20:00Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,draftkings,player_rush_yds,Christian McCaffrey,Under,55.5,-109,2026-12-13T21:20:00Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,draftkings,player_rush_yds,Kyren Williams,Over,24.5,-109,2026-12-13T21:20:00Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,draftkings,player_rush_yds,Kyren Williams,Under,24.5,-115,2026-12-13T21:20:00Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,draftkings,player_rush_yds,Kaelon Black,Over,20.5,-108,2026-12-13T21:20:00Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,draftkings,player_rush_yds,Kaelon Black,Under,20.5,-116,2026-12-13T21:20:00Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,draftkings,player_rush_yds,Brock Purdy,Over,17.5,-115,2026-12-13T21:20:00Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,draftkings,player_rush_yds,Brock Purdy,Under,17.5,-109,2026-12-13T21:20:00Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,draftkings,player_rush_yds,Deebo Samuel,Over,9.5,-114,2026-12-13T21:20:00Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,draftkings,player_rush_yds,Deebo Samuel,Under,9.5,-110,2026-12-13T21:20:00Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,draftkings,player_rush_yds,Matthew Stafford,Over,0.5,-105,2026-12-13T21:20:00Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,draftkings,player_rush_yds,Matthew Stafford,Under,0.5,-119,2026-12-13T21:20:00Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,fanduel,player_pass_yds,Brock Purdy,Over,253.5,-113,2026-12-13T21:20:06Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,fanduel,player_pass_yds,Brock Purdy,Under,253.5,-113,2026-12-13T21:20:06Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,fanduel,player_pass_yds,Matthew Stafford,Over,205.5,-113,2026-12-13T21:20:06Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,fanduel,player_pass_yds,Matthew Stafford,Under,205.5,-113,2026-12-13T21:20:06Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,fanduel,player_reception_yds,Jordan Watkins,Over,9.5,-113,2026-12-13T21:20:06Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,fanduel,player_reception_yds,Jordan Watkins,Under,9.5,-113,2026-12-13T21:20:06Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,fanduel,player_reception_yds,Blake Corum,Over,15.5,-113,2026-12-13T21:20:06Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,fanduel,player_reception_yds,Blake Corum,Under,15.5,-113,2026-12-13T21:20:06Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,fanduel,player_reception_yds,Konata Mumpfield,Over,51.5,-113,2026-12-13T21:20:06Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,fanduel,player_reception_yds,Konata Mumpfield,Under,51.5,-113,2026-12-13T21:20:06Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,fanduel,player_reception_yds,Tyler Higbee,Over,27.5,-113,2026-12-13T21:20:06Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,fanduel,player_reception_yds,Tyler Higbee,Under,27.5,-113,2026-12-13T21:20:06Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,fanduel,player_reception_yds,Xavier Smith,Over,4.5,-113,2026-12-13T21:20:06Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,fanduel,player_reception_yds,Xavier Smith,Under,4.5,-113,2026-12-13T21:20:06Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,fanduel,player_reception_yds,Colby Parkinson,Over,22.5,-113,2026-12-13T21:20:06Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,fanduel,player_reception_yds,Colby Parkinson,Under,22.5,-113,2026-12-13T21:20:06Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,fanduel,player_reception_yds,Mike Evans,Over,55.5,-113,2026-12-13T21:20:06Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,fanduel,player_reception_yds,Mike Evans,Under,55.5,-113,2026-12-13T21:20:06Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,fanduel,player_reception_yds,CJ Daniels,Over,7.5,-113,2026-12-13T21:20:06Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,fanduel,player_reception_yds,CJ Daniels,Under,7.5,-113,2026-12-13T21:20:06Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,fanduel,player_reception_yds,Tutu Atwell,Over,5.5,-106,2026-12-13T21:20:06Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,fanduel,player_reception_yds,Tutu Atwell,Under,5.5,-120,2026-12-13T21:20:06Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,fanduel,player_reception_yds,Deebo Samuel,Over,27.5,-113,2026-12-13T21:20:06Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,fanduel,player_reception_yds,Deebo Samuel,Under,27.5,-113,2026-12-13T21:20:06Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,fanduel,player_reception_yds,Keenan Allen,Over,31.5,-113,2026-12-13T21:20:06Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,fanduel,player_reception_yds,Keenan Allen,Under,31.5,-113,2026-12-13T21:20:06Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,fanduel,player_reception_yds,Christian McCaffrey,Over,34.5,-113,2026-12-13T21:20:06Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,fanduel,player_reception_yds,Christian McCaffrey,Under,34.5,-113,2026-12-13T21:20:06Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,fanduel,player_reception_yds,Kyren Williams,Over,15.5,-113,2026-12-13T21:20:06Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,fanduel,player_reception_yds,Kyren Williams,Under,15.5,-113,2026-12-13T21:20:06Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,fanduel,player_reception_yds,Max Klare,Over,9.5,-113,2026-12-13T21:20:06Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,fanduel,player_reception_yds,Max Klare,Under,9.5,-113,2026-12-13T21:20:06Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,fanduel,player_reception_yds,George Kittle,Over,49.5,-113,2026-12-13T21:20:06Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,fanduel,player_reception_yds,George Kittle,Under,49.5,-113,2026-12-13T21:20:06Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,fanduel,player_rush_yds,Deebo Samuel,Over,9.5,-113,2026-12-13T21:20:06Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,fanduel,player_rush_yds,Deebo Samuel,Under,9.5,-113,2026-12-13T21:20:06Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,fanduel,player_rush_yds,Brock Purdy,Over,17.5,-113,2026-12-13T21:20:06Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,fanduel,player_rush_yds,Brock Purdy,Under,17.5,-113,2026-12-13T21:20:06Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,fanduel,player_rush_yds,Christian McCaffrey,Over,55.5,-113,2026-12-13T21:20:06Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,fanduel,player_rush_yds,Christian McCaffrey,Under,55.5,-113,2026-12-13T21:20:06Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,fanduel,player_rush_yds,Matthew Stafford,Over,0.5,-106,2026-12-13T21:20:06Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,fanduel,player_rush_yds,Matthew Stafford,Under,0.5,-120,2026-12-13T21:20:06Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,fanduel,player_rush_yds,Kyren Williams,Over,22.5,-113,2026-12-13T21:20:06Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,fanduel,player_rush_yds,Kyren Williams,Under,22.5,-113,2026-12-13T21:20:06Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,fanduel,player_rush_yds,Kaelon Black,Over,19.5,-113,2026-12-13T21:20:06Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,fanduel,player_rush_yds,Kaelon Black,Under,19.5,-113,2026-12-13T21:20:06Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,fanduel,player_rush_yds,Blake Corum,Over,76.5,-113,2026-12-13T21:20:06Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,fanduel,player_rush_yds,Blake Corum,Under,76.5,-113,2026-12-13T21:20:06Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,betmgm,player_pass_yds,Brock Purdy,Over,257.5,-115,2026-12-13T21:19:37Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,betmgm,player_pass_yds,Brock Purdy,Under,257.5,-115,2026-12-13T21:19:37Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,betmgm,player_pass_yds,Matthew Stafford,Over,202.5,-115,2026-12-13T21:19:37Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,betmgm,player_pass_yds,Matthew Stafford,Under,202.5,-115,2026-12-13T21:19:37Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,betmgm,player_reception_yds,Christian McCaffrey,Over,35.5,-115,2026-12-13T21:19:37Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,betmgm,player_reception_yds,Christian McCaffrey,Under,35.5,-115,2026-12-13T21:19:37Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,betmgm,player_reception_yds,CJ Daniels,Over,7.5,-115,2026-12-13T21:19:37Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,betmgm,player_reception_yds,CJ Daniels,Under,7.5,-115,2026-12-13T21:19:37Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,betmgm,player_reception_yds,Colby Parkinson,Over,22.5,-115,2026-12-13T21:19:37Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,betmgm,player_reception_yds,Colby Parkinson,Under,22.5,-115,2026-12-13T21:19:37Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,betmgm,player_reception_yds,Tutu Atwell,Over,5.5,-115,2026-12-13T21:19:37Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,betmgm,player_reception_yds,Tutu Atwell,Under,5.5,-115,2026-12-13T21:19:37Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,betmgm,player_reception_yds,Blake Corum,Over,15.5,-115,2026-12-13T21:19:37Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,betmgm,player_reception_yds,Blake Corum,Under,15.5,-115,2026-12-13T21:19:37Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,betmgm,player_reception_yds,George Kittle,Over,49.5,-115,2026-12-13T21:19:37Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,betmgm,player_reception_yds,George Kittle,Under,49.5,-115,2026-12-13T21:19:37Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,betmgm,player_reception_yds,Kyren Williams,Over,16.5,-105,2026-12-13T21:19:37Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,betmgm,player_reception_yds,Kyren Williams,Under,16.5,-125,2026-12-13T21:19:37Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,betmgm,player_reception_yds,Xavier Smith,Over,5.5,-120,2026-12-13T21:19:37Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,betmgm,player_reception_yds,Xavier Smith,Under,5.5,-110,2026-12-13T21:19:37Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,betmgm,player_reception_yds,Tyler Higbee,Over,30.5,105,2026-12-13T21:19:37Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,betmgm,player_reception_yds,Tyler Higbee,Under,30.5,-140,2026-12-13T21:19:37Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,betmgm,player_reception_yds,Max Klare,Over,11.5,-115,2026-12-13T21:19:37Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,betmgm,player_reception_yds,Max Klare,Under,11.5,-115,2026-12-13T21:19:37Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,betmgm,player_reception_yds,Konata Mumpfield,Over,48.5,-115,2026-12-13T21:19:37Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,betmgm,player_reception_yds,Konata Mumpfield,Under,48.5,-115,2026-12-13T21:19:37Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,betmgm,player_reception_yds,Deebo Samuel,Over,27.5,-125,2026-12-13T21:19:37Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,betmgm,player_reception_yds,Deebo Samuel,Under,27.5,-105,2026-12-13T21:19:37Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,betmgm,player_reception_yds,Jordan Watkins,Over,9.5,-110,2026-12-13T21:19:37Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,betmgm,player_reception_yds,Jordan Watkins,Under,9.5,-120,2026-12-13T21:19:37Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,betmgm,player_reception_yds,Mike Evans,Over,57.5,105,2026-12-13T21:19:37Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,betmgm,player_reception_yds,Mike Evans,Under,57.5,-140,2026-12-13T21:19:37Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,betmgm,player_reception_yds,Keenan Allen,Over,32.5,-115,2026-12-13T21:19:37Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,betmgm,player_reception_yds,Keenan Allen,Under,32.5,-115,2026-12-13T21:19:37Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,betmgm,player_rush_yds,Christian McCaffrey,Over,56.5,-115,2026-12-13T21:19:37Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,betmgm,player_rush_yds,Christian McCaffrey,Under,56.5,-115,2026-12-13T21:19:37Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,betmgm,player_rush_yds,Kyren Williams,Over,24.5,-105,2026-12-13T21:19:37Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,betmgm,player_rush_yds,Kyren Williams,Under,24.5,-125,2026-12-13T21:19:37Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,betmgm,player_rush_yds,Brock Purdy,Over,15.5,-125,2026-12-13T21:19:37Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,betmgm,player_rush_yds,Brock Purdy,Under,15.5,-105,2026-12-13T21:19:37Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,betmgm,player_rush_yds,Kaelon Black,Over,19.5,-125,2026-12-13T21:19:37Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,betmgm,player_rush_yds,Kaelon Black,Under,19.5,-105,2026-12-13T21:19:37Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,betmgm,player_rush_yds,Blake Corum,Over,77.5,-111,2026-12-13T21:19:37Z
+2026-12-13T21:20:43Z,2026-12-13T21:28:00Z,7.3,6174916c7e2df8d1b80a88cfbd259d44,Los Angeles Rams,San Francisco 49ers,betmgm,player_rush_yds,Blake Corum,Under,77.5,-120,2026-12-13T21:19:37Z
