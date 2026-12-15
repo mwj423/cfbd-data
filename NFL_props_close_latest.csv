@@ -3423,3 +3423,145 @@ captured_utc,commence_time,minutes_to_kickoff,event_id,away_team,home_team,book,
 2026-12-14T01:15:43Z,2026-12-14T01:22:00Z,6.3,c4877c048defcb80e0ab37c0688f37f6,Buffalo Bills,Green Bay Packers,betmgm,player_rush_yds,Josh Allen,Under,32.5,-115,2026-12-14T01:14:29Z
 2026-12-14T01:15:43Z,2026-12-14T01:22:00Z,6.3,c4877c048defcb80e0ab37c0688f37f6,Buffalo Bills,Green Bay Packers,betmgm,player_rush_yds,Josh Jacobs,Over,55.5,-110,2026-12-14T01:14:29Z
 2026-12-14T01:15:43Z,2026-12-14T01:22:00Z,6.3,c4877c048defcb80e0ab37c0688f37f6,Buffalo Bills,Green Bay Packers,betmgm,player_rush_yds,Josh Jacobs,Under,55.5,-120,2026-12-14T01:14:29Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,draftkings,player_pass_yds,Trevor Lawrence,Over,220.5,-113,2026-12-15T01:09:46Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,draftkings,player_pass_yds,Trevor Lawrence,Under,220.5,-111,2026-12-15T01:09:46Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,draftkings,player_pass_yds,Mason Rudolph,Over,179.5,-112,2026-12-15T01:09:46Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,draftkings,player_pass_yds,Mason Rudolph,Under,179.5,-112,2026-12-15T01:09:46Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,draftkings,player_reception_yds,Jakobi Meyers,Over,54.5,-111,2026-12-15T01:09:46Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,draftkings,player_reception_yds,Jakobi Meyers,Under,54.5,-113,2026-12-15T01:09:46Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,draftkings,player_reception_yds,DK Metcalf,Over,40.5,-110,2026-12-15T01:09:46Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,draftkings,player_reception_yds,DK Metcalf,Under,40.5,-114,2026-12-15T01:09:46Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,draftkings,player_reception_yds,Josh Cameron,Over,35.5,-112,2026-12-15T01:09:46Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,draftkings,player_reception_yds,Josh Cameron,Under,35.5,-112,2026-12-15T01:09:46Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,draftkings,player_reception_yds,Brenton Strange,Over,34.5,-113,2026-12-15T01:09:46Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,draftkings,player_reception_yds,Brenton Strange,Under,34.5,-111,2026-12-15T01:09:46Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,draftkings,player_reception_yds,Pat Freiermuth,Over,21.5,-108,2026-12-15T01:09:46Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,draftkings,player_reception_yds,Pat Freiermuth,Under,21.5,-116,2026-12-15T01:09:46Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,draftkings,player_reception_yds,Germie Bernard,Over,19.5,-115,2026-12-15T01:09:46Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,draftkings,player_reception_yds,Germie Bernard,Under,19.5,-109,2026-12-15T01:09:46Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,draftkings,player_reception_yds,Jaylen Warren,Over,17.5,-110,2026-12-15T01:09:46Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,draftkings,player_reception_yds,Jaylen Warren,Under,17.5,-114,2026-12-15T01:09:46Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,draftkings,player_reception_yds,Brian Thomas Jr,Over,14.5,-116,2026-12-15T01:09:46Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,draftkings,player_reception_yds,Brian Thomas Jr,Under,14.5,-108,2026-12-15T01:09:46Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,draftkings,player_reception_yds,Travis Hunter,Over,14.5,-111,2026-12-15T01:09:46Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,draftkings,player_reception_yds,Travis Hunter,Under,14.5,-113,2026-12-15T01:09:46Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,draftkings,player_reception_yds,Bhayshul Tuten,Over,13.5,-112,2026-12-15T01:09:46Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,draftkings,player_reception_yds,Bhayshul Tuten,Under,13.5,-112,2026-12-15T01:09:46Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,draftkings,player_reception_yds,Michael Pittman Jr.,Over,12.5,-110,2026-12-15T01:09:46Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,draftkings,player_reception_yds,Michael Pittman Jr.,Under,12.5,-114,2026-12-15T01:09:46Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,draftkings,player_reception_yds,Darnell Washington,Over,12.5,-109,2026-12-15T01:09:46Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,draftkings,player_reception_yds,Darnell Washington,Under,12.5,-115,2026-12-15T01:09:46Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,draftkings,player_reception_yds,Max Hurleman,Over,7.5,-113,2026-12-15T01:09:46Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,draftkings,player_reception_yds,Max Hurleman,Under,7.5,-111,2026-12-15T01:09:46Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,draftkings,player_reception_yds,Nate Boerkircher,Over,7.5,-112,2026-12-15T01:09:46Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,draftkings,player_reception_yds,Nate Boerkircher,Under,7.5,-112,2026-12-15T01:09:46Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,draftkings,player_reception_yds,Rico Dowdle,Over,6.5,-114,2026-12-15T01:09:46Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,draftkings,player_reception_yds,Rico Dowdle,Under,6.5,-110,2026-12-15T01:09:46Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,draftkings,player_rush_yds,Jaylen Warren,Over,56.5,-110,2026-12-15T01:09:46Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,draftkings,player_rush_yds,Jaylen Warren,Under,56.5,-114,2026-12-15T01:09:46Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,draftkings,player_rush_yds,Bhayshul Tuten,Over,49.5,-109,2026-12-15T01:09:46Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,draftkings,player_rush_yds,Bhayshul Tuten,Under,49.5,-115,2026-12-15T01:09:46Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,draftkings,player_rush_yds,Rico Dowdle,Over,27.5,-112,2026-12-15T01:09:46Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,draftkings,player_rush_yds,Rico Dowdle,Under,27.5,-112,2026-12-15T01:09:46Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,draftkings,player_rush_yds,J.K. Dobbins,Over,20.5,-117,2026-12-15T01:09:46Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,draftkings,player_rush_yds,J.K. Dobbins,Under,20.5,-107,2026-12-15T01:09:46Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,draftkings,player_rush_yds,Trevor Lawrence,Over,13.5,-117,2026-12-15T01:09:46Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,draftkings,player_rush_yds,Trevor Lawrence,Under,13.5,-107,2026-12-15T01:09:46Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,draftkings,player_rush_yds,Ameer Abdullah,Over,8.5,-114,2026-12-15T01:09:46Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,draftkings,player_rush_yds,Ameer Abdullah,Under,8.5,-110,2026-12-15T01:09:46Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,draftkings,player_rush_yds,Mason Rudolph,Over,4.5,-114,2026-12-15T01:09:46Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,draftkings,player_rush_yds,Mason Rudolph,Under,4.5,-110,2026-12-15T01:09:46Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,fanduel,player_pass_yds,Trevor Lawrence,Over,221.5,-113,2026-12-15T01:09:13Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,fanduel,player_pass_yds,Trevor Lawrence,Under,221.5,-113,2026-12-15T01:09:13Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,fanduel,player_pass_yds,Mason Rudolph,Over,181.5,-113,2026-12-15T01:09:13Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,fanduel,player_pass_yds,Mason Rudolph,Under,181.5,-113,2026-12-15T01:09:13Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,fanduel,player_reception_yds,DK Metcalf,Over,39.5,-113,2026-12-15T01:09:13Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,fanduel,player_reception_yds,DK Metcalf,Under,39.5,-113,2026-12-15T01:09:13Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,fanduel,player_reception_yds,Jakobi Meyers,Over,55.5,-113,2026-12-15T01:09:13Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,fanduel,player_reception_yds,Jakobi Meyers,Under,55.5,-113,2026-12-15T01:09:13Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,fanduel,player_reception_yds,Bhayshul Tuten,Over,13.5,-113,2026-12-15T01:09:13Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,fanduel,player_reception_yds,Bhayshul Tuten,Under,13.5,-113,2026-12-15T01:09:13Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,fanduel,player_reception_yds,Darnell Washington,Over,12.5,-113,2026-12-15T01:09:13Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,fanduel,player_reception_yds,Darnell Washington,Under,12.5,-113,2026-12-15T01:09:13Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,fanduel,player_reception_yds,Nate Boerkircher,Over,6.5,-113,2026-12-15T01:09:13Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,fanduel,player_reception_yds,Nate Boerkircher,Under,6.5,-113,2026-12-15T01:09:13Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,fanduel,player_reception_yds,Pat Freiermuth,Over,20.5,-113,2026-12-15T01:09:13Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,fanduel,player_reception_yds,Pat Freiermuth,Under,20.5,-113,2026-12-15T01:09:13Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,fanduel,player_reception_yds,Travis Hunter,Over,14.5,-113,2026-12-15T01:09:13Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,fanduel,player_reception_yds,Travis Hunter,Under,14.5,-113,2026-12-15T01:09:13Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,fanduel,player_reception_yds,Brian Thomas Jr,Over,15.5,-113,2026-12-15T01:09:13Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,fanduel,player_reception_yds,Brian Thomas Jr,Under,15.5,-113,2026-12-15T01:09:13Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,fanduel,player_reception_yds,Rico Dowdle,Over,5.5,-113,2026-12-15T01:09:13Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,fanduel,player_reception_yds,Rico Dowdle,Under,5.5,-113,2026-12-15T01:09:13Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,fanduel,player_reception_yds,Germie Bernard,Over,20.5,-113,2026-12-15T01:09:13Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,fanduel,player_reception_yds,Germie Bernard,Under,20.5,-113,2026-12-15T01:09:13Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,fanduel,player_reception_yds,Brenton Strange,Over,34.5,-113,2026-12-15T01:09:13Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,fanduel,player_reception_yds,Brenton Strange,Under,34.5,-113,2026-12-15T01:09:13Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,fanduel,player_reception_yds,Michael Pittman Jr.,Over,11.5,-113,2026-12-15T01:09:13Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,fanduel,player_reception_yds,Michael Pittman Jr.,Under,11.5,-113,2026-12-15T01:09:13Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,fanduel,player_reception_yds,Josh Cameron,Over,34.5,-113,2026-12-15T01:09:13Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,fanduel,player_reception_yds,Josh Cameron,Under,34.5,-113,2026-12-15T01:09:13Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,fanduel,player_reception_yds,Max Hurleman,Over,6.5,-113,2026-12-15T01:09:13Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,fanduel,player_reception_yds,Max Hurleman,Under,6.5,-113,2026-12-15T01:09:13Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,fanduel,player_reception_yds,Jaylen Warren,Over,18.5,-113,2026-12-15T01:09:13Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,fanduel,player_reception_yds,Jaylen Warren,Under,18.5,-113,2026-12-15T01:09:13Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,fanduel,player_rush_yds,Rico Dowdle,Over,26.5,-113,2026-12-15T01:09:13Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,fanduel,player_rush_yds,Rico Dowdle,Under,26.5,-113,2026-12-15T01:09:13Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,fanduel,player_rush_yds,J.K. Dobbins,Over,19.5,-113,2026-12-15T01:09:13Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,fanduel,player_rush_yds,J.K. Dobbins,Under,19.5,-113,2026-12-15T01:09:13Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,fanduel,player_rush_yds,Jaylen Warren,Over,54.5,-113,2026-12-15T01:09:13Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,fanduel,player_rush_yds,Jaylen Warren,Under,54.5,-113,2026-12-15T01:09:13Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,fanduel,player_rush_yds,Ameer Abdullah,Over,8.5,-113,2026-12-15T01:09:13Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,fanduel,player_rush_yds,Ameer Abdullah,Under,8.5,-113,2026-12-15T01:09:13Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,fanduel,player_rush_yds,Mason Rudolph,Over,5.5,-113,2026-12-15T01:09:13Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,fanduel,player_rush_yds,Mason Rudolph,Under,5.5,-113,2026-12-15T01:09:13Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,fanduel,player_rush_yds,Bhayshul Tuten,Over,47.5,-113,2026-12-15T01:09:13Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,fanduel,player_rush_yds,Bhayshul Tuten,Under,47.5,-113,2026-12-15T01:09:13Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,fanduel,player_rush_yds,Trevor Lawrence,Over,13.5,-113,2026-12-15T01:09:13Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,fanduel,player_rush_yds,Trevor Lawrence,Under,13.5,-113,2026-12-15T01:09:13Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,betmgm,player_pass_yds,Mason Rudolph,Over,176.5,-125,2026-12-15T01:09:06Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,betmgm,player_pass_yds,Mason Rudolph,Under,176.5,-105,2026-12-15T01:09:06Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,betmgm,player_pass_yds,Trevor Lawrence,Over,221.5,-115,2026-12-15T01:09:06Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,betmgm,player_pass_yds,Trevor Lawrence,Under,221.5,-115,2026-12-15T01:09:06Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,betmgm,player_reception_yds,Darnell Washington,Over,12.5,-110,2026-12-15T01:09:06Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,betmgm,player_reception_yds,Darnell Washington,Under,12.5,-120,2026-12-15T01:09:06Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,betmgm,player_reception_yds,Germie Bernard,Over,20.5,-115,2026-12-15T01:09:06Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,betmgm,player_reception_yds,Germie Bernard,Under,20.5,-115,2026-12-15T01:09:06Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,betmgm,player_reception_yds,DK Metcalf,Over,40.5,-115,2026-12-15T01:09:06Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,betmgm,player_reception_yds,DK Metcalf,Under,40.5,-115,2026-12-15T01:09:06Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,betmgm,player_reception_yds,Brenton Strange,Over,34.5,-111,2026-12-15T01:09:06Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,betmgm,player_reception_yds,Brenton Strange,Under,34.5,-118,2026-12-15T01:09:06Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,betmgm,player_reception_yds,Josh Cameron,Over,35.5,-115,2026-12-15T01:09:06Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,betmgm,player_reception_yds,Josh Cameron,Under,35.5,-115,2026-12-15T01:09:06Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,betmgm,player_reception_yds,Pat Freiermuth,Over,21.5,-115,2026-12-15T01:09:06Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,betmgm,player_reception_yds,Pat Freiermuth,Under,21.5,-115,2026-12-15T01:09:06Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,betmgm,player_reception_yds,Brian Thomas Jr,Over,16.5,-115,2026-12-15T01:09:06Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,betmgm,player_reception_yds,Brian Thomas Jr,Under,16.5,-115,2026-12-15T01:09:06Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,betmgm,player_reception_yds,Michael Pittman Jr.,Over,12.5,-111,2026-12-15T01:09:06Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,betmgm,player_reception_yds,Michael Pittman Jr.,Under,12.5,-118,2026-12-15T01:09:06Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,betmgm,player_reception_yds,Max Hurleman,Over,7.5,-115,2026-12-15T01:09:06Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,betmgm,player_reception_yds,Max Hurleman,Under,7.5,-115,2026-12-15T01:09:06Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,betmgm,player_reception_yds,Jaylen Warren,Over,16.5,-140,2026-12-15T01:09:06Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,betmgm,player_reception_yds,Jaylen Warren,Under,16.5,105,2026-12-15T01:09:06Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,betmgm,player_reception_yds,Jakobi Meyers,Over,55.5,-115,2026-12-15T01:09:06Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,betmgm,player_reception_yds,Jakobi Meyers,Under,55.5,-115,2026-12-15T01:09:06Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,betmgm,player_reception_yds,Rico Dowdle,Over,6.5,-118,2026-12-15T01:09:06Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,betmgm,player_reception_yds,Rico Dowdle,Under,6.5,-111,2026-12-15T01:09:06Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,betmgm,player_reception_yds,Nate Boerkircher,Over,7.5,-120,2026-12-15T01:09:06Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,betmgm,player_reception_yds,Nate Boerkircher,Under,7.5,-111,2026-12-15T01:09:06Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,betmgm,player_reception_yds,Travis Hunter,Over,16.5,-111,2026-12-15T01:09:06Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,betmgm,player_reception_yds,Travis Hunter,Under,16.5,-120,2026-12-15T01:09:06Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,betmgm,player_reception_yds,Bhayshul Tuten,Over,12.5,-125,2026-12-15T01:09:06Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,betmgm,player_reception_yds,Bhayshul Tuten,Under,12.5,-105,2026-12-15T01:09:06Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,betmgm,player_rush_yds,Jaylen Warren,Over,57.5,-115,2026-12-15T01:09:06Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,betmgm,player_rush_yds,Jaylen Warren,Under,57.5,-115,2026-12-15T01:09:06Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,betmgm,player_rush_yds,Mason Rudolph,Over,4.5,-115,2026-12-15T01:09:06Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,betmgm,player_rush_yds,Mason Rudolph,Under,4.5,-115,2026-12-15T01:09:06Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,betmgm,player_rush_yds,Bhayshul Tuten,Over,48.5,-120,2026-12-15T01:09:06Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,betmgm,player_rush_yds,Bhayshul Tuten,Under,48.5,-111,2026-12-15T01:09:06Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,betmgm,player_rush_yds,Trevor Lawrence,Over,13.5,-120,2026-12-15T01:09:06Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,betmgm,player_rush_yds,Trevor Lawrence,Under,13.5,-111,2026-12-15T01:09:06Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,betmgm,player_rush_yds,J.K. Dobbins,Over,19.5,-115,2026-12-15T01:09:06Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,betmgm,player_rush_yds,J.K. Dobbins,Under,19.5,-115,2026-12-15T01:09:06Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,betmgm,player_rush_yds,Rico Dowdle,Over,26.5,-120,2026-12-15T01:09:06Z
+2026-12-15T01:10:03Z,2026-12-15T01:18:00Z,7.9,690e2ee2ed5f0875f7cbaecdc51373f5,Pittsburgh Steelers,Jacksonville Jaguars,betmgm,player_rush_yds,Rico Dowdle,Under,26.5,-110,2026-12-15T01:09:06Z
