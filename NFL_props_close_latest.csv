@@ -4095,3 +4095,897 @@ captured_utc,commence_time,minutes_to_kickoff,event_id,away_team,home_team,book,
 2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,betmgm,player_rush_yds,Jawhar Jordan,Under,28.5,-115,2026-12-20T17:54:23Z
 2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,betmgm,player_rush_yds,Bhayshul Tuten,Over,60.5,-115,2026-12-20T17:54:23Z
 2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,betmgm,player_rush_yds,Bhayshul Tuten,Under,60.5,-115,2026-12-20T17:54:23Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,draftkings,player_pass_yds,Jayden Daniels,Over,215.5,-111,2026-12-20T17:59:03Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,draftkings,player_pass_yds,Jayden Daniels,Under,215.5,-113,2026-12-20T17:59:03Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,draftkings,player_pass_yds,Andy Dalton,Over,210.5,-114,2026-12-20T17:59:03Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,draftkings,player_pass_yds,Andy Dalton,Under,210.5,-110,2026-12-20T17:59:03Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,draftkings,player_reception_yds,Drake London,Over,80.5,-114,2026-12-20T17:59:03Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,draftkings,player_reception_yds,Drake London,Under,80.5,-110,2026-12-20T17:59:03Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,draftkings,player_reception_yds,Stefon Diggs,Over,49.5,-109,2026-12-20T17:59:03Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,draftkings,player_reception_yds,Stefon Diggs,Under,49.5,-115,2026-12-20T17:59:03Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,draftkings,player_reception_yds,Chig Okonkwo,Over,36.5,-109,2026-12-20T17:59:03Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,draftkings,player_reception_yds,Chig Okonkwo,Under,36.5,-115,2026-12-20T17:59:03Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,draftkings,player_reception_yds,Kyle Pitts,Over,34.5,-111,2026-12-20T17:59:03Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,draftkings,player_reception_yds,Kyle Pitts,Under,34.5,-113,2026-12-20T17:59:03Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,draftkings,player_reception_yds,Antonio Williams,Over,28.5,-114,2026-12-20T17:59:03Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,draftkings,player_reception_yds,Antonio Williams,Under,28.5,-110,2026-12-20T17:59:03Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,draftkings,player_reception_yds,Jahan Dotson,Over,26.5,-111,2026-12-20T17:59:03Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,draftkings,player_reception_yds,Jahan Dotson,Under,26.5,-113,2026-12-20T17:59:03Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,draftkings,player_reception_yds,Bijan Robinson,Over,26.5,-108,2026-12-20T17:59:03Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,draftkings,player_reception_yds,Bijan Robinson,Under,26.5,-116,2026-12-20T17:59:03Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,draftkings,player_reception_yds,Treylon Burks,Over,25.5,-114,2026-12-20T17:59:03Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,draftkings,player_reception_yds,Treylon Burks,Under,25.5,-110,2026-12-20T17:59:03Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,draftkings,player_reception_yds,Zachariah Branch,Over,21.5,-116,2026-12-20T17:59:03Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,draftkings,player_reception_yds,Zachariah Branch,Under,21.5,-108,2026-12-20T17:59:03Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,draftkings,player_reception_yds,Austin Ekeler,Over,11.5,-114,2026-12-20T17:59:03Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,draftkings,player_reception_yds,Austin Ekeler,Under,11.5,-110,2026-12-20T17:59:03Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,draftkings,player_reception_yds,Jacory Croskey-Merritt,Over,2.5,-116,2026-12-20T17:59:03Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,draftkings,player_reception_yds,Jacory Croskey-Merritt,Under,2.5,-108,2026-12-20T17:59:03Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,draftkings,player_rush_yds,Bijan Robinson,Over,77.5,-114,2026-12-20T17:59:03Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,draftkings,player_rush_yds,Bijan Robinson,Under,77.5,-110,2026-12-20T17:59:03Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,draftkings,player_rush_yds,Jacory Croskey-Merritt,Over,63.5,-112,2026-12-20T17:59:03Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,draftkings,player_rush_yds,Jacory Croskey-Merritt,Under,63.5,-112,2026-12-20T17:59:03Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,draftkings,player_rush_yds,Jayden Daniels,Over,29.5,-111,2026-12-20T17:59:03Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,draftkings,player_rush_yds,Jayden Daniels,Under,29.5,-113,2026-12-20T17:59:03Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,draftkings,player_rush_yds,Brian Robinson Jr.,Over,17.5,-117,2026-12-20T17:59:03Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,draftkings,player_rush_yds,Brian Robinson Jr.,Under,17.5,-108,2026-12-20T17:59:03Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,draftkings,player_rush_yds,Austin Ekeler,Over,17.5,-109,2026-12-20T17:59:03Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,draftkings,player_rush_yds,Austin Ekeler,Under,17.5,-115,2026-12-20T17:59:03Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,draftkings,player_rush_yds,Rachaad White,Over,9.5,-109,2026-12-20T17:59:03Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,draftkings,player_rush_yds,Rachaad White,Under,9.5,-115,2026-12-20T17:59:03Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,draftkings,player_rush_yds,Andy Dalton,Over,2.5,-103,2026-12-20T17:59:03Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,draftkings,player_rush_yds,Andy Dalton,Under,2.5,-121,2026-12-20T17:59:03Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,fanduel,player_pass_yds,Andy Dalton,Over,207.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,fanduel,player_pass_yds,Andy Dalton,Under,207.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,fanduel,player_pass_yds,Jayden Daniels,Over,215.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,fanduel,player_pass_yds,Jayden Daniels,Under,215.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,fanduel,player_reception_yds,Chig Okonkwo,Over,33.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,fanduel,player_reception_yds,Chig Okonkwo,Under,33.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,fanduel,player_reception_yds,Austin Ekeler,Over,10.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,fanduel,player_reception_yds,Austin Ekeler,Under,10.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,fanduel,player_reception_yds,Drake London,Over,78.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,fanduel,player_reception_yds,Drake London,Under,78.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,fanduel,player_reception_yds,Zachariah Branch,Over,22.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,fanduel,player_reception_yds,Zachariah Branch,Under,22.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,fanduel,player_reception_yds,Kyle Pitts,Over,34.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,fanduel,player_reception_yds,Kyle Pitts,Under,34.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,fanduel,player_reception_yds,Antonio Williams,Over,27.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,fanduel,player_reception_yds,Antonio Williams,Under,27.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,fanduel,player_reception_yds,Stefon Diggs,Over,47.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,fanduel,player_reception_yds,Stefon Diggs,Under,47.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,fanduel,player_reception_yds,Jacory Croskey-Merritt,Over,2.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,fanduel,player_reception_yds,Jacory Croskey-Merritt,Under,2.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,fanduel,player_reception_yds,Treylon Burks,Over,25.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,fanduel,player_reception_yds,Treylon Burks,Under,25.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,fanduel,player_reception_yds,Bijan Robinson,Over,28.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,fanduel,player_reception_yds,Bijan Robinson,Under,28.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,fanduel,player_reception_yds,Jahan Dotson,Over,24.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,fanduel,player_reception_yds,Jahan Dotson,Under,24.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,fanduel,player_rush_yds,Bijan Robinson,Over,76.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,fanduel,player_rush_yds,Bijan Robinson,Under,76.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,fanduel,player_rush_yds,Austin Ekeler,Over,17.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,fanduel,player_rush_yds,Austin Ekeler,Under,17.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,fanduel,player_rush_yds,Jayden Daniels,Over,31.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,fanduel,player_rush_yds,Jayden Daniels,Under,31.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,fanduel,player_rush_yds,Jacory Croskey-Merritt,Over,63.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,fanduel,player_rush_yds,Jacory Croskey-Merritt,Under,63.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,fanduel,player_rush_yds,Andy Dalton,Over,0.5,-128,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,fanduel,player_rush_yds,Andy Dalton,Under,0.5,100,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,fanduel,player_rush_yds,Rachaad White,Over,9.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,fanduel,player_rush_yds,Rachaad White,Under,9.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,fanduel,player_rush_yds,Brian Robinson Jr.,Over,16.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,fanduel,player_rush_yds,Brian Robinson Jr.,Under,16.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,betmgm,player_pass_yds,Jayden Daniels,Over,215.5,-115,2026-12-20T17:56:14Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,betmgm,player_pass_yds,Jayden Daniels,Under,215.5,-115,2026-12-20T17:56:14Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,betmgm,player_pass_yds,Andy Dalton,Over,211.5,-115,2026-12-20T17:56:14Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,betmgm,player_pass_yds,Andy Dalton,Under,211.5,-115,2026-12-20T17:56:14Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,betmgm,player_reception_yds,Drake London,Over,78.5,-115,2026-12-20T17:56:14Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,betmgm,player_reception_yds,Drake London,Under,78.5,-115,2026-12-20T17:56:14Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,betmgm,player_reception_yds,Kyle Pitts,Over,31.5,-115,2026-12-20T17:56:14Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,betmgm,player_reception_yds,Kyle Pitts,Under,31.5,-115,2026-12-20T17:56:14Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,betmgm,player_reception_yds,Stefon Diggs,Over,49.5,-115,2026-12-20T17:56:14Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,betmgm,player_reception_yds,Stefon Diggs,Under,49.5,-115,2026-12-20T17:56:14Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,betmgm,player_reception_yds,Bijan Robinson,Over,26.5,-115,2026-12-20T17:56:14Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,betmgm,player_reception_yds,Bijan Robinson,Under,26.5,-115,2026-12-20T17:56:14Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,betmgm,player_reception_yds,Jacory Croskey-Merritt,Over,3.5,-115,2026-12-20T17:56:14Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,betmgm,player_reception_yds,Jacory Croskey-Merritt,Under,3.5,-115,2026-12-20T17:56:14Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,betmgm,player_reception_yds,Jahan Dotson,Over,24.5,-111,2026-12-20T17:56:14Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,betmgm,player_reception_yds,Jahan Dotson,Under,24.5,-118,2026-12-20T17:56:14Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,betmgm,player_reception_yds,Austin Ekeler,Over,10.5,-120,2026-12-20T17:56:14Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,betmgm,player_reception_yds,Austin Ekeler,Under,10.5,-110,2026-12-20T17:56:14Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,betmgm,player_reception_yds,Treylon Burks,Over,26.5,-120,2026-12-20T17:56:14Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,betmgm,player_reception_yds,Treylon Burks,Under,26.5,-111,2026-12-20T17:56:14Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,betmgm,player_reception_yds,Zachariah Branch,Over,20.5,-115,2026-12-20T17:56:14Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,betmgm,player_reception_yds,Zachariah Branch,Under,20.5,-115,2026-12-20T17:56:14Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,betmgm,player_reception_yds,Chig Okonkwo,Over,35.5,-115,2026-12-20T17:56:14Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,betmgm,player_reception_yds,Chig Okonkwo,Under,35.5,-115,2026-12-20T17:56:14Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,betmgm,player_rush_yds,Austin Ekeler,Over,18.5,-115,2026-12-20T17:56:14Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,betmgm,player_rush_yds,Austin Ekeler,Under,18.5,-115,2026-12-20T17:56:14Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,betmgm,player_rush_yds,Brian Robinson Jr.,Over,16.5,-115,2026-12-20T17:56:14Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,betmgm,player_rush_yds,Brian Robinson Jr.,Under,16.5,-115,2026-12-20T17:56:14Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,betmgm,player_rush_yds,Bijan Robinson,Over,75.5,-115,2026-12-20T17:56:14Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,betmgm,player_rush_yds,Bijan Robinson,Under,75.5,-115,2026-12-20T17:56:14Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,betmgm,player_rush_yds,Jayden Daniels,Over,28.5,-115,2026-12-20T17:56:14Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,betmgm,player_rush_yds,Jayden Daniels,Under,28.5,-115,2026-12-20T17:56:14Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,betmgm,player_rush_yds,Rachaad White,Over,8.5,-120,2026-12-20T17:56:14Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,betmgm,player_rush_yds,Rachaad White,Under,8.5,-110,2026-12-20T17:56:14Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,betmgm,player_rush_yds,Jacory Croskey-Merritt,Over,65.5,-115,2026-12-20T17:56:14Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,5931eee49f5f2656a5344e1388a68816,Atlanta Falcons,Washington Commanders,betmgm,player_rush_yds,Jacory Croskey-Merritt,Under,65.5,-115,2026-12-20T17:56:14Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,draftkings,player_pass_yds,Jacoby Brissett,Over,230.5,-111,2026-12-20T17:59:44Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,draftkings,player_pass_yds,Jacoby Brissett,Under,230.5,-113,2026-12-20T17:59:44Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,draftkings,player_pass_yds,Mason Rudolph,Over,203.5,-113,2026-12-20T17:59:44Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,draftkings,player_pass_yds,Mason Rudolph,Under,203.5,-111,2026-12-20T17:59:44Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,draftkings,player_reception_yds,Zay Flowers,Over,81.5,-112,2026-12-20T17:59:44Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,draftkings,player_reception_yds,Zay Flowers,Under,81.5,-112,2026-12-20T17:59:44Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,draftkings,player_reception_yds,DK Metcalf,Over,49.5,-111,2026-12-20T17:59:44Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,draftkings,player_reception_yds,DK Metcalf,Under,49.5,-113,2026-12-20T17:59:44Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,draftkings,player_reception_yds,Pat Freiermuth,Over,28.5,-111,2026-12-20T17:59:44Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,draftkings,player_reception_yds,Pat Freiermuth,Under,28.5,-113,2026-12-20T17:59:44Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,draftkings,player_reception_yds,Rashod Bateman,Over,20.5,-112,2026-12-20T17:59:44Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,draftkings,player_reception_yds,Rashod Bateman,Under,20.5,-112,2026-12-20T17:59:44Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,draftkings,player_reception_yds,Justice Hill,Over,20.5,-109,2026-12-20T17:59:44Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,draftkings,player_reception_yds,Justice Hill,Under,20.5,-115,2026-12-20T17:59:44Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,draftkings,player_reception_yds,Germie Bernard,Over,19.5,-115,2026-12-20T17:59:44Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,draftkings,player_reception_yds,Germie Bernard,Under,19.5,-109,2026-12-20T17:59:44Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,draftkings,player_reception_yds,Mark Andrews,Over,19.5,-115,2026-12-20T17:59:44Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,draftkings,player_reception_yds,Mark Andrews,Under,19.5,-109,2026-12-20T17:59:44Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,draftkings,player_reception_yds,Ja'Kobi Lane,Over,18.5,-109,2026-12-20T17:59:44Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,draftkings,player_reception_yds,Ja'Kobi Lane,Under,18.5,-115,2026-12-20T17:59:44Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,draftkings,player_reception_yds,Jaylen Warren,Over,16.5,-108,2026-12-20T17:59:44Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,draftkings,player_reception_yds,Jaylen Warren,Under,16.5,-116,2026-12-20T17:59:44Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,draftkings,player_reception_yds,Darnell Washington,Over,15.5,-108,2026-12-20T17:59:44Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,draftkings,player_reception_yds,Darnell Washington,Under,15.5,-116,2026-12-20T17:59:44Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,draftkings,player_reception_yds,Josh Cuevas,Over,10.5,-116,2026-12-20T17:59:44Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,draftkings,player_reception_yds,Josh Cuevas,Under,10.5,-108,2026-12-20T17:59:44Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,draftkings,player_reception_yds,Michael Pittman Jr.,Over,10.5,-113,2026-12-20T17:59:44Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,draftkings,player_reception_yds,Michael Pittman Jr.,Under,10.5,-111,2026-12-20T17:59:44Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,draftkings,player_reception_yds,Matthew Hibner,Over,10.5,-112,2026-12-20T17:59:44Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,draftkings,player_reception_yds,Matthew Hibner,Under,10.5,-112,2026-12-20T17:59:44Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,draftkings,player_reception_yds,Rico Dowdle,Over,8.5,-120,2026-12-20T17:59:44Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,draftkings,player_reception_yds,Rico Dowdle,Under,8.5,-104,2026-12-20T17:59:44Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,draftkings,player_reception_yds,Derrick Henry,Over,8.5,-114,2026-12-20T17:59:44Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,draftkings,player_reception_yds,Derrick Henry,Under,8.5,-110,2026-12-20T17:59:44Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,draftkings,player_rush_yds,Jaylen Warren,Over,60.5,-114,2026-12-20T17:59:44Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,draftkings,player_rush_yds,Jaylen Warren,Under,60.5,-110,2026-12-20T17:59:44Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,draftkings,player_rush_yds,Derrick Henry,Over,59.5,-115,2026-12-20T17:59:44Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,draftkings,player_rush_yds,Derrick Henry,Under,59.5,-109,2026-12-20T17:59:44Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,draftkings,player_rush_yds,Rico Dowdle,Over,28.5,-114,2026-12-20T17:59:44Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,draftkings,player_rush_yds,Rico Dowdle,Under,28.5,-110,2026-12-20T17:59:44Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,draftkings,player_rush_yds,Justice Hill,Over,20.5,-108,2026-12-20T17:59:44Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,draftkings,player_rush_yds,Justice Hill,Under,20.5,-116,2026-12-20T17:59:44Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,draftkings,player_rush_yds,Mason Rudolph,Over,5.5,-121,2026-12-20T17:59:44Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,draftkings,player_rush_yds,Mason Rudolph,Under,5.5,-103,2026-12-20T17:59:44Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,draftkings,player_rush_yds,Jacoby Brissett,Over,4.5,-102,2026-12-20T17:59:44Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,draftkings,player_rush_yds,Jacoby Brissett,Under,4.5,-122,2026-12-20T17:59:44Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,fanduel,player_pass_yds,Mason Rudolph,Over,201.5,-113,2026-12-20T17:59:47Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,fanduel,player_pass_yds,Mason Rudolph,Under,201.5,-113,2026-12-20T17:59:47Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,fanduel,player_pass_yds,Jacoby Brissett,Over,233.5,-113,2026-12-20T17:59:47Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,fanduel,player_pass_yds,Jacoby Brissett,Under,233.5,-113,2026-12-20T17:59:47Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,fanduel,player_reception_yds,Mark Andrews,Over,19.5,-113,2026-12-20T17:59:47Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,fanduel,player_reception_yds,Mark Andrews,Under,19.5,-113,2026-12-20T17:59:47Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,fanduel,player_reception_yds,Ja'Kobi Lane,Over,19.5,-113,2026-12-20T17:59:47Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,fanduel,player_reception_yds,Ja'Kobi Lane,Under,19.5,-113,2026-12-20T17:59:47Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,fanduel,player_reception_yds,Jaylen Warren,Over,16.5,-113,2026-12-20T17:59:47Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,fanduel,player_reception_yds,Jaylen Warren,Under,16.5,-113,2026-12-20T17:59:47Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,fanduel,player_reception_yds,Rico Dowdle,Over,8.5,-113,2026-12-20T17:59:47Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,fanduel,player_reception_yds,Rico Dowdle,Under,8.5,-113,2026-12-20T17:59:47Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,fanduel,player_reception_yds,DK Metcalf,Over,49.5,-113,2026-12-20T17:59:47Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,fanduel,player_reception_yds,DK Metcalf,Under,49.5,-113,2026-12-20T17:59:47Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,fanduel,player_reception_yds,Germie Bernard,Over,20.5,-113,2026-12-20T17:59:47Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,fanduel,player_reception_yds,Germie Bernard,Under,20.5,-113,2026-12-20T17:59:47Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,fanduel,player_reception_yds,Darnell Washington,Over,14.5,-113,2026-12-20T17:59:47Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,fanduel,player_reception_yds,Darnell Washington,Under,14.5,-113,2026-12-20T17:59:47Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,fanduel,player_reception_yds,Derrick Henry,Over,8.5,-113,2026-12-20T17:59:47Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,fanduel,player_reception_yds,Derrick Henry,Under,8.5,-113,2026-12-20T17:59:47Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,fanduel,player_reception_yds,Michael Pittman Jr.,Over,10.5,-113,2026-12-20T17:59:47Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,fanduel,player_reception_yds,Michael Pittman Jr.,Under,10.5,-113,2026-12-20T17:59:47Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,fanduel,player_reception_yds,Zay Flowers,Over,80.5,-113,2026-12-20T17:59:47Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,fanduel,player_reception_yds,Zay Flowers,Under,80.5,-113,2026-12-20T17:59:47Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,fanduel,player_reception_yds,Justice Hill,Over,17.5,-113,2026-12-20T17:59:47Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,fanduel,player_reception_yds,Justice Hill,Under,17.5,-113,2026-12-20T17:59:47Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,fanduel,player_reception_yds,Rashod Bateman,Over,22.5,-113,2026-12-20T17:59:47Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,fanduel,player_reception_yds,Rashod Bateman,Under,22.5,-113,2026-12-20T17:59:47Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,fanduel,player_reception_yds,Pat Freiermuth,Over,28.5,-113,2026-12-20T17:59:47Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,fanduel,player_reception_yds,Pat Freiermuth,Under,28.5,-113,2026-12-20T17:59:47Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,fanduel,player_reception_yds,Matthew Hibner,Over,10.5,-113,2026-12-20T17:59:47Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,fanduel,player_reception_yds,Matthew Hibner,Under,10.5,-113,2026-12-20T17:59:47Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,fanduel,player_reception_yds,Josh Cuevas,Over,11.5,-113,2026-12-20T17:59:47Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,fanduel,player_reception_yds,Josh Cuevas,Under,11.5,-113,2026-12-20T17:59:47Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,fanduel,player_rush_yds,Derrick Henry,Over,57.5,-113,2026-12-20T17:59:47Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,fanduel,player_rush_yds,Derrick Henry,Under,57.5,-113,2026-12-20T17:59:47Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,fanduel,player_rush_yds,Jaylen Warren,Over,58.5,-113,2026-12-20T17:59:47Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,fanduel,player_rush_yds,Jaylen Warren,Under,58.5,-113,2026-12-20T17:59:47Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,fanduel,player_rush_yds,Jacoby Brissett,Over,3.5,-113,2026-12-20T17:59:47Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,fanduel,player_rush_yds,Jacoby Brissett,Under,3.5,-113,2026-12-20T17:59:47Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,fanduel,player_rush_yds,Mason Rudolph,Over,6.5,-120,2026-12-20T17:59:47Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,fanduel,player_rush_yds,Mason Rudolph,Under,6.5,-106,2026-12-20T17:59:47Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,fanduel,player_rush_yds,Justice Hill,Over,19.5,-113,2026-12-20T17:59:47Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,fanduel,player_rush_yds,Justice Hill,Under,19.5,-113,2026-12-20T17:59:47Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,fanduel,player_rush_yds,Rico Dowdle,Over,27.5,-113,2026-12-20T17:59:47Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,fanduel,player_rush_yds,Rico Dowdle,Under,27.5,-113,2026-12-20T17:59:47Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,betmgm,player_pass_yds,Jacoby Brissett,Over,230.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,betmgm,player_pass_yds,Jacoby Brissett,Under,230.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,betmgm,player_pass_yds,Mason Rudolph,Over,201.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,betmgm,player_pass_yds,Mason Rudolph,Under,201.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,betmgm,player_reception_yds,DK Metcalf,Over,48.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,betmgm,player_reception_yds,DK Metcalf,Under,48.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,betmgm,player_reception_yds,Zay Flowers,Over,79.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,betmgm,player_reception_yds,Zay Flowers,Under,79.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,betmgm,player_reception_yds,Rico Dowdle,Over,8.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,betmgm,player_reception_yds,Rico Dowdle,Under,8.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,betmgm,player_reception_yds,Jaylen Warren,Over,17.5,-120,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,betmgm,player_reception_yds,Jaylen Warren,Under,17.5,-110,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,betmgm,player_reception_yds,Pat Freiermuth,Over,28.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,betmgm,player_reception_yds,Pat Freiermuth,Under,28.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,betmgm,player_reception_yds,Justice Hill,Over,19.5,-120,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,betmgm,player_reception_yds,Justice Hill,Under,19.5,-111,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,betmgm,player_reception_yds,Darnell Washington,Over,14.5,-111,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,betmgm,player_reception_yds,Darnell Washington,Under,14.5,-118,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,betmgm,player_reception_yds,Ja'Kobi Lane,Over,18.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,betmgm,player_reception_yds,Ja'Kobi Lane,Under,18.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,betmgm,player_reception_yds,Mark Andrews,Over,20.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,betmgm,player_reception_yds,Mark Andrews,Under,20.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,betmgm,player_reception_yds,Rashod Bateman,Over,21.5,-120,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,betmgm,player_reception_yds,Rashod Bateman,Under,21.5,-110,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,betmgm,player_reception_yds,Michael Pittman Jr.,Over,11.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,betmgm,player_reception_yds,Michael Pittman Jr.,Under,11.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,betmgm,player_reception_yds,Derrick Henry,Over,8.5,-105,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,betmgm,player_reception_yds,Derrick Henry,Under,8.5,-125,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,betmgm,player_reception_yds,Matthew Hibner,Over,11.5,-120,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,betmgm,player_reception_yds,Matthew Hibner,Under,11.5,-110,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,betmgm,player_reception_yds,Germie Bernard,Over,20.5,-105,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,betmgm,player_reception_yds,Germie Bernard,Under,20.5,-130,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,betmgm,player_reception_yds,Josh Cuevas,Over,11.5,-110,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,betmgm,player_reception_yds,Josh Cuevas,Under,11.5,-120,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,betmgm,player_rush_yds,Mason Rudolph,Over,4.5,-120,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,betmgm,player_rush_yds,Mason Rudolph,Under,4.5,-110,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,betmgm,player_rush_yds,Rico Dowdle,Over,27.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,betmgm,player_rush_yds,Rico Dowdle,Under,27.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,betmgm,player_rush_yds,Derrick Henry,Over,56.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,betmgm,player_rush_yds,Derrick Henry,Under,56.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,betmgm,player_rush_yds,Jaylen Warren,Over,60.5,-111,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,betmgm,player_rush_yds,Jaylen Warren,Under,60.5,-118,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,betmgm,player_rush_yds,Jacoby Brissett,Over,3.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,betmgm,player_rush_yds,Jacoby Brissett,Under,3.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,betmgm,player_rush_yds,Justice Hill,Over,17.5,-120,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,2f4b1899c1c278947920e0254b682d90,Baltimore Ravens,Pittsburgh Steelers,betmgm,player_rush_yds,Justice Hill,Under,17.5,-110,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,draftkings,player_pass_yds,Joe Burrow,Over,313.5,-111,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,draftkings,player_pass_yds,Joe Burrow,Under,313.5,-113,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,draftkings,player_pass_yds,Bryce Young,Over,260.5,-113,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,draftkings,player_pass_yds,Bryce Young,Under,260.5,-111,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,draftkings,player_reception_yds,Ja'Marr Chase,Over,95.5,-111,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,draftkings,player_reception_yds,Ja'Marr Chase,Under,95.5,-113,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,draftkings,player_reception_yds,Tee Higgins,Over,73.5,-113,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,draftkings,player_reception_yds,Tee Higgins,Under,73.5,-111,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,draftkings,player_reception_yds,Tetairoa McMillan,Over,67.5,-111,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,draftkings,player_reception_yds,Tetairoa McMillan,Under,67.5,-113,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,draftkings,player_reception_yds,Jalen Coker,Over,61.5,-114,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,draftkings,player_reception_yds,Jalen Coker,Under,61.5,-110,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,draftkings,player_reception_yds,Tommy Tremble,Over,42.5,-110,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,draftkings,player_reception_yds,Tommy Tremble,Under,42.5,-114,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,draftkings,player_reception_yds,Chase Brown,Over,28.5,-114,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,draftkings,player_reception_yds,Chase Brown,Under,28.5,-110,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,draftkings,player_reception_yds,Mike Gesicki,Over,21.5,-111,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,draftkings,player_reception_yds,Mike Gesicki,Under,21.5,-113,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,draftkings,player_reception_yds,Chuba Hubbard,Over,20.5,-110,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,draftkings,player_reception_yds,Chuba Hubbard,Under,20.5,-114,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,draftkings,player_reception_yds,Mitchell Evans,Over,15.5,-116,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,draftkings,player_reception_yds,Mitchell Evans,Under,15.5,-108,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,draftkings,player_reception_yds,Jack Endries,Over,11.5,-107,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,draftkings,player_reception_yds,Jack Endries,Under,11.5,-117,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,draftkings,player_reception_yds,Andrei Iosivas,Over,10.5,-110,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,draftkings,player_reception_yds,Andrei Iosivas,Under,10.5,-114,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,draftkings,player_reception_yds,Jonathon Brooks,Over,7.5,-105,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,draftkings,player_reception_yds,Jonathon Brooks,Under,7.5,-120,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,draftkings,player_reception_yds,Dohnte Meyers,Over,5.5,-118,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,draftkings,player_reception_yds,Dohnte Meyers,Under,5.5,-106,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,draftkings,player_reception_yds,Drew Sample,Over,5.5,-118,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,draftkings,player_reception_yds,Drew Sample,Under,5.5,-106,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,draftkings,player_reception_yds,John Metchie III,Over,5.5,-118,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,draftkings,player_reception_yds,John Metchie III,Under,5.5,-106,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,draftkings,player_reception_yds,Samaje Perine,Over,5.5,-116,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,draftkings,player_reception_yds,Samaje Perine,Under,5.5,-108,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,draftkings,player_reception_yds,Colbie Young,Over,3.5,-115,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,draftkings,player_reception_yds,Colbie Young,Under,3.5,-109,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,draftkings,player_reception_yds,Ja'Tavion Sanders,Over,1.5,-115,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,draftkings,player_reception_yds,Ja'Tavion Sanders,Under,1.5,-109,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,draftkings,player_rush_yds,Chuba Hubbard,Over,82.5,-111,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,draftkings,player_rush_yds,Chuba Hubbard,Under,82.5,-113,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,draftkings,player_rush_yds,Chase Brown,Over,56.5,-111,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,draftkings,player_rush_yds,Chase Brown,Under,56.5,-113,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,draftkings,player_rush_yds,Samaje Perine,Over,13.5,-114,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,draftkings,player_rush_yds,Samaje Perine,Under,13.5,-110,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,draftkings,player_rush_yds,Jonathon Brooks,Over,12.5,-111,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,draftkings,player_rush_yds,Jonathon Brooks,Under,12.5,-113,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,draftkings,player_rush_yds,Joe Burrow,Over,10.5,-108,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,draftkings,player_rush_yds,Joe Burrow,Under,10.5,-116,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,draftkings,player_rush_yds,Bryce Young,Over,4.5,-117,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,draftkings,player_rush_yds,Bryce Young,Under,4.5,-108,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,fanduel,player_pass_yds,Joe Burrow,Over,304.5,-113,2026-12-20T17:59:16Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,fanduel,player_pass_yds,Joe Burrow,Under,304.5,-113,2026-12-20T17:59:16Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,fanduel,player_pass_yds,Bryce Young,Over,258.5,-113,2026-12-20T17:59:16Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,fanduel,player_pass_yds,Bryce Young,Under,258.5,-113,2026-12-20T17:59:16Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,fanduel,player_reception_yds,Mitchell Evans,Over,15.5,-113,2026-12-20T17:59:16Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,fanduel,player_reception_yds,Mitchell Evans,Under,15.5,-113,2026-12-20T17:59:16Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,fanduel,player_reception_yds,Tommy Tremble,Over,40.5,-113,2026-12-20T17:59:16Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,fanduel,player_reception_yds,Tommy Tremble,Under,40.5,-113,2026-12-20T17:59:16Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,fanduel,player_reception_yds,Jalen Coker,Over,60.5,-113,2026-12-20T17:59:16Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,fanduel,player_reception_yds,Jalen Coker,Under,60.5,-113,2026-12-20T17:59:16Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,fanduel,player_reception_yds,John Metchie III,Over,5.5,-113,2026-12-20T17:59:16Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,fanduel,player_reception_yds,John Metchie III,Under,5.5,-113,2026-12-20T17:59:16Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,fanduel,player_reception_yds,Ja'Marr Chase,Over,95.5,-113,2026-12-20T17:59:16Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,fanduel,player_reception_yds,Ja'Marr Chase,Under,95.5,-113,2026-12-20T17:59:16Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,fanduel,player_reception_yds,Tee Higgins,Over,71.5,-113,2026-12-20T17:59:16Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,fanduel,player_reception_yds,Tee Higgins,Under,71.5,-113,2026-12-20T17:59:16Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,fanduel,player_reception_yds,Tetairoa McMillan,Over,65.5,-113,2026-12-20T17:59:16Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,fanduel,player_reception_yds,Tetairoa McMillan,Under,65.5,-113,2026-12-20T17:59:16Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,fanduel,player_reception_yds,Jonathon Brooks,Over,6.5,-113,2026-12-20T17:59:16Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,fanduel,player_reception_yds,Jonathon Brooks,Under,6.5,-113,2026-12-20T17:59:16Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,fanduel,player_reception_yds,Colbie Young,Over,4.5,-113,2026-12-20T17:59:16Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,fanduel,player_reception_yds,Colbie Young,Under,4.5,-113,2026-12-20T17:59:16Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,fanduel,player_reception_yds,Jack Endries,Over,11.5,-113,2026-12-20T17:59:16Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,fanduel,player_reception_yds,Jack Endries,Under,11.5,-113,2026-12-20T17:59:16Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,fanduel,player_reception_yds,Ja'Tavion Sanders,Over,3.5,-113,2026-12-20T17:59:16Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,fanduel,player_reception_yds,Ja'Tavion Sanders,Under,3.5,-113,2026-12-20T17:59:16Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,fanduel,player_reception_yds,Samaje Perine,Over,4.5,-113,2026-12-20T17:59:16Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,fanduel,player_reception_yds,Samaje Perine,Under,4.5,-113,2026-12-20T17:59:16Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,fanduel,player_reception_yds,Andrei Iosivas,Over,10.5,-113,2026-12-20T17:59:16Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,fanduel,player_reception_yds,Andrei Iosivas,Under,10.5,-113,2026-12-20T17:59:16Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,fanduel,player_reception_yds,Dohnte Meyers,Over,6.5,-113,2026-12-20T17:59:16Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,fanduel,player_reception_yds,Dohnte Meyers,Under,6.5,-113,2026-12-20T17:59:16Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,fanduel,player_reception_yds,Mike Gesicki,Over,20.5,-113,2026-12-20T17:59:16Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,fanduel,player_reception_yds,Mike Gesicki,Under,20.5,-113,2026-12-20T17:59:16Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,fanduel,player_reception_yds,Chuba Hubbard,Over,20.5,-113,2026-12-20T17:59:16Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,fanduel,player_reception_yds,Chuba Hubbard,Under,20.5,-113,2026-12-20T17:59:16Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,fanduel,player_reception_yds,Chase Brown,Over,28.5,-113,2026-12-20T17:59:16Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,fanduel,player_reception_yds,Chase Brown,Under,28.5,-113,2026-12-20T17:59:16Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,fanduel,player_rush_yds,Joe Burrow,Over,9.5,-120,2026-12-20T17:59:16Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,fanduel,player_rush_yds,Joe Burrow,Under,9.5,-106,2026-12-20T17:59:16Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,fanduel,player_rush_yds,Chase Brown,Over,53.5,-113,2026-12-20T17:59:16Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,fanduel,player_rush_yds,Chase Brown,Under,53.5,-113,2026-12-20T17:59:16Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,fanduel,player_rush_yds,Jonathon Brooks,Over,13.5,-113,2026-12-20T17:59:16Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,fanduel,player_rush_yds,Jonathon Brooks,Under,13.5,-113,2026-12-20T17:59:16Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,fanduel,player_rush_yds,Samaje Perine,Over,13.5,-113,2026-12-20T17:59:16Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,fanduel,player_rush_yds,Samaje Perine,Under,13.5,-113,2026-12-20T17:59:16Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,fanduel,player_rush_yds,Bryce Young,Over,4.5,-113,2026-12-20T17:59:16Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,fanduel,player_rush_yds,Bryce Young,Under,4.5,-113,2026-12-20T17:59:16Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,fanduel,player_rush_yds,Chuba Hubbard,Over,80.5,-113,2026-12-20T17:59:16Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,fanduel,player_rush_yds,Chuba Hubbard,Under,80.5,-113,2026-12-20T17:59:16Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,betmgm,player_pass_yds,Joe Burrow,Over,304.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,betmgm,player_pass_yds,Joe Burrow,Under,304.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,betmgm,player_pass_yds,Bryce Young,Over,262.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,betmgm,player_pass_yds,Bryce Young,Under,262.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,betmgm,player_reception_yds,Andrei Iosivas,Over,10.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,betmgm,player_reception_yds,Andrei Iosivas,Under,10.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,betmgm,player_reception_yds,Chuba Hubbard,Over,20.5,-111,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,betmgm,player_reception_yds,Chuba Hubbard,Under,20.5,-118,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,betmgm,player_reception_yds,Mike Gesicki,Over,21.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,betmgm,player_reception_yds,Mike Gesicki,Under,21.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,betmgm,player_reception_yds,Tee Higgins,Over,71.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,betmgm,player_reception_yds,Tee Higgins,Under,71.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,betmgm,player_reception_yds,Tetairoa McMillan,Over,66.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,betmgm,player_reception_yds,Tetairoa McMillan,Under,66.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,betmgm,player_reception_yds,Jack Endries,Over,11.5,-120,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,betmgm,player_reception_yds,Jack Endries,Under,11.5,-110,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,betmgm,player_reception_yds,Jonathon Brooks,Over,7.5,-110,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,betmgm,player_reception_yds,Jonathon Brooks,Under,7.5,-120,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,betmgm,player_reception_yds,Chase Brown,Over,27.5,-120,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,betmgm,player_reception_yds,Chase Brown,Under,27.5,-110,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,betmgm,player_reception_yds,Ja'Marr Chase,Over,96.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,betmgm,player_reception_yds,Ja'Marr Chase,Under,96.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,betmgm,player_reception_yds,Tommy Tremble,Over,41.5,-120,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,betmgm,player_reception_yds,Tommy Tremble,Under,41.5,-111,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,betmgm,player_reception_yds,John Metchie III,Over,6.5,-120,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,betmgm,player_reception_yds,John Metchie III,Under,6.5,-111,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,betmgm,player_reception_yds,Jalen Coker,Over,61.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,betmgm,player_reception_yds,Jalen Coker,Under,61.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,betmgm,player_reception_yds,Samaje Perine,Over,5.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,betmgm,player_reception_yds,Samaje Perine,Under,5.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,betmgm,player_reception_yds,Mitchell Evans,Over,17.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,betmgm,player_reception_yds,Mitchell Evans,Under,17.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,betmgm,player_reception_yds,Dohnte Meyers,Over,7.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,betmgm,player_reception_yds,Dohnte Meyers,Under,7.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,betmgm,player_reception_yds,Drew Sample,Over,7.5,-120,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,betmgm,player_reception_yds,Drew Sample,Under,7.5,-110,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,betmgm,player_rush_yds,Joe Burrow,Over,9.5,-120,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,betmgm,player_rush_yds,Joe Burrow,Under,9.5,-110,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,betmgm,player_rush_yds,Jonathon Brooks,Over,13.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,betmgm,player_rush_yds,Jonathon Brooks,Under,13.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,betmgm,player_rush_yds,Bryce Young,Over,3.5,-140,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,betmgm,player_rush_yds,Bryce Young,Under,3.5,105,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,betmgm,player_rush_yds,Chuba Hubbard,Over,83.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,betmgm,player_rush_yds,Chuba Hubbard,Under,83.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,betmgm,player_rush_yds,Chase Brown,Over,54.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,000fc688beb4fc004ecdad115d9adb1c,Cincinnati Bengals,Carolina Panthers,betmgm,player_rush_yds,Chase Brown,Under,54.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,draftkings,player_pass_yds,Shedeur Sanders,Over,220.5,-111,2026-12-20T17:59:49Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,draftkings,player_pass_yds,Shedeur Sanders,Under,220.5,-113,2026-12-20T17:59:49Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,draftkings,player_pass_yds,J.J. McCarthy,Over,210.5,-111,2026-12-20T17:59:49Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,draftkings,player_pass_yds,J.J. McCarthy,Under,210.5,-113,2026-12-20T17:59:49Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,draftkings,player_reception_yds,Malik Nabers,Over,64.5,-111,2026-12-20T17:59:49Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,draftkings,player_reception_yds,Malik Nabers,Under,64.5,-113,2026-12-20T17:59:49Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,draftkings,player_reception_yds,Harold Fannin Jr.,Over,50.5,-112,2026-12-20T17:59:49Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,draftkings,player_reception_yds,Harold Fannin Jr.,Under,50.5,-112,2026-12-20T17:59:49Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,draftkings,player_reception_yds,Isaiah Likely,Over,49.5,-114,2026-12-20T17:59:49Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,draftkings,player_reception_yds,Isaiah Likely,Under,49.5,-110,2026-12-20T17:59:49Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,draftkings,player_reception_yds,KC Concepcion,Over,49.5,-110,2026-12-20T17:59:49Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,draftkings,player_reception_yds,KC Concepcion,Under,49.5,-114,2026-12-20T17:59:49Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,draftkings,player_reception_yds,Denzel Boston,Over,32.5,-115,2026-12-20T17:59:49Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,draftkings,player_reception_yds,Denzel Boston,Under,32.5,-109,2026-12-20T17:59:49Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,draftkings,player_reception_yds,Malachi Fields,Over,29.5,-114,2026-12-20T17:59:49Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,draftkings,player_reception_yds,Malachi Fields,Under,29.5,-110,2026-12-20T17:59:49Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,draftkings,player_reception_yds,Dylan Sampson,Over,26.5,-114,2026-12-20T17:59:49Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,draftkings,player_reception_yds,Dylan Sampson,Under,26.5,-110,2026-12-20T17:59:49Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,draftkings,player_reception_yds,Jerry Jeudy,Over,18.5,-112,2026-12-20T17:59:49Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,draftkings,player_reception_yds,Jerry Jeudy,Under,18.5,-112,2026-12-20T17:59:49Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,draftkings,player_reception_yds,Tyrone Tracy Jr.,Over,7.5,-109,2026-12-20T17:59:49Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,draftkings,player_reception_yds,Tyrone Tracy Jr.,Under,7.5,-115,2026-12-20T17:59:49Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,draftkings,player_reception_yds,Cam Skattebo,Over,6.5,-104,2026-12-20T17:59:49Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,draftkings,player_reception_yds,Cam Skattebo,Under,6.5,-120,2026-12-20T17:59:49Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,draftkings,player_reception_yds,Xavier Gipson,Over,3.5,-111,2026-12-20T17:59:49Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,draftkings,player_reception_yds,Xavier Gipson,Under,3.5,-113,2026-12-20T17:59:49Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,draftkings,player_reception_yds,Theo Johnson,Over,3.5,-110,2026-12-20T17:59:49Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,draftkings,player_reception_yds,Theo Johnson,Under,3.5,-115,2026-12-20T17:59:49Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,draftkings,player_rush_yds,Cam Skattebo,Over,52.5,-110,2026-12-20T17:59:49Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,draftkings,player_rush_yds,Cam Skattebo,Under,52.5,-114,2026-12-20T17:59:49Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,draftkings,player_rush_yds,Raheim Sanders,Over,49.5,-115,2026-12-20T17:59:49Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,draftkings,player_rush_yds,Raheim Sanders,Under,49.5,-109,2026-12-20T17:59:49Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,draftkings,player_rush_yds,Shedeur Sanders,Over,29.5,-111,2026-12-20T17:59:49Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,draftkings,player_rush_yds,Shedeur Sanders,Under,29.5,-113,2026-12-20T17:59:49Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,draftkings,player_rush_yds,Dylan Sampson,Over,23.5,-114,2026-12-20T17:59:49Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,draftkings,player_rush_yds,Dylan Sampson,Under,23.5,-110,2026-12-20T17:59:49Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,draftkings,player_rush_yds,Tyrone Tracy Jr.,Over,18.5,-117,2026-12-20T17:59:49Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,draftkings,player_rush_yds,Tyrone Tracy Jr.,Under,18.5,-107,2026-12-20T17:59:49Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,draftkings,player_rush_yds,J.J. McCarthy,Over,11.5,-118,2026-12-20T17:59:49Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,draftkings,player_rush_yds,J.J. McCarthy,Under,11.5,-106,2026-12-20T17:59:49Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,fanduel,player_pass_yds,Shedeur Sanders,Over,220.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,fanduel,player_pass_yds,Shedeur Sanders,Under,220.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,fanduel,player_pass_yds,J.J. McCarthy,Over,214.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,fanduel,player_pass_yds,J.J. McCarthy,Under,214.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,fanduel,player_reception_yds,Harold Fannin Jr.,Over,48.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,fanduel,player_reception_yds,Harold Fannin Jr.,Under,48.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,fanduel,player_reception_yds,KC Concepcion,Over,49.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,fanduel,player_reception_yds,KC Concepcion,Under,49.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,fanduel,player_reception_yds,Cam Skattebo,Over,6.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,fanduel,player_reception_yds,Cam Skattebo,Under,6.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,fanduel,player_reception_yds,Theo Johnson,Over,4.5,-106,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,fanduel,player_reception_yds,Theo Johnson,Under,4.5,-120,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,fanduel,player_reception_yds,Malik Nabers,Over,63.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,fanduel,player_reception_yds,Malik Nabers,Under,63.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,fanduel,player_reception_yds,Xavier Gipson,Over,3.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,fanduel,player_reception_yds,Xavier Gipson,Under,3.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,fanduel,player_reception_yds,Tyrone Tracy Jr.,Over,8.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,fanduel,player_reception_yds,Tyrone Tracy Jr.,Under,8.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,fanduel,player_reception_yds,Jerry Jeudy,Over,18.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,fanduel,player_reception_yds,Jerry Jeudy,Under,18.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,fanduel,player_reception_yds,Isaiah Likely,Over,48.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,fanduel,player_reception_yds,Isaiah Likely,Under,48.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,fanduel,player_reception_yds,Denzel Boston,Over,31.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,fanduel,player_reception_yds,Denzel Boston,Under,31.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,fanduel,player_reception_yds,Dylan Sampson,Over,26.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,fanduel,player_reception_yds,Dylan Sampson,Under,26.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,fanduel,player_reception_yds,Malachi Fields,Over,29.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,fanduel,player_reception_yds,Malachi Fields,Under,29.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,fanduel,player_rush_yds,Raheim Sanders,Over,46.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,fanduel,player_rush_yds,Raheim Sanders,Under,46.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,fanduel,player_rush_yds,Dylan Sampson,Over,24.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,fanduel,player_rush_yds,Dylan Sampson,Under,24.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,fanduel,player_rush_yds,Cam Skattebo,Over,51.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,fanduel,player_rush_yds,Cam Skattebo,Under,51.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,fanduel,player_rush_yds,Tyrone Tracy Jr.,Over,19.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,fanduel,player_rush_yds,Tyrone Tracy Jr.,Under,19.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,fanduel,player_rush_yds,Shedeur Sanders,Over,28.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,fanduel,player_rush_yds,Shedeur Sanders,Under,28.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,fanduel,player_rush_yds,J.J. McCarthy,Over,12.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,fanduel,player_rush_yds,J.J. McCarthy,Under,12.5,-113,2026-12-20T17:59:12Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,betmgm,player_pass_yds,Shedeur Sanders,Over,215.5,-115,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,betmgm,player_pass_yds,Shedeur Sanders,Under,215.5,-115,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,betmgm,player_pass_yds,J.J. McCarthy,Over,212.5,-115,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,betmgm,player_pass_yds,J.J. McCarthy,Under,212.5,-115,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,betmgm,player_reception_yds,Cam Skattebo,Over,6.5,-120,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,betmgm,player_reception_yds,Cam Skattebo,Under,6.5,-110,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,betmgm,player_reception_yds,Tyrone Tracy Jr.,Over,8.5,-115,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,betmgm,player_reception_yds,Tyrone Tracy Jr.,Under,8.5,-115,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,betmgm,player_reception_yds,Isaiah Likely,Over,51.5,-115,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,betmgm,player_reception_yds,Isaiah Likely,Under,51.5,-115,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,betmgm,player_reception_yds,Malik Nabers,Over,64.5,-115,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,betmgm,player_reception_yds,Malik Nabers,Under,64.5,-115,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,betmgm,player_reception_yds,Dylan Sampson,Over,25.5,-115,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,betmgm,player_reception_yds,Dylan Sampson,Under,25.5,-115,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,betmgm,player_reception_yds,Harold Fannin Jr.,Over,47.5,-115,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,betmgm,player_reception_yds,Harold Fannin Jr.,Under,47.5,-115,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,betmgm,player_reception_yds,Xavier Gipson,Over,4.5,-115,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,betmgm,player_reception_yds,Xavier Gipson,Under,4.5,-115,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,betmgm,player_reception_yds,Malachi Fields,Over,31.5,-115,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,betmgm,player_reception_yds,Malachi Fields,Under,31.5,-115,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,betmgm,player_reception_yds,Denzel Boston,Over,30.5,-120,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,betmgm,player_reception_yds,Denzel Boston,Under,30.5,-111,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,betmgm,player_reception_yds,KC Concepcion,Over,47.5,-135,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,betmgm,player_reception_yds,KC Concepcion,Under,47.5,100,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,betmgm,player_reception_yds,Jerry Jeudy,Over,18.5,-115,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,betmgm,player_reception_yds,Jerry Jeudy,Under,18.5,-115,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,betmgm,player_rush_yds,Cam Skattebo,Over,50.5,-115,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,betmgm,player_rush_yds,Cam Skattebo,Under,50.5,-115,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,betmgm,player_rush_yds,Tyrone Tracy Jr.,Over,21.5,-120,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,betmgm,player_rush_yds,Tyrone Tracy Jr.,Under,21.5,-110,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,betmgm,player_rush_yds,J.J. McCarthy,Over,14.5,-105,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,betmgm,player_rush_yds,J.J. McCarthy,Under,14.5,-125,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,betmgm,player_rush_yds,Raheim Sanders,Over,46.5,-120,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,betmgm,player_rush_yds,Raheim Sanders,Under,46.5,-111,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,betmgm,player_rush_yds,Dylan Sampson,Over,24.5,-111,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,betmgm,player_rush_yds,Dylan Sampson,Under,24.5,-118,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,betmgm,player_rush_yds,Shedeur Sanders,Over,27.5,-125,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,1cb23c83ae4af84cffcdae6b31d06e83,Cleveland Browns,New York Giants,betmgm,player_rush_yds,Shedeur Sanders,Under,27.5,-105,2026-12-20T17:59:58Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,draftkings,player_pass_yds,Jordan Love,Over,284.5,-111,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,draftkings,player_pass_yds,Jordan Love,Under,284.5,-113,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,draftkings,player_pass_yds,Malik Willis,Over,184.5,-112,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,draftkings,player_pass_yds,Malik Willis,Under,184.5,-112,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,draftkings,player_reception_yds,Matthew Golden,Over,83.5,-114,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,draftkings,player_reception_yds,Matthew Golden,Under,83.5,-110,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,draftkings,player_reception_yds,Christian Watson,Over,82.5,-111,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,draftkings,player_reception_yds,Christian Watson,Under,82.5,-113,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,draftkings,player_reception_yds,Caleb Douglas,Over,47.5,-110,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,draftkings,player_reception_yds,Caleb Douglas,Under,47.5,-114,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,draftkings,player_reception_yds,Savion Williams,Over,26.5,-113,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,draftkings,player_reception_yds,Savion Williams,Under,26.5,-111,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,draftkings,player_reception_yds,Chris Bell,Over,24.5,-115,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,draftkings,player_reception_yds,Chris Bell,Under,24.5,-110,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,draftkings,player_reception_yds,Greg Dulcich,Over,21.5,-110,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,draftkings,player_reception_yds,Greg Dulcich,Under,21.5,-114,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,draftkings,player_reception_yds,Josh Jacobs,Over,18.5,-114,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,draftkings,player_reception_yds,Josh Jacobs,Under,18.5,-110,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,draftkings,player_reception_yds,Kevin Coleman Jr.,Over,17.5,-116,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,draftkings,player_reception_yds,Kevin Coleman Jr.,Under,17.5,-108,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,draftkings,player_reception_yds,Jonnu Smith,Over,14.5,-116,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,draftkings,player_reception_yds,Jonnu Smith,Under,14.5,-108,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,draftkings,player_reception_yds,Jalen Tolbert,Over,6.5,-118,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,draftkings,player_reception_yds,Jalen Tolbert,Under,6.5,-106,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,draftkings,player_reception_yds,Jaylen Wright,Over,5.5,-117,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,draftkings,player_reception_yds,Jaylen Wright,Under,5.5,-107,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,draftkings,player_rush_yds,Josh Jacobs,Over,70.5,-111,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,draftkings,player_rush_yds,Josh Jacobs,Under,70.5,-113,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,draftkings,player_rush_yds,Kaytron Allen,Over,43.5,-115,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,draftkings,player_rush_yds,Kaytron Allen,Under,43.5,-109,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,draftkings,player_rush_yds,Malik Willis,Over,27.5,-114,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,draftkings,player_rush_yds,Malik Willis,Under,27.5,-110,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,draftkings,player_rush_yds,Jaylen Wright,Over,22.5,-107,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,draftkings,player_rush_yds,Jaylen Wright,Under,22.5,-117,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,draftkings,player_rush_yds,Savion Williams,Over,8.5,-109,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,draftkings,player_rush_yds,Savion Williams,Under,8.5,-115,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,draftkings,player_rush_yds,Chris Brooks,Over,3.5,-118,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,draftkings,player_rush_yds,Chris Brooks,Under,3.5,-106,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,draftkings,player_rush_yds,Jordan Love,Over,1.5,-112,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,draftkings,player_rush_yds,Jordan Love,Under,1.5,-112,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,fanduel,player_pass_yds,Jordan Love,Over,280.5,-113,2026-12-20T17:59:13Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,fanduel,player_pass_yds,Jordan Love,Under,280.5,-113,2026-12-20T17:59:13Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,fanduel,player_pass_yds,Malik Willis,Over,179.5,-113,2026-12-20T17:59:13Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,fanduel,player_pass_yds,Malik Willis,Under,179.5,-113,2026-12-20T17:59:13Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,fanduel,player_reception_yds,Chris Bell,Over,22.5,-113,2026-12-20T17:59:13Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,fanduel,player_reception_yds,Chris Bell,Under,22.5,-113,2026-12-20T17:59:13Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,fanduel,player_reception_yds,Caleb Douglas,Over,47.5,-113,2026-12-20T17:59:13Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,fanduel,player_reception_yds,Caleb Douglas,Under,47.5,-113,2026-12-20T17:59:13Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,fanduel,player_reception_yds,Greg Dulcich,Over,20.5,-113,2026-12-20T17:59:13Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,fanduel,player_reception_yds,Greg Dulcich,Under,20.5,-113,2026-12-20T17:59:13Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,fanduel,player_reception_yds,Kevin Coleman Jr.,Over,15.5,-113,2026-12-20T17:59:13Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,fanduel,player_reception_yds,Kevin Coleman Jr.,Under,15.5,-113,2026-12-20T17:59:13Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,fanduel,player_reception_yds,Jaylen Wright,Over,4.5,-111,2026-12-20T17:59:13Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,fanduel,player_reception_yds,Jaylen Wright,Under,4.5,-115,2026-12-20T17:59:13Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,fanduel,player_reception_yds,Christian Watson,Over,80.5,-113,2026-12-20T17:59:13Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,fanduel,player_reception_yds,Christian Watson,Under,80.5,-113,2026-12-20T17:59:13Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,fanduel,player_reception_yds,Jonnu Smith,Over,15.5,-113,2026-12-20T17:59:13Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,fanduel,player_reception_yds,Jonnu Smith,Under,15.5,-113,2026-12-20T17:59:13Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,fanduel,player_reception_yds,Matthew Golden,Over,83.5,-113,2026-12-20T17:59:13Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,fanduel,player_reception_yds,Matthew Golden,Under,83.5,-113,2026-12-20T17:59:13Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,fanduel,player_reception_yds,Savion Williams,Over,23.5,-113,2026-12-20T17:59:13Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,fanduel,player_reception_yds,Savion Williams,Under,23.5,-113,2026-12-20T17:59:13Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,fanduel,player_reception_yds,Jalen Tolbert,Over,6.5,-113,2026-12-20T17:59:13Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,fanduel,player_reception_yds,Jalen Tolbert,Under,6.5,-113,2026-12-20T17:59:13Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,fanduel,player_reception_yds,Josh Jacobs,Over,18.5,-113,2026-12-20T17:59:13Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,fanduel,player_reception_yds,Josh Jacobs,Under,18.5,-113,2026-12-20T17:59:13Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,fanduel,player_rush_yds,Malik Willis,Over,26.5,-113,2026-12-20T17:59:13Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,fanduel,player_rush_yds,Malik Willis,Under,26.5,-113,2026-12-20T17:59:13Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,fanduel,player_rush_yds,Josh Jacobs,Over,70.5,-113,2026-12-20T17:59:13Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,fanduel,player_rush_yds,Josh Jacobs,Under,70.5,-113,2026-12-20T17:59:13Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,fanduel,player_rush_yds,Savion Williams,Over,8.5,-113,2026-12-20T17:59:13Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,fanduel,player_rush_yds,Savion Williams,Under,8.5,-113,2026-12-20T17:59:13Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,fanduel,player_rush_yds,Chris Brooks,Over,3.5,-113,2026-12-20T17:59:13Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,fanduel,player_rush_yds,Chris Brooks,Under,3.5,-113,2026-12-20T17:59:13Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,fanduel,player_rush_yds,Jaylen Wright,Over,22.5,-113,2026-12-20T17:59:13Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,fanduel,player_rush_yds,Jaylen Wright,Under,22.5,-113,2026-12-20T17:59:13Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,fanduel,player_rush_yds,Kaytron Allen,Over,43.5,-113,2026-12-20T17:59:13Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,fanduel,player_rush_yds,Kaytron Allen,Under,43.5,-113,2026-12-20T17:59:13Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,fanduel,player_rush_yds,Jordan Love,Over,1.5,-106,2026-12-20T17:59:13Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,fanduel,player_rush_yds,Jordan Love,Under,1.5,-120,2026-12-20T17:59:13Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,betmgm,player_pass_yds,Jordan Love,Over,278.5,-115,2026-12-20T17:57:51Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,betmgm,player_pass_yds,Jordan Love,Under,278.5,-115,2026-12-20T17:57:51Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,betmgm,player_pass_yds,Malik Willis,Over,177.5,-115,2026-12-20T17:57:51Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,betmgm,player_pass_yds,Malik Willis,Under,177.5,-115,2026-12-20T17:57:51Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,betmgm,player_reception_yds,Savion Williams,Over,22.5,-115,2026-12-20T17:57:51Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,betmgm,player_reception_yds,Savion Williams,Under,22.5,-115,2026-12-20T17:57:51Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,betmgm,player_reception_yds,Josh Jacobs,Over,18.5,-115,2026-12-20T17:57:51Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,betmgm,player_reception_yds,Josh Jacobs,Under,18.5,-115,2026-12-20T17:57:51Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,betmgm,player_reception_yds,Matthew Golden,Over,82.5,-115,2026-12-20T17:57:51Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,betmgm,player_reception_yds,Matthew Golden,Under,82.5,-115,2026-12-20T17:57:51Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,betmgm,player_reception_yds,Jonnu Smith,Over,14.5,-115,2026-12-20T17:57:51Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,betmgm,player_reception_yds,Jonnu Smith,Under,14.5,-115,2026-12-20T17:57:51Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,betmgm,player_reception_yds,Christian Watson,Over,79.5,-115,2026-12-20T17:57:51Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,betmgm,player_reception_yds,Christian Watson,Under,79.5,-115,2026-12-20T17:57:51Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,betmgm,player_reception_yds,Chris Bell,Over,25.5,-115,2026-12-20T17:57:51Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,betmgm,player_reception_yds,Chris Bell,Under,25.5,-115,2026-12-20T17:57:51Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,betmgm,player_reception_yds,Kevin Coleman Jr.,Over,17.5,-115,2026-12-20T17:57:51Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,betmgm,player_reception_yds,Kevin Coleman Jr.,Under,17.5,-115,2026-12-20T17:57:51Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,betmgm,player_reception_yds,Jalen Tolbert,Over,7.5,-111,2026-12-20T17:57:51Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,betmgm,player_reception_yds,Jalen Tolbert,Under,7.5,-120,2026-12-20T17:57:51Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,betmgm,player_reception_yds,Caleb Douglas,Over,47.5,-115,2026-12-20T17:57:51Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,betmgm,player_reception_yds,Caleb Douglas,Under,47.5,-115,2026-12-20T17:57:51Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,betmgm,player_reception_yds,Greg Dulcich,Over,23.5,-111,2026-12-20T17:57:51Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,betmgm,player_reception_yds,Greg Dulcich,Under,23.5,-118,2026-12-20T17:57:51Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,betmgm,player_reception_yds,Jaylen Wright,Over,5.5,-125,2026-12-20T17:57:51Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,betmgm,player_reception_yds,Jaylen Wright,Under,5.5,-105,2026-12-20T17:57:51Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,betmgm,player_rush_yds,Malik Willis,Over,26.5,-125,2026-12-20T17:57:51Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,betmgm,player_rush_yds,Malik Willis,Under,26.5,-105,2026-12-20T17:57:51Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,betmgm,player_rush_yds,Kaytron Allen,Over,42.5,-115,2026-12-20T17:57:51Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,betmgm,player_rush_yds,Kaytron Allen,Under,42.5,-115,2026-12-20T17:57:51Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,betmgm,player_rush_yds,Jaylen Wright,Over,22.5,-120,2026-12-20T17:57:51Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,betmgm,player_rush_yds,Jaylen Wright,Under,22.5,-110,2026-12-20T17:57:51Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,betmgm,player_rush_yds,Chris Brooks,Over,3.5,-125,2026-12-20T17:57:51Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,betmgm,player_rush_yds,Chris Brooks,Under,3.5,-105,2026-12-20T17:57:51Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,betmgm,player_rush_yds,Josh Jacobs,Over,70.5,-115,2026-12-20T17:57:51Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,betmgm,player_rush_yds,Josh Jacobs,Under,70.5,-115,2026-12-20T17:57:51Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,betmgm,player_rush_yds,Savion Williams,Over,8.5,-120,2026-12-20T17:57:51Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,99719df35bc2efdcc72096f865ed8841,Miami Dolphins,Green Bay Packers,betmgm,player_rush_yds,Savion Williams,Under,8.5,-110,2026-12-20T17:57:51Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,draftkings,player_pass_yds,Cam Ward,Over,241.5,-112,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,draftkings,player_pass_yds,Cam Ward,Under,241.5,-112,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,draftkings,player_pass_yds,Anthony Richardson,Over,203.5,-111,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,draftkings,player_pass_yds,Anthony Richardson,Under,203.5,-113,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,draftkings,player_reception_yds,Carnell Tate,Over,79.5,-114,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,draftkings,player_reception_yds,Carnell Tate,Under,79.5,-110,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,draftkings,player_reception_yds,Tyler Warren,Over,38.5,-111,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,draftkings,player_reception_yds,Tyler Warren,Under,38.5,-113,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,draftkings,player_reception_yds,Laquon Treadwell,Over,29.5,-111,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,draftkings,player_reception_yds,Laquon Treadwell,Under,29.5,-113,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,draftkings,player_reception_yds,Xavier Restrepo,Over,29.5,-108,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,draftkings,player_reception_yds,Xavier Restrepo,Under,29.5,-116,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,draftkings,player_reception_yds,Anthony Gould,Over,28.5,-115,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,draftkings,player_reception_yds,Anthony Gould,Under,28.5,-109,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,draftkings,player_reception_yds,Elic Ayomanor,Over,28.5,-109,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,draftkings,player_reception_yds,Elic Ayomanor,Under,28.5,-115,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,draftkings,player_reception_yds,Gunnar Helm,Over,24.5,-116,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,draftkings,player_reception_yds,Gunnar Helm,Under,24.5,-108,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,draftkings,player_reception_yds,Jonathan Taylor,Over,19.5,-117,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,draftkings,player_reception_yds,Jonathan Taylor,Under,19.5,-108,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,draftkings,player_reception_yds,Tony Pollard,Over,18.5,-112,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,draftkings,player_reception_yds,Tony Pollard,Under,18.5,-112,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,draftkings,player_reception_yds,Ashton Dulin,Over,14.5,-115,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,draftkings,player_reception_yds,Ashton Dulin,Under,14.5,-109,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,draftkings,player_reception_yds,Deion Burks,Over,13.5,-115,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,draftkings,player_reception_yds,Deion Burks,Under,13.5,-109,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,draftkings,player_reception_yds,Daniel Bellinger,Over,9.5,-116,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,draftkings,player_reception_yds,Daniel Bellinger,Under,9.5,-109,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,draftkings,player_reception_yds,Calvin Ridley,Over,9.5,-110,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,draftkings,player_reception_yds,Calvin Ridley,Under,9.5,-115,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,draftkings,player_rush_yds,Tony Pollard,Over,80.5,-113,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,draftkings,player_rush_yds,Tony Pollard,Under,80.5,-111,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,draftkings,player_rush_yds,Jonathan Taylor,Over,73.5,-111,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,draftkings,player_rush_yds,Jonathan Taylor,Under,73.5,-113,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,draftkings,player_rush_yds,Anthony Richardson,Over,49.5,-113,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,draftkings,player_rush_yds,Anthony Richardson,Under,49.5,-111,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,draftkings,player_rush_yds,Seth McGowan,Over,22.5,-109,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,draftkings,player_rush_yds,Seth McGowan,Under,22.5,-115,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,draftkings,player_rush_yds,Cam Ward,Over,16.5,-114,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,draftkings,player_rush_yds,Cam Ward,Under,16.5,-110,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,draftkings,player_rush_yds,Nicholas Singleton,Over,3.5,-113,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,draftkings,player_rush_yds,Nicholas Singleton,Under,3.5,-111,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,fanduel,player_pass_yds,Anthony Richardson,Over,196.5,-113,2026-12-20T17:58:55Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,fanduel,player_pass_yds,Anthony Richardson,Under,196.5,-113,2026-12-20T17:58:55Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,fanduel,player_pass_yds,Cam Ward,Over,238.5,-113,2026-12-20T17:58:55Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,fanduel,player_pass_yds,Cam Ward,Under,238.5,-113,2026-12-20T17:58:55Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,fanduel,player_reception_yds,Anthony Gould,Over,28.5,-113,2026-12-20T17:58:55Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,fanduel,player_reception_yds,Anthony Gould,Under,28.5,-113,2026-12-20T17:58:55Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,fanduel,player_reception_yds,Elic Ayomanor,Over,27.5,-113,2026-12-20T17:58:55Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,fanduel,player_reception_yds,Elic Ayomanor,Under,27.5,-113,2026-12-20T17:58:55Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,fanduel,player_reception_yds,Tyler Warren,Over,38.5,-113,2026-12-20T17:58:55Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,fanduel,player_reception_yds,Tyler Warren,Under,38.5,-113,2026-12-20T17:58:55Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,fanduel,player_reception_yds,Laquon Treadwell,Over,30.5,-113,2026-12-20T17:58:55Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,fanduel,player_reception_yds,Laquon Treadwell,Under,30.5,-113,2026-12-20T17:58:55Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,fanduel,player_reception_yds,Gunnar Helm,Over,24.5,-113,2026-12-20T17:58:55Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,fanduel,player_reception_yds,Gunnar Helm,Under,24.5,-113,2026-12-20T17:58:55Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,fanduel,player_reception_yds,Carnell Tate,Over,77.5,-113,2026-12-20T17:58:55Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,fanduel,player_reception_yds,Carnell Tate,Under,77.5,-113,2026-12-20T17:58:55Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,fanduel,player_reception_yds,Daniel Bellinger,Over,9.5,-113,2026-12-20T17:58:55Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,fanduel,player_reception_yds,Daniel Bellinger,Under,9.5,-113,2026-12-20T17:58:55Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,fanduel,player_reception_yds,Jonathan Taylor,Over,19.5,-113,2026-12-20T17:58:55Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,fanduel,player_reception_yds,Jonathan Taylor,Under,19.5,-113,2026-12-20T17:58:55Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,fanduel,player_reception_yds,Ashton Dulin,Over,13.5,-113,2026-12-20T17:58:55Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,fanduel,player_reception_yds,Ashton Dulin,Under,13.5,-113,2026-12-20T17:58:55Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,fanduel,player_reception_yds,Xavier Restrepo,Over,26.5,-113,2026-12-20T17:58:55Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,fanduel,player_reception_yds,Xavier Restrepo,Under,26.5,-113,2026-12-20T17:58:55Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,fanduel,player_reception_yds,Deion Burks,Over,13.5,-113,2026-12-20T17:58:55Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,fanduel,player_reception_yds,Deion Burks,Under,13.5,-113,2026-12-20T17:58:55Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,fanduel,player_reception_yds,Calvin Ridley,Over,8.5,-102,2026-12-20T17:58:55Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,fanduel,player_reception_yds,Calvin Ridley,Under,8.5,-125,2026-12-20T17:58:55Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,fanduel,player_reception_yds,Tony Pollard,Over,19.5,-113,2026-12-20T17:58:55Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,fanduel,player_reception_yds,Tony Pollard,Under,19.5,-113,2026-12-20T17:58:55Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,fanduel,player_rush_yds,Seth McGowan,Over,22.5,-113,2026-12-20T17:58:55Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,fanduel,player_rush_yds,Seth McGowan,Under,22.5,-113,2026-12-20T17:58:55Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,fanduel,player_rush_yds,Jonathan Taylor,Over,72.5,-113,2026-12-20T17:58:55Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,fanduel,player_rush_yds,Jonathan Taylor,Under,72.5,-113,2026-12-20T17:58:55Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,fanduel,player_rush_yds,Cam Ward,Over,16.5,-113,2026-12-20T17:58:55Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,fanduel,player_rush_yds,Cam Ward,Under,16.5,-113,2026-12-20T17:58:55Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,fanduel,player_rush_yds,Tony Pollard,Over,77.5,-113,2026-12-20T17:58:55Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,fanduel,player_rush_yds,Tony Pollard,Under,77.5,-113,2026-12-20T17:58:55Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,fanduel,player_rush_yds,Anthony Richardson,Over,48.5,-113,2026-12-20T17:58:55Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,fanduel,player_rush_yds,Anthony Richardson,Under,48.5,-113,2026-12-20T17:58:55Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,fanduel,player_rush_yds,Nicholas Singleton,Over,3.5,-106,2026-12-20T17:58:55Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,fanduel,player_rush_yds,Nicholas Singleton,Under,3.5,-120,2026-12-20T17:58:55Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,betmgm,player_pass_yds,Anthony Richardson,Over,196.5,-125,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,betmgm,player_pass_yds,Anthony Richardson,Under,196.5,-105,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,betmgm,player_pass_yds,Cam Ward,Over,232.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,betmgm,player_pass_yds,Cam Ward,Under,232.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,betmgm,player_reception_yds,Anthony Gould,Over,27.5,-125,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,betmgm,player_reception_yds,Anthony Gould,Under,27.5,-105,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,betmgm,player_reception_yds,Elic Ayomanor,Over,29.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,betmgm,player_reception_yds,Elic Ayomanor,Under,29.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,betmgm,player_reception_yds,Calvin Ridley,Over,9.5,-120,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,betmgm,player_reception_yds,Calvin Ridley,Under,9.5,-111,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,betmgm,player_reception_yds,Xavier Restrepo,Over,29.5,100,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,betmgm,player_reception_yds,Xavier Restrepo,Under,29.5,-135,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,betmgm,player_reception_yds,Deion Burks,Over,13.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,betmgm,player_reception_yds,Deion Burks,Under,13.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,betmgm,player_reception_yds,Laquon Treadwell,Over,30.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,betmgm,player_reception_yds,Laquon Treadwell,Under,30.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,betmgm,player_reception_yds,Tyler Warren,Over,38.5,-120,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,betmgm,player_reception_yds,Tyler Warren,Under,38.5,-111,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,betmgm,player_reception_yds,Carnell Tate,Over,80.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,betmgm,player_reception_yds,Carnell Tate,Under,80.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,betmgm,player_reception_yds,Tony Pollard,Over,19.5,-120,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,betmgm,player_reception_yds,Tony Pollard,Under,19.5,-111,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,betmgm,player_reception_yds,Ashton Dulin,Over,13.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,betmgm,player_reception_yds,Ashton Dulin,Under,13.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,betmgm,player_reception_yds,Gunnar Helm,Over,25.5,-111,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,betmgm,player_reception_yds,Gunnar Helm,Under,25.5,-120,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,betmgm,player_reception_yds,Daniel Bellinger,Over,9.5,-105,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,betmgm,player_reception_yds,Daniel Bellinger,Under,9.5,-125,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,betmgm,player_reception_yds,Jonathan Taylor,Over,20.5,-111,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,betmgm,player_reception_yds,Jonathan Taylor,Under,20.5,-118,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,betmgm,player_rush_yds,Cam Ward,Over,17.5,-111,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,betmgm,player_rush_yds,Cam Ward,Under,17.5,-120,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,betmgm,player_rush_yds,Anthony Richardson,Over,46.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,betmgm,player_rush_yds,Anthony Richardson,Under,46.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,betmgm,player_rush_yds,Jonathan Taylor,Over,71.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,betmgm,player_rush_yds,Jonathan Taylor,Under,71.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,betmgm,player_rush_yds,Nicholas Singleton,Over,3.5,-125,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,betmgm,player_rush_yds,Nicholas Singleton,Under,3.5,-105,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,betmgm,player_rush_yds,Seth McGowan,Over,21.5,-120,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,betmgm,player_rush_yds,Seth McGowan,Under,21.5,-110,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,betmgm,player_rush_yds,Tony Pollard,Over,81.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,3b696c07ff6a1ef461d023a73db17584,Indianapolis Colts,Tennessee Titans,betmgm,player_rush_yds,Tony Pollard,Under,81.5,-115,2026-12-20T17:59:37Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,draftkings,player_pass_yds,Baker Mayfield,Over,232.5,-111,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,draftkings,player_pass_yds,Baker Mayfield,Under,232.5,-113,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,draftkings,player_pass_yds,Spencer Rattler,Over,204.5,-113,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,draftkings,player_pass_yds,Spencer Rattler,Under,204.5,-111,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,draftkings,player_reception_yds,Chris Olave,Over,71.5,-111,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,draftkings,player_reception_yds,Chris Olave,Under,71.5,-113,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,draftkings,player_reception_yds,Emeka Egbuka,Over,45.5,-110,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,draftkings,player_reception_yds,Emeka Egbuka,Under,45.5,-114,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,draftkings,player_reception_yds,Ted Hurst III,Over,42.5,-114,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,draftkings,player_reception_yds,Ted Hurst III,Under,42.5,-110,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,draftkings,player_reception_yds,Jordyn Tyson,Over,34.5,-112,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,draftkings,player_reception_yds,Jordyn Tyson,Under,34.5,-112,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,draftkings,player_reception_yds,Cade Otton,Over,31.5,-112,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,draftkings,player_reception_yds,Cade Otton,Under,31.5,-112,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,draftkings,player_reception_yds,Devaughn Vele,Over,29.5,-112,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,draftkings,player_reception_yds,Devaughn Vele,Under,29.5,-112,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,draftkings,player_reception_yds,Juwan Johnson,Over,26.5,-110,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,draftkings,player_reception_yds,Juwan Johnson,Under,26.5,-114,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,draftkings,player_reception_yds,Chris Godwin,Over,24.5,-116,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,draftkings,player_reception_yds,Chris Godwin,Under,24.5,-109,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,draftkings,player_reception_yds,Josh Williams,Over,15.5,-108,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,draftkings,player_reception_yds,Josh Williams,Under,15.5,-116,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,draftkings,player_reception_yds,Jalen McMillan,Over,14.5,-109,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,draftkings,player_reception_yds,Jalen McMillan,Under,14.5,-115,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,draftkings,player_reception_yds,Travis Etienne Jr.,Over,10.5,-115,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,draftkings,player_reception_yds,Travis Etienne Jr.,Under,10.5,-109,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,draftkings,player_reception_yds,Sean Tucker,Over,7.5,-107,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,draftkings,player_reception_yds,Sean Tucker,Under,7.5,-117,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,draftkings,player_reception_yds,Noah Fant,Over,6.5,-115,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,draftkings,player_reception_yds,Noah Fant,Under,6.5,-109,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,draftkings,player_reception_yds,Audric Estime,Over,0.5,113,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,draftkings,player_reception_yds,Audric Estime,Under,0.5,-142,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,draftkings,player_rush_yds,Sean Tucker,Over,67.5,-113,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,draftkings,player_rush_yds,Sean Tucker,Under,67.5,-111,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,draftkings,player_rush_yds,Travis Etienne Jr.,Over,45.5,-114,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,draftkings,player_rush_yds,Travis Etienne Jr.,Under,45.5,-110,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,draftkings,player_rush_yds,Josh Williams,Over,22.5,-113,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,draftkings,player_rush_yds,Josh Williams,Under,22.5,-111,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,draftkings,player_rush_yds,Audric Estime,Over,22.5,-110,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,draftkings,player_rush_yds,Audric Estime,Under,22.5,-114,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,draftkings,player_rush_yds,Spencer Rattler,Over,19.5,-112,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,draftkings,player_rush_yds,Spencer Rattler,Under,19.5,-112,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,draftkings,player_rush_yds,Baker Mayfield,Over,15.5,-113,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,draftkings,player_rush_yds,Baker Mayfield,Under,15.5,-111,2026-12-20T17:59:48Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,fanduel,player_pass_yds,Baker Mayfield,Over,231.5,-113,2026-12-20T17:59:27Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,fanduel,player_pass_yds,Baker Mayfield,Under,231.5,-113,2026-12-20T17:59:27Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,fanduel,player_pass_yds,Spencer Rattler,Over,205.5,-113,2026-12-20T17:59:27Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,fanduel,player_pass_yds,Spencer Rattler,Under,205.5,-113,2026-12-20T17:59:27Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,fanduel,player_reception_yds,Noah Fant,Over,5.5,-120,2026-12-20T17:59:27Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,fanduel,player_reception_yds,Noah Fant,Under,5.5,-106,2026-12-20T17:59:27Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,fanduel,player_reception_yds,Ted Hurst III,Over,41.5,-113,2026-12-20T17:59:27Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,fanduel,player_reception_yds,Ted Hurst III,Under,41.5,-113,2026-12-20T17:59:27Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,fanduel,player_reception_yds,Josh Williams,Over,15.5,-113,2026-12-20T17:59:27Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,fanduel,player_reception_yds,Josh Williams,Under,15.5,-113,2026-12-20T17:59:27Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,fanduel,player_reception_yds,Juwan Johnson,Over,26.5,-113,2026-12-20T17:59:27Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,fanduel,player_reception_yds,Juwan Johnson,Under,26.5,-113,2026-12-20T17:59:27Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,fanduel,player_reception_yds,Sean Tucker,Over,7.5,-106,2026-12-20T17:59:27Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,fanduel,player_reception_yds,Sean Tucker,Under,7.5,-120,2026-12-20T17:59:27Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,fanduel,player_reception_yds,Jordyn Tyson,Over,35.5,-113,2026-12-20T17:59:27Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,fanduel,player_reception_yds,Jordyn Tyson,Under,35.5,-113,2026-12-20T17:59:27Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,fanduel,player_reception_yds,Chris Olave,Over,70.5,-113,2026-12-20T17:59:27Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,fanduel,player_reception_yds,Chris Olave,Under,70.5,-113,2026-12-20T17:59:27Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,fanduel,player_reception_yds,Audric Estime,Over,1.5,108,2026-12-20T17:59:27Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,fanduel,player_reception_yds,Audric Estime,Under,1.5,-138,2026-12-20T17:59:27Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,fanduel,player_reception_yds,Chris Godwin,Over,23.5,-113,2026-12-20T17:59:27Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,fanduel,player_reception_yds,Chris Godwin,Under,23.5,-113,2026-12-20T17:59:27Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,fanduel,player_reception_yds,Emeka Egbuka,Over,43.5,-113,2026-12-20T17:59:27Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,fanduel,player_reception_yds,Emeka Egbuka,Under,43.5,-113,2026-12-20T17:59:27Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,fanduel,player_reception_yds,Travis Etienne Jr.,Over,9.5,-113,2026-12-20T17:59:27Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,fanduel,player_reception_yds,Travis Etienne Jr.,Under,9.5,-113,2026-12-20T17:59:27Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,fanduel,player_reception_yds,Devaughn Vele,Over,28.5,-113,2026-12-20T17:59:27Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,fanduel,player_reception_yds,Devaughn Vele,Under,28.5,-113,2026-12-20T17:59:27Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,fanduel,player_reception_yds,Cade Otton,Over,30.5,-113,2026-12-20T17:59:27Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,fanduel,player_reception_yds,Cade Otton,Under,30.5,-113,2026-12-20T17:59:27Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,fanduel,player_reception_yds,Jalen McMillan,Over,14.5,-113,2026-12-20T17:59:27Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,fanduel,player_reception_yds,Jalen McMillan,Under,14.5,-113,2026-12-20T17:59:27Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,fanduel,player_rush_yds,Spencer Rattler,Over,18.5,-113,2026-12-20T17:59:27Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,fanduel,player_rush_yds,Spencer Rattler,Under,18.5,-113,2026-12-20T17:59:27Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,fanduel,player_rush_yds,Sean Tucker,Over,68.5,-113,2026-12-20T17:59:27Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,fanduel,player_rush_yds,Sean Tucker,Under,68.5,-113,2026-12-20T17:59:27Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,fanduel,player_rush_yds,Audric Estime,Over,22.5,-113,2026-12-20T17:59:27Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,fanduel,player_rush_yds,Audric Estime,Under,22.5,-113,2026-12-20T17:59:27Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,fanduel,player_rush_yds,Baker Mayfield,Over,14.5,-113,2026-12-20T17:59:27Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,fanduel,player_rush_yds,Baker Mayfield,Under,14.5,-113,2026-12-20T17:59:27Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,fanduel,player_rush_yds,Josh Williams,Over,21.5,-113,2026-12-20T17:59:27Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,fanduel,player_rush_yds,Josh Williams,Under,21.5,-113,2026-12-20T17:59:27Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,fanduel,player_rush_yds,Travis Etienne Jr.,Over,46.5,-113,2026-12-20T17:59:27Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,fanduel,player_rush_yds,Travis Etienne Jr.,Under,46.5,-113,2026-12-20T17:59:27Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,betmgm,player_pass_yds,Spencer Rattler,Over,208.5,-115,2026-12-20T17:58:25Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,betmgm,player_pass_yds,Spencer Rattler,Under,208.5,-115,2026-12-20T17:58:25Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,betmgm,player_pass_yds,Baker Mayfield,Over,230.5,-115,2026-12-20T17:58:25Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,betmgm,player_pass_yds,Baker Mayfield,Under,230.5,-115,2026-12-20T17:58:25Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,betmgm,player_reception_yds,Jordyn Tyson,Over,34.5,-115,2026-12-20T17:58:25Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,betmgm,player_reception_yds,Jordyn Tyson,Under,34.5,-115,2026-12-20T17:58:25Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,betmgm,player_reception_yds,Devaughn Vele,Over,30.5,-110,2026-12-20T17:58:25Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,betmgm,player_reception_yds,Devaughn Vele,Under,30.5,-120,2026-12-20T17:58:25Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,betmgm,player_reception_yds,Travis Etienne Jr.,Over,10.5,-115,2026-12-20T17:58:25Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,betmgm,player_reception_yds,Travis Etienne Jr.,Under,10.5,-115,2026-12-20T17:58:25Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,betmgm,player_reception_yds,Chris Olave,Over,69.5,-115,2026-12-20T17:58:25Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,betmgm,player_reception_yds,Chris Olave,Under,69.5,-115,2026-12-20T17:58:25Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,betmgm,player_reception_yds,Chris Godwin,Over,24.5,-115,2026-12-20T17:58:25Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,betmgm,player_reception_yds,Chris Godwin,Under,24.5,-115,2026-12-20T17:58:25Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,betmgm,player_reception_yds,Ted Hurst III,Over,42.5,-115,2026-12-20T17:58:25Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,betmgm,player_reception_yds,Ted Hurst III,Under,42.5,-115,2026-12-20T17:58:25Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,betmgm,player_reception_yds,Cade Otton,Over,32.5,-115,2026-12-20T17:58:25Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,betmgm,player_reception_yds,Cade Otton,Under,32.5,-115,2026-12-20T17:58:25Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,betmgm,player_reception_yds,Juwan Johnson,Over,25.5,-118,2026-12-20T17:58:25Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,betmgm,player_reception_yds,Juwan Johnson,Under,25.5,-111,2026-12-20T17:58:25Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,betmgm,player_reception_yds,Jalen McMillan,Over,15.5,-111,2026-12-20T17:58:25Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,betmgm,player_reception_yds,Jalen McMillan,Under,15.5,-118,2026-12-20T17:58:25Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,betmgm,player_reception_yds,Noah Fant,Over,8.5,-115,2026-12-20T17:58:25Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,betmgm,player_reception_yds,Noah Fant,Under,8.5,-115,2026-12-20T17:58:25Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,betmgm,player_reception_yds,Sean Tucker,Over,7.5,-111,2026-12-20T17:58:25Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,betmgm,player_reception_yds,Sean Tucker,Under,7.5,-120,2026-12-20T17:58:25Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,betmgm,player_reception_yds,Josh Williams,Over,16.5,-111,2026-12-20T17:58:25Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,betmgm,player_reception_yds,Josh Williams,Under,16.5,-120,2026-12-20T17:58:25Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,betmgm,player_reception_yds,Emeka Egbuka,Over,45.5,-110,2026-12-20T17:58:25Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,betmgm,player_reception_yds,Emeka Egbuka,Under,45.5,-120,2026-12-20T17:58:25Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,betmgm,player_rush_yds,Baker Mayfield,Over,14.5,-115,2026-12-20T17:58:25Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,betmgm,player_rush_yds,Baker Mayfield,Under,14.5,-115,2026-12-20T17:58:25Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,betmgm,player_rush_yds,Travis Etienne Jr.,Over,44.5,-115,2026-12-20T17:58:25Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,betmgm,player_rush_yds,Travis Etienne Jr.,Under,44.5,-115,2026-12-20T17:58:25Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,betmgm,player_rush_yds,Spencer Rattler,Over,16.5,-120,2026-12-20T17:58:25Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,betmgm,player_rush_yds,Spencer Rattler,Under,16.5,-111,2026-12-20T17:58:25Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,betmgm,player_rush_yds,Sean Tucker,Over,68.5,-115,2026-12-20T17:58:25Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,betmgm,player_rush_yds,Sean Tucker,Under,68.5,-115,2026-12-20T17:58:25Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,betmgm,player_rush_yds,Audric Estime,Over,21.5,-115,2026-12-20T17:58:25Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,betmgm,player_rush_yds,Audric Estime,Under,21.5,-115,2026-12-20T17:58:25Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,betmgm,player_rush_yds,Josh Williams,Over,23.5,-115,2026-12-20T17:58:25Z
+2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,betmgm,player_rush_yds,Josh Williams,Under,23.5,-115,2026-12-20T17:58:25Z
