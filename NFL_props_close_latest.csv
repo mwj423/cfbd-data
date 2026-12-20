@@ -3969,3 +3969,129 @@ captured_utc,commence_time,minutes_to_kickoff,event_id,away_team,home_team,book,
 2026-12-20T01:15:02Z,2026-12-20T01:23:00Z,8.0,784568b1df055bf7eb8780c110d5e910,Chicago Bears,Buffalo Bills,betmgm,player_rush_yds,D'Andre Swift,Under,44.5,-111,2026-12-20T01:14:05Z
 2026-12-20T01:15:02Z,2026-12-20T01:23:00Z,8.0,784568b1df055bf7eb8780c110d5e910,Chicago Bears,Buffalo Bills,betmgm,player_rush_yds,Kyle Monangai,Over,39.5,-115,2026-12-20T01:14:05Z
 2026-12-20T01:15:02Z,2026-12-20T01:23:00Z,8.0,784568b1df055bf7eb8780c110d5e910,Chicago Bears,Buffalo Bills,betmgm,player_rush_yds,Kyle Monangai,Under,39.5,-115,2026-12-20T01:14:05Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,draftkings,player_pass_yds,C.J. Stroud,Over,252.5,-111,2026-12-20T17:55:04Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,draftkings,player_pass_yds,C.J. Stroud,Under,252.5,-113,2026-12-20T17:55:04Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,draftkings,player_pass_yds,Quinn Ewers,Over,181.5,-112,2026-12-20T17:55:04Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,draftkings,player_pass_yds,Quinn Ewers,Under,181.5,-112,2026-12-20T17:55:04Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,draftkings,player_reception_yds,Nico Collins,Over,67.5,-112,2026-12-20T17:55:04Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,draftkings,player_reception_yds,Nico Collins,Under,67.5,-112,2026-12-20T17:55:04Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,draftkings,player_reception_yds,Parker Washington,Over,53.5,-110,2026-12-20T17:55:04Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,draftkings,player_reception_yds,Parker Washington,Under,53.5,-114,2026-12-20T17:55:04Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,draftkings,player_reception_yds,Xavier Hutchinson,Over,36.5,-110,2026-12-20T17:55:04Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,draftkings,player_reception_yds,Xavier Hutchinson,Under,36.5,-114,2026-12-20T17:55:04Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,draftkings,player_reception_yds,Tank Dell,Over,34.5,-111,2026-12-20T17:55:04Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,draftkings,player_reception_yds,Tank Dell,Under,34.5,-113,2026-12-20T17:55:04Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,draftkings,player_reception_yds,Jakobi Meyers,Over,32.5,-109,2026-12-20T17:55:04Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,draftkings,player_reception_yds,Jakobi Meyers,Under,32.5,-115,2026-12-20T17:55:04Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,draftkings,player_reception_yds,Marvin Harrison Jr.,Over,31.5,-115,2026-12-20T17:55:04Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,draftkings,player_reception_yds,Marvin Harrison Jr.,Under,31.5,-109,2026-12-20T17:55:04Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,draftkings,player_reception_yds,Dalton Schultz,Over,22.5,-114,2026-12-20T17:55:04Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,draftkings,player_reception_yds,Dalton Schultz,Under,22.5,-110,2026-12-20T17:55:04Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,draftkings,player_reception_yds,Brenton Strange,Over,22.5,-113,2026-12-20T17:55:04Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,draftkings,player_reception_yds,Brenton Strange,Under,22.5,-111,2026-12-20T17:55:04Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,draftkings,player_reception_yds,Woody Marks,Over,15.5,-107,2026-12-20T17:55:04Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,draftkings,player_reception_yds,Woody Marks,Under,15.5,-117,2026-12-20T17:55:04Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,draftkings,player_reception_yds,Josh Cameron,Over,13.5,-108,2026-12-20T17:55:04Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,draftkings,player_reception_yds,Josh Cameron,Under,13.5,-117,2026-12-20T17:55:04Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,draftkings,player_reception_yds,Bhayshul Tuten,Over,10.5,-110,2026-12-20T17:55:04Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,draftkings,player_reception_yds,Bhayshul Tuten,Under,10.5,-114,2026-12-20T17:55:04Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,draftkings,player_reception_yds,Brian Thomas Jr,Over,7.5,-115,2026-12-20T17:55:04Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,draftkings,player_reception_yds,Brian Thomas Jr,Under,7.5,-109,2026-12-20T17:55:04Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,draftkings,player_reception_yds,Travis Hunter,Over,4.5,-117,2026-12-20T17:55:04Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,draftkings,player_reception_yds,Travis Hunter,Under,4.5,-107,2026-12-20T17:55:04Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,draftkings,player_rush_yds,Bhayshul Tuten,Over,58.5,-110,2026-12-20T17:55:04Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,draftkings,player_rush_yds,Bhayshul Tuten,Under,58.5,-114,2026-12-20T17:55:04Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,draftkings,player_rush_yds,Woody Marks,Over,38.5,-115,2026-12-20T17:55:04Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,draftkings,player_rush_yds,Woody Marks,Under,38.5,-109,2026-12-20T17:55:04Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,draftkings,player_rush_yds,Jawhar Jordan,Over,29.5,-110,2026-12-20T17:55:04Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,draftkings,player_rush_yds,Jawhar Jordan,Under,29.5,-114,2026-12-20T17:55:04Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,draftkings,player_rush_yds,J.K. Dobbins,Over,21.5,-108,2026-12-20T17:55:04Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,draftkings,player_rush_yds,J.K. Dobbins,Under,21.5,-116,2026-12-20T17:55:04Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,draftkings,player_rush_yds,C.J. Stroud,Over,11.5,-117,2026-12-20T17:55:04Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,draftkings,player_rush_yds,C.J. Stroud,Under,11.5,-107,2026-12-20T17:55:04Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,draftkings,player_rush_yds,Quinn Ewers,Over,6.5,-110,2026-12-20T17:55:04Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,draftkings,player_rush_yds,Quinn Ewers,Under,6.5,-115,2026-12-20T17:55:04Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,fanduel,player_pass_yds,Quinn Ewers,Over,179.5,-113,2026-12-20T17:54:51Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,fanduel,player_pass_yds,Quinn Ewers,Under,179.5,-113,2026-12-20T17:54:51Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,fanduel,player_pass_yds,C.J. Stroud,Over,252.5,-113,2026-12-20T17:54:51Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,fanduel,player_pass_yds,C.J. Stroud,Under,252.5,-113,2026-12-20T17:54:51Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,fanduel,player_reception_yds,Brian Thomas Jr,Over,7.5,-102,2026-12-20T17:54:51Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,fanduel,player_reception_yds,Brian Thomas Jr,Under,7.5,-125,2026-12-20T17:54:51Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,fanduel,player_reception_yds,Brenton Strange,Over,22.5,-113,2026-12-20T17:54:51Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,fanduel,player_reception_yds,Brenton Strange,Under,22.5,-113,2026-12-20T17:54:51Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,fanduel,player_reception_yds,Marvin Harrison Jr.,Over,30.5,-113,2026-12-20T17:54:51Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,fanduel,player_reception_yds,Marvin Harrison Jr.,Under,30.5,-113,2026-12-20T17:54:51Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,fanduel,player_reception_yds,Woody Marks,Over,13.5,-113,2026-12-20T17:54:51Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,fanduel,player_reception_yds,Woody Marks,Under,13.5,-113,2026-12-20T17:54:51Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,fanduel,player_reception_yds,Dalton Schultz,Over,23.5,-113,2026-12-20T17:54:51Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,fanduel,player_reception_yds,Dalton Schultz,Under,23.5,-113,2026-12-20T17:54:51Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,fanduel,player_reception_yds,Josh Cameron,Over,12.5,-113,2026-12-20T17:54:51Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,fanduel,player_reception_yds,Josh Cameron,Under,12.5,-113,2026-12-20T17:54:51Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,fanduel,player_reception_yds,Xavier Hutchinson,Over,35.5,-113,2026-12-20T17:54:51Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,fanduel,player_reception_yds,Xavier Hutchinson,Under,35.5,-113,2026-12-20T17:54:51Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,fanduel,player_reception_yds,Parker Washington,Over,49.5,-113,2026-12-20T17:54:51Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,fanduel,player_reception_yds,Parker Washington,Under,49.5,-113,2026-12-20T17:54:51Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,fanduel,player_reception_yds,Jakobi Meyers,Over,29.5,-113,2026-12-20T17:54:51Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,fanduel,player_reception_yds,Jakobi Meyers,Under,29.5,-113,2026-12-20T17:54:51Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,fanduel,player_reception_yds,Tank Dell,Over,33.5,-113,2026-12-20T17:54:51Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,fanduel,player_reception_yds,Tank Dell,Under,33.5,-113,2026-12-20T17:54:51Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,fanduel,player_reception_yds,Bhayshul Tuten,Over,10.5,-113,2026-12-20T17:54:51Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,fanduel,player_reception_yds,Bhayshul Tuten,Under,10.5,-113,2026-12-20T17:54:51Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,fanduel,player_reception_yds,Travis Hunter,Over,4.5,-111,2026-12-20T17:54:51Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,fanduel,player_reception_yds,Travis Hunter,Under,4.5,-115,2026-12-20T17:54:51Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,fanduel,player_reception_yds,Nico Collins,Over,66.5,-113,2026-12-20T17:54:51Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,fanduel,player_reception_yds,Nico Collins,Under,66.5,-113,2026-12-20T17:54:51Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,fanduel,player_rush_yds,Jawhar Jordan,Over,29.5,-113,2026-12-20T17:54:51Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,fanduel,player_rush_yds,Jawhar Jordan,Under,29.5,-113,2026-12-20T17:54:51Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,fanduel,player_rush_yds,Quinn Ewers,Over,6.5,-113,2026-12-20T17:54:51Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,fanduel,player_rush_yds,Quinn Ewers,Under,6.5,-113,2026-12-20T17:54:51Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,fanduel,player_rush_yds,C.J. Stroud,Over,11.5,-113,2026-12-20T17:54:51Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,fanduel,player_rush_yds,C.J. Stroud,Under,11.5,-113,2026-12-20T17:54:51Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,fanduel,player_rush_yds,Woody Marks,Over,37.5,-113,2026-12-20T17:54:51Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,fanduel,player_rush_yds,Woody Marks,Under,37.5,-113,2026-12-20T17:54:51Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,fanduel,player_rush_yds,J.K. Dobbins,Over,21.5,-113,2026-12-20T17:54:51Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,fanduel,player_rush_yds,J.K. Dobbins,Under,21.5,-113,2026-12-20T17:54:51Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,fanduel,player_rush_yds,Bhayshul Tuten,Over,57.5,-113,2026-12-20T17:54:51Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,fanduel,player_rush_yds,Bhayshul Tuten,Under,57.5,-113,2026-12-20T17:54:51Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,betmgm,player_pass_yds,Quinn Ewers,Over,180.5,-110,2026-12-20T17:54:23Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,betmgm,player_pass_yds,Quinn Ewers,Under,180.5,-120,2026-12-20T17:54:23Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,betmgm,player_pass_yds,C.J. Stroud,Over,253.5,-115,2026-12-20T17:54:23Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,betmgm,player_pass_yds,C.J. Stroud,Under,253.5,-115,2026-12-20T17:54:23Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,betmgm,player_reception_yds,Woody Marks,Over,14.5,-111,2026-12-20T17:54:23Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,betmgm,player_reception_yds,Woody Marks,Under,14.5,-118,2026-12-20T17:54:23Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,betmgm,player_reception_yds,Tank Dell,Over,32.5,-115,2026-12-20T17:54:23Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,betmgm,player_reception_yds,Tank Dell,Under,32.5,-115,2026-12-20T17:54:23Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,betmgm,player_reception_yds,Nico Collins,Over,66.5,-115,2026-12-20T17:54:23Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,betmgm,player_reception_yds,Nico Collins,Under,66.5,-115,2026-12-20T17:54:23Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,betmgm,player_reception_yds,Parker Washington,Over,49.5,-115,2026-12-20T17:54:23Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,betmgm,player_reception_yds,Parker Washington,Under,49.5,-115,2026-12-20T17:54:23Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,betmgm,player_reception_yds,Jakobi Meyers,Over,31.5,-120,2026-12-20T17:54:23Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,betmgm,player_reception_yds,Jakobi Meyers,Under,31.5,-111,2026-12-20T17:54:23Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,betmgm,player_reception_yds,Brian Thomas Jr,Over,8.5,-115,2026-12-20T17:54:23Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,betmgm,player_reception_yds,Brian Thomas Jr,Under,8.5,-115,2026-12-20T17:54:23Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,betmgm,player_reception_yds,Travis Hunter,Over,2.5,-135,2026-12-20T17:54:23Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,betmgm,player_reception_yds,Travis Hunter,Under,2.5,100,2026-12-20T17:54:23Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,betmgm,player_reception_yds,Josh Cameron,Over,12.5,-111,2026-12-20T17:54:23Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,betmgm,player_reception_yds,Josh Cameron,Under,12.5,-120,2026-12-20T17:54:23Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,betmgm,player_reception_yds,Brenton Strange,Over,22.5,-115,2026-12-20T17:54:23Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,betmgm,player_reception_yds,Brenton Strange,Under,22.5,-115,2026-12-20T17:54:23Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,betmgm,player_reception_yds,Bhayshul Tuten,Over,9.5,-135,2026-12-20T17:54:23Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,betmgm,player_reception_yds,Bhayshul Tuten,Under,9.5,100,2026-12-20T17:54:23Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,betmgm,player_reception_yds,Dalton Schultz,Over,23.5,-120,2026-12-20T17:54:23Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,betmgm,player_reception_yds,Dalton Schultz,Under,23.5,-110,2026-12-20T17:54:23Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,betmgm,player_reception_yds,Xavier Hutchinson,Over,35.5,-115,2026-12-20T17:54:23Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,betmgm,player_reception_yds,Xavier Hutchinson,Under,35.5,-115,2026-12-20T17:54:23Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,betmgm,player_reception_yds,Marvin Harrison Jr.,Over,31.5,-115,2026-12-20T17:54:23Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,betmgm,player_reception_yds,Marvin Harrison Jr.,Under,31.5,-115,2026-12-20T17:54:23Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,betmgm,player_rush_yds,C.J. Stroud,Over,10.5,-115,2026-12-20T17:54:23Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,betmgm,player_rush_yds,C.J. Stroud,Under,10.5,-115,2026-12-20T17:54:23Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,betmgm,player_rush_yds,Quinn Ewers,Over,6.5,-120,2026-12-20T17:54:23Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,betmgm,player_rush_yds,Quinn Ewers,Under,6.5,-111,2026-12-20T17:54:23Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,betmgm,player_rush_yds,Woody Marks,Over,35.5,-115,2026-12-20T17:54:23Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,betmgm,player_rush_yds,Woody Marks,Under,35.5,-115,2026-12-20T17:54:23Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,betmgm,player_rush_yds,J.K. Dobbins,Over,20.5,-120,2026-12-20T17:54:23Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,betmgm,player_rush_yds,J.K. Dobbins,Under,20.5,-110,2026-12-20T17:54:23Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,betmgm,player_rush_yds,Jawhar Jordan,Over,28.5,-115,2026-12-20T17:54:23Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,betmgm,player_rush_yds,Jawhar Jordan,Under,28.5,-115,2026-12-20T17:54:23Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,betmgm,player_rush_yds,Bhayshul Tuten,Over,60.5,-115,2026-12-20T17:54:23Z
+2026-12-20T17:55:02Z,2026-12-20T18:00:00Z,5.0,29211b6e78461220a2833184233f70e5,Jacksonville Jaguars,Houston Texans,betmgm,player_rush_yds,Bhayshul Tuten,Under,60.5,-115,2026-12-20T17:54:23Z
