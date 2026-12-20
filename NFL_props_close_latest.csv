@@ -4989,3 +4989,127 @@ captured_utc,commence_time,minutes_to_kickoff,event_id,away_team,home_team,book,
 2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,betmgm,player_rush_yds,Audric Estime,Under,21.5,-115,2026-12-20T17:58:25Z
 2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,betmgm,player_rush_yds,Josh Williams,Over,23.5,-115,2026-12-20T17:58:25Z
 2026-12-20T18:00:02Z,2026-12-20T18:05:00Z,5.0,e15a91cebf3480ff0b93b4fbacb09797,New Orleans Saints,Tampa Bay Buccaneers,betmgm,player_rush_yds,Josh Williams,Under,23.5,-115,2026-12-20T17:58:25Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,draftkings,player_pass_yds,Geno Smith,Over,229.5,-113,2026-12-20T20:59:47Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,draftkings,player_pass_yds,Geno Smith,Under,229.5,-111,2026-12-20T20:59:47Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,draftkings,player_pass_yds,Kedon Slovis,Over,200.5,-111,2026-12-20T20:59:47Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,draftkings,player_pass_yds,Kedon Slovis,Under,200.5,-113,2026-12-20T20:59:47Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,draftkings,player_reception_yds,Trey McBride,Over,60.5,-113,2026-12-20T20:59:47Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,draftkings,player_reception_yds,Trey McBride,Under,60.5,-111,2026-12-20T20:59:47Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,draftkings,player_reception_yds,Garrett Wilson,Over,57.5,-113,2026-12-20T20:59:47Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,draftkings,player_reception_yds,Garrett Wilson,Under,57.5,-111,2026-12-20T20:59:47Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,draftkings,player_reception_yds,Harrison Wallace III,Over,47.5,-110,2026-12-20T20:59:47Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,draftkings,player_reception_yds,Harrison Wallace III,Under,47.5,-114,2026-12-20T20:59:47Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,draftkings,player_reception_yds,Adonai Mitchell,Over,38.5,-114,2026-12-20T20:59:47Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,draftkings,player_reception_yds,Adonai Mitchell,Under,38.5,-110,2026-12-20T20:59:47Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,draftkings,player_reception_yds,Omar Cooper Jr.,Over,34.5,-115,2026-12-20T20:59:47Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,draftkings,player_reception_yds,Omar Cooper Jr.,Under,34.5,-109,2026-12-20T20:59:47Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,draftkings,player_reception_yds,Mason Taylor,Over,22.5,-110,2026-12-20T20:59:47Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,draftkings,player_reception_yds,Mason Taylor,Under,22.5,-114,2026-12-20T20:59:47Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,draftkings,player_reception_yds,Reggie Virgil,Over,21.5,-109,2026-12-20T20:59:47Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,draftkings,player_reception_yds,Reggie Virgil,Under,21.5,-115,2026-12-20T20:59:47Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,draftkings,player_reception_yds,Breece Hall,Over,20.5,-116,2026-12-20T20:59:47Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,draftkings,player_reception_yds,Breece Hall,Under,20.5,-108,2026-12-20T20:59:47Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,draftkings,player_reception_yds,Simi Fehoko,Over,20.5,-113,2026-12-20T20:59:47Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,draftkings,player_reception_yds,Simi Fehoko,Under,20.5,-111,2026-12-20T20:59:47Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,draftkings,player_reception_yds,Kenyon Sadiq,Over,15.5,-115,2026-12-20T20:59:47Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,draftkings,player_reception_yds,Kenyon Sadiq,Under,15.5,-109,2026-12-20T20:59:47Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,draftkings,player_reception_yds,Tyler Allgeier,Over,9.5,-110,2026-12-20T20:59:47Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,draftkings,player_reception_yds,Tyler Allgeier,Under,9.5,-114,2026-12-20T20:59:47Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,draftkings,player_reception_yds,Braelon Allen,Over,8.5,-119,2026-12-20T20:59:47Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,draftkings,player_reception_yds,Braelon Allen,Under,8.5,-106,2026-12-20T20:59:47Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,draftkings,player_reception_yds,Elijah Higgins,Over,8.5,-110,2026-12-20T20:59:47Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,draftkings,player_reception_yds,Elijah Higgins,Under,8.5,-114,2026-12-20T20:59:47Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,draftkings,player_rush_yds,Braelon Allen,Over,58.5,-113,2026-12-20T20:59:47Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,draftkings,player_rush_yds,Braelon Allen,Under,58.5,-111,2026-12-20T20:59:47Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,draftkings,player_rush_yds,Tyler Allgeier,Over,53.5,-113,2026-12-20T20:59:47Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,draftkings,player_rush_yds,Tyler Allgeier,Under,53.5,-111,2026-12-20T20:59:47Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,draftkings,player_rush_yds,Breece Hall,Over,46.5,-113,2026-12-20T20:59:47Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,draftkings,player_rush_yds,Breece Hall,Under,46.5,-111,2026-12-20T20:59:47Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,draftkings,player_rush_yds,Zonovan Knight,Over,29.5,-112,2026-12-20T20:59:47Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,draftkings,player_rush_yds,Zonovan Knight,Under,29.5,-112,2026-12-20T20:59:47Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,draftkings,player_rush_yds,Kedon Slovis,Over,8.5,-116,2026-12-20T20:59:47Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,draftkings,player_rush_yds,Kedon Slovis,Under,8.5,-108,2026-12-20T20:59:47Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,draftkings,player_rush_yds,Geno Smith,Over,4.5,-110,2026-12-20T20:59:47Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,draftkings,player_rush_yds,Geno Smith,Under,4.5,-115,2026-12-20T20:59:47Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,fanduel,player_pass_yds,Kedon Slovis,Over,199.5,-113,2026-12-20T20:59:44Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,fanduel,player_pass_yds,Kedon Slovis,Under,199.5,-113,2026-12-20T20:59:44Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,fanduel,player_pass_yds,Geno Smith,Over,229.5,-113,2026-12-20T20:59:44Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,fanduel,player_pass_yds,Geno Smith,Under,229.5,-113,2026-12-20T20:59:44Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,fanduel,player_reception_yds,Breece Hall,Over,20.5,-113,2026-12-20T20:59:44Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,fanduel,player_reception_yds,Breece Hall,Under,20.5,-113,2026-12-20T20:59:44Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,fanduel,player_reception_yds,Mason Taylor,Over,21.5,-113,2026-12-20T20:59:44Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,fanduel,player_reception_yds,Mason Taylor,Under,21.5,-113,2026-12-20T20:59:44Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,fanduel,player_reception_yds,Trey McBride,Over,60.5,-113,2026-12-20T20:59:44Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,fanduel,player_reception_yds,Trey McBride,Under,60.5,-113,2026-12-20T20:59:44Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,fanduel,player_reception_yds,Garrett Wilson,Over,57.5,-113,2026-12-20T20:59:44Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,fanduel,player_reception_yds,Garrett Wilson,Under,57.5,-113,2026-12-20T20:59:44Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,fanduel,player_reception_yds,Harrison Wallace III,Over,43.5,-113,2026-12-20T20:59:44Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,fanduel,player_reception_yds,Harrison Wallace III,Under,43.5,-113,2026-12-20T20:59:44Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,fanduel,player_reception_yds,Elijah Higgins,Over,7.5,-113,2026-12-20T20:59:44Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,fanduel,player_reception_yds,Elijah Higgins,Under,7.5,-113,2026-12-20T20:59:44Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,fanduel,player_reception_yds,Reggie Virgil,Over,21.5,-113,2026-12-20T20:59:44Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,fanduel,player_reception_yds,Reggie Virgil,Under,21.5,-113,2026-12-20T20:59:44Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,fanduel,player_reception_yds,Simi Fehoko,Over,18.5,-113,2026-12-20T20:59:44Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,fanduel,player_reception_yds,Simi Fehoko,Under,18.5,-113,2026-12-20T20:59:44Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,fanduel,player_reception_yds,Omar Cooper Jr.,Over,34.5,-113,2026-12-20T20:59:44Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,fanduel,player_reception_yds,Omar Cooper Jr.,Under,34.5,-113,2026-12-20T20:59:44Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,fanduel,player_reception_yds,Kenyon Sadiq,Over,15.5,-113,2026-12-20T20:59:44Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,fanduel,player_reception_yds,Kenyon Sadiq,Under,15.5,-113,2026-12-20T20:59:44Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,fanduel,player_reception_yds,Braelon Allen,Over,8.5,-113,2026-12-20T20:59:44Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,fanduel,player_reception_yds,Braelon Allen,Under,8.5,-113,2026-12-20T20:59:44Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,fanduel,player_reception_yds,Adonai Mitchell,Over,39.5,-113,2026-12-20T20:59:44Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,fanduel,player_reception_yds,Adonai Mitchell,Under,39.5,-113,2026-12-20T20:59:44Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,fanduel,player_reception_yds,Tyler Allgeier,Over,8.5,-108,2026-12-20T20:59:44Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,fanduel,player_reception_yds,Tyler Allgeier,Under,8.5,-118,2026-12-20T20:59:44Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,fanduel,player_rush_yds,Tyler Allgeier,Over,53.5,-113,2026-12-20T20:59:44Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,fanduel,player_rush_yds,Tyler Allgeier,Under,53.5,-113,2026-12-20T20:59:44Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,fanduel,player_rush_yds,Bam Knight,Over,28.5,-113,2026-12-20T20:59:44Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,fanduel,player_rush_yds,Bam Knight,Under,28.5,-113,2026-12-20T20:59:44Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,fanduel,player_rush_yds,Breece Hall,Over,48.5,-113,2026-12-20T20:59:44Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,fanduel,player_rush_yds,Breece Hall,Under,48.5,-113,2026-12-20T20:59:44Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,fanduel,player_rush_yds,Kedon Slovis,Over,8.5,-106,2026-12-20T20:59:44Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,fanduel,player_rush_yds,Kedon Slovis,Under,8.5,-120,2026-12-20T20:59:44Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,fanduel,player_rush_yds,Braelon Allen,Over,56.5,-113,2026-12-20T20:59:44Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,fanduel,player_rush_yds,Braelon Allen,Under,56.5,-113,2026-12-20T20:59:44Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,fanduel,player_rush_yds,Geno Smith,Over,4.5,100,2026-12-20T20:59:44Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,fanduel,player_rush_yds,Geno Smith,Under,4.5,-128,2026-12-20T20:59:44Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,betmgm,player_pass_yds,Geno Smith,Over,224.5,-115,2026-12-20T20:59:06Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,betmgm,player_pass_yds,Geno Smith,Under,224.5,-115,2026-12-20T20:59:06Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,betmgm,player_pass_yds,Kedon Slovis,Over,198.5,-115,2026-12-20T20:59:06Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,betmgm,player_pass_yds,Kedon Slovis,Under,198.5,-115,2026-12-20T20:59:06Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,betmgm,player_reception_yds,Breece Hall,Over,21.5,-111,2026-12-20T20:59:06Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,betmgm,player_reception_yds,Breece Hall,Under,21.5,-120,2026-12-20T20:59:06Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,betmgm,player_reception_yds,Braelon Allen,Over,7.5,-120,2026-12-20T20:59:06Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,betmgm,player_reception_yds,Braelon Allen,Under,7.5,-111,2026-12-20T20:59:06Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,betmgm,player_reception_yds,Simi Fehoko,Over,18.5,-115,2026-12-20T20:59:06Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,betmgm,player_reception_yds,Simi Fehoko,Under,18.5,-115,2026-12-20T20:59:06Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,betmgm,player_reception_yds,Trey McBride,Over,62.5,-115,2026-12-20T20:59:06Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,betmgm,player_reception_yds,Trey McBride,Under,62.5,-115,2026-12-20T20:59:06Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,betmgm,player_reception_yds,Omar Cooper Jr.,Over,32.5,-120,2026-12-20T20:59:06Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,betmgm,player_reception_yds,Omar Cooper Jr.,Under,32.5,-111,2026-12-20T20:59:06Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,betmgm,player_reception_yds,Kenyon Sadiq,Over,14.5,-120,2026-12-20T20:59:06Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,betmgm,player_reception_yds,Kenyon Sadiq,Under,14.5,-111,2026-12-20T20:59:06Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,betmgm,player_reception_yds,Mason Taylor,Over,22.5,-120,2026-12-20T20:59:06Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,betmgm,player_reception_yds,Mason Taylor,Under,22.5,-111,2026-12-20T20:59:06Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,betmgm,player_reception_yds,Adonai Mitchell,Over,36.5,-120,2026-12-20T20:59:06Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,betmgm,player_reception_yds,Adonai Mitchell,Under,36.5,-110,2026-12-20T20:59:06Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,betmgm,player_reception_yds,Harrison Wallace III,Over,42.5,-125,2026-12-20T20:59:06Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,betmgm,player_reception_yds,Harrison Wallace III,Under,42.5,-105,2026-12-20T20:59:06Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,betmgm,player_reception_yds,Garrett Wilson,Over,58.5,-115,2026-12-20T20:59:06Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,betmgm,player_reception_yds,Garrett Wilson,Under,58.5,-115,2026-12-20T20:59:06Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,betmgm,player_reception_yds,Tyler Allgeier,Over,8.5,-110,2026-12-20T20:59:06Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,betmgm,player_reception_yds,Tyler Allgeier,Under,8.5,-120,2026-12-20T20:59:06Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,betmgm,player_reception_yds,Elijah Higgins,Over,7.5,-115,2026-12-20T20:59:06Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,betmgm,player_reception_yds,Elijah Higgins,Under,7.5,-115,2026-12-20T20:59:06Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,betmgm,player_rush_yds,Braelon Allen,Over,60.5,105,2026-12-20T20:59:06Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,betmgm,player_rush_yds,Braelon Allen,Under,60.5,-140,2026-12-20T20:59:06Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,betmgm,player_rush_yds,Kedon Slovis,Over,8.5,-120,2026-12-20T20:59:06Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,betmgm,player_rush_yds,Kedon Slovis,Under,8.5,-110,2026-12-20T20:59:06Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,betmgm,player_rush_yds,Geno Smith,Over,3.5,-120,2026-12-20T20:59:06Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,betmgm,player_rush_yds,Geno Smith,Under,3.5,-110,2026-12-20T20:59:06Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,betmgm,player_rush_yds,Breece Hall,Over,48.5,-115,2026-12-20T20:59:06Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,betmgm,player_rush_yds,Breece Hall,Under,48.5,-115,2026-12-20T20:59:06Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,betmgm,player_rush_yds,Tyler Allgeier,Over,54.5,100,2026-12-20T20:59:06Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,betmgm,player_rush_yds,Tyler Allgeier,Under,54.5,-135,2026-12-20T20:59:06Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,betmgm,player_rush_yds,Zonovan Knight,Over,28.5,-115,2026-12-20T20:59:06Z
+2026-12-20T21:00:02Z,2026-12-20T21:08:00Z,8.0,d8cd12e7684fa2aa39f5b188ef6e62e0,New York Jets,Arizona Cardinals,betmgm,player_rush_yds,Zonovan Knight,Under,28.5,-115,2026-12-20T20:59:06Z
