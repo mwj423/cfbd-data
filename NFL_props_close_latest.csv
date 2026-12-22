@@ -5465,3 +5465,133 @@ captured_utc,commence_time,minutes_to_kickoff,event_id,away_team,home_team,book,
 2026-12-21T01:15:02Z,2026-12-21T01:23:00Z,8.0,b34897a0368d570291d44e176c0c2331,Detroit Lions,Minnesota Vikings,betmgm,player_rush_yds,Jared Goff,Under,1.5,-110,2026-12-21T01:14:47Z
 2026-12-21T01:15:02Z,2026-12-21T01:23:00Z,8.0,b34897a0368d570291d44e176c0c2331,Detroit Lions,Minnesota Vikings,betmgm,player_rush_yds,Jacob Saylors,Over,3.5,-125,2026-12-21T01:14:47Z
 2026-12-21T01:15:02Z,2026-12-21T01:23:00Z,8.0,b34897a0368d570291d44e176c0c2331,Detroit Lions,Minnesota Vikings,betmgm,player_rush_yds,Jacob Saylors,Under,3.5,-105,2026-12-21T01:14:47Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,draftkings,player_pass_yds,Patrick Mahomes,Over,231.5,-113,2026-12-22T01:08:47Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,draftkings,player_pass_yds,Patrick Mahomes,Under,231.5,-111,2026-12-22T01:08:47Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,draftkings,player_pass_yds,Tommy DeVito,Over,161.5,-113,2026-12-22T01:08:47Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,draftkings,player_pass_yds,Tommy DeVito,Under,161.5,-111,2026-12-22T01:08:47Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,draftkings,player_reception_yds,Travis Kelce,Over,44.5,-112,2026-12-22T01:08:47Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,draftkings,player_reception_yds,Travis Kelce,Under,44.5,-112,2026-12-22T01:08:47Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,draftkings,player_reception_yds,Josh Downs,Over,43.5,-109,2026-12-22T01:08:47Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,draftkings,player_reception_yds,Josh Downs,Under,43.5,-115,2026-12-22T01:08:47Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,draftkings,player_reception_yds,Rashee Rice,Over,35.5,-114,2026-12-22T01:08:47Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,draftkings,player_reception_yds,Rashee Rice,Under,35.5,-110,2026-12-22T01:08:47Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,draftkings,player_reception_yds,Mack Hollins,Over,28.5,-110,2026-12-22T01:08:47Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,draftkings,player_reception_yds,Mack Hollins,Under,28.5,-114,2026-12-22T01:08:47Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,draftkings,player_reception_yds,Hunter Henry,Over,26.5,-115,2026-12-22T01:08:47Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,draftkings,player_reception_yds,Hunter Henry,Under,26.5,-109,2026-12-22T01:08:47Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,draftkings,player_reception_yds,Romeo Doubs,Over,24.5,-113,2026-12-22T01:08:47Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,draftkings,player_reception_yds,Romeo Doubs,Under,24.5,-111,2026-12-22T01:08:47Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,draftkings,player_reception_yds,DeMario Douglas,Over,22.5,-113,2026-12-22T01:08:47Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,draftkings,player_reception_yds,DeMario Douglas,Under,22.5,-111,2026-12-22T01:08:47Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,draftkings,player_reception_yds,Rhamondre Stevenson,Over,20.5,-111,2026-12-22T01:08:47Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,draftkings,player_reception_yds,Rhamondre Stevenson,Under,20.5,-113,2026-12-22T01:08:47Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,draftkings,player_reception_yds,Cyrus Allen,Over,19.5,-108,2026-12-22T01:08:47Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,draftkings,player_reception_yds,Cyrus Allen,Under,19.5,-116,2026-12-22T01:08:47Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,draftkings,player_reception_yds,Eli Raridon,Over,18.5,-112,2026-12-22T01:08:47Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,draftkings,player_reception_yds,Eli Raridon,Under,18.5,-112,2026-12-22T01:08:47Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,draftkings,player_reception_yds,Kenneth Walker III,Over,17.5,-115,2026-12-22T01:08:47Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,draftkings,player_reception_yds,Kenneth Walker III,Under,17.5,-109,2026-12-22T01:08:47Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,draftkings,player_reception_yds,Emmett Johnson,Over,15.5,-111,2026-12-22T01:08:47Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,draftkings,player_reception_yds,Emmett Johnson,Under,15.5,-113,2026-12-22T01:08:47Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,draftkings,player_reception_yds,Xavier Worthy,Over,14.5,-115,2026-12-22T01:08:47Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,draftkings,player_reception_yds,Xavier Worthy,Under,14.5,-109,2026-12-22T01:08:47Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,draftkings,player_reception_yds,Noah Gray,Over,11.5,-113,2026-12-22T01:08:47Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,draftkings,player_reception_yds,Noah Gray,Under,11.5,-111,2026-12-22T01:08:47Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,draftkings,player_rush_yds,Kenneth Walker III,Over,88.5,-112,2026-12-22T01:08:47Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,draftkings,player_rush_yds,Kenneth Walker III,Under,88.5,-112,2026-12-22T01:08:47Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,draftkings,player_rush_yds,Rhamondre Stevenson,Over,51.5,-115,2026-12-22T01:08:47Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,draftkings,player_rush_yds,Rhamondre Stevenson,Under,51.5,-109,2026-12-22T01:08:47Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,draftkings,player_rush_yds,Corey Kiner,Over,18.5,-109,2026-12-22T01:08:47Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,draftkings,player_rush_yds,Corey Kiner,Under,18.5,-115,2026-12-22T01:08:47Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,draftkings,player_rush_yds,Emmett Johnson,Over,16.5,-117,2026-12-22T01:08:47Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,draftkings,player_rush_yds,Emmett Johnson,Under,16.5,-107,2026-12-22T01:08:47Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,draftkings,player_rush_yds,Tommy DeVito,Over,15.5,-114,2026-12-22T01:08:47Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,draftkings,player_rush_yds,Tommy DeVito,Under,15.5,-110,2026-12-22T01:08:47Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,draftkings,player_rush_yds,Patrick Mahomes,Over,6.5,-120,2026-12-22T01:08:47Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,draftkings,player_rush_yds,Patrick Mahomes,Under,6.5,-104,2026-12-22T01:08:47Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,fanduel,player_pass_yds,Patrick Mahomes,Over,228.5,-113,2026-12-22T01:09:51Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,fanduel,player_pass_yds,Patrick Mahomes,Under,228.5,-113,2026-12-22T01:09:51Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,fanduel,player_pass_yds,Tommy DeVito,Over,157.5,-113,2026-12-22T01:09:51Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,fanduel,player_pass_yds,Tommy DeVito,Under,157.5,-113,2026-12-22T01:09:51Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds,Romeo Doubs,Over,26.5,-113,2026-12-22T01:09:51Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds,Romeo Doubs,Under,26.5,-113,2026-12-22T01:09:51Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds,DeMario Douglas,Over,22.5,-113,2026-12-22T01:09:51Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds,DeMario Douglas,Under,22.5,-113,2026-12-22T01:09:51Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds,Hunter Henry,Over,27.5,-113,2026-12-22T01:09:51Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds,Hunter Henry,Under,27.5,-113,2026-12-22T01:09:51Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds,Eli Raridon,Over,18.5,-113,2026-12-22T01:09:51Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds,Eli Raridon,Under,18.5,-113,2026-12-22T01:09:51Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds,Emmett Johnson,Over,15.5,-113,2026-12-22T01:09:51Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds,Emmett Johnson,Under,15.5,-113,2026-12-22T01:09:51Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds,Rhamondre Stevenson,Over,18.5,-113,2026-12-22T01:09:51Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds,Rhamondre Stevenson,Under,18.5,-113,2026-12-22T01:09:51Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds,Josh Downs,Over,41.5,-113,2026-12-22T01:09:51Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds,Josh Downs,Under,41.5,-113,2026-12-22T01:09:51Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds,Xavier Worthy,Over,14.5,-113,2026-12-22T01:09:51Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds,Xavier Worthy,Under,14.5,-113,2026-12-22T01:09:51Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds,Kenneth Walker III,Over,16.5,-113,2026-12-22T01:09:51Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds,Kenneth Walker III,Under,16.5,-113,2026-12-22T01:09:51Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds,Noah Gray,Over,10.5,-113,2026-12-22T01:09:51Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds,Noah Gray,Under,10.5,-113,2026-12-22T01:09:51Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds,Cyrus Allen,Over,19.5,-113,2026-12-22T01:09:51Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds,Cyrus Allen,Under,19.5,-113,2026-12-22T01:09:51Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds,Travis Kelce,Over,42.5,-113,2026-12-22T01:09:51Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds,Travis Kelce,Under,42.5,-113,2026-12-22T01:09:51Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds,Rashee Rice,Over,34.5,-113,2026-12-22T01:09:51Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds,Rashee Rice,Under,34.5,-113,2026-12-22T01:09:51Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds,Mack Hollins,Over,27.5,-113,2026-12-22T01:09:51Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,fanduel,player_reception_yds,Mack Hollins,Under,27.5,-113,2026-12-22T01:09:51Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds,Tommy DeVito,Over,15.5,-113,2026-12-22T01:09:51Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds,Tommy DeVito,Under,15.5,-113,2026-12-22T01:09:51Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds,Emmett Johnson,Over,16.5,-113,2026-12-22T01:09:51Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds,Emmett Johnson,Under,16.5,-113,2026-12-22T01:09:51Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds,Corey Kiner,Over,17.5,-113,2026-12-22T01:09:51Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds,Corey Kiner,Under,17.5,-113,2026-12-22T01:09:51Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds,Kenneth Walker III,Over,87.5,-113,2026-12-22T01:09:51Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds,Kenneth Walker III,Under,87.5,-113,2026-12-22T01:09:51Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds,Rhamondre Stevenson,Over,52.5,-113,2026-12-22T01:09:51Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds,Rhamondre Stevenson,Under,52.5,-113,2026-12-22T01:09:51Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds,Patrick Mahomes,Over,7.5,-113,2026-12-22T01:09:51Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,fanduel,player_rush_yds,Patrick Mahomes,Under,7.5,-113,2026-12-22T01:09:51Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,betmgm,player_pass_yds,Patrick Mahomes,Over,229.5,-110,2026-12-22T01:09:22Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,betmgm,player_pass_yds,Patrick Mahomes,Under,229.5,-120,2026-12-22T01:09:22Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,betmgm,player_pass_yds,Tommy DeVito,Over,160.5,-110,2026-12-22T01:09:22Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,betmgm,player_pass_yds,Tommy DeVito,Under,160.5,-120,2026-12-22T01:09:22Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,betmgm,player_reception_yds,Josh Downs,Over,41.5,-120,2026-12-22T01:09:22Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,betmgm,player_reception_yds,Josh Downs,Under,41.5,-110,2026-12-22T01:09:22Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,betmgm,player_reception_yds,DeMario Douglas,Over,19.5,-135,2026-12-22T01:09:22Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,betmgm,player_reception_yds,DeMario Douglas,Under,19.5,100,2026-12-22T01:09:22Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,betmgm,player_reception_yds,Rashee Rice,Over,34.5,-115,2026-12-22T01:09:22Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,betmgm,player_reception_yds,Rashee Rice,Under,34.5,-115,2026-12-22T01:09:22Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,betmgm,player_reception_yds,Kenneth Walker III,Over,16.5,-120,2026-12-22T01:09:22Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,betmgm,player_reception_yds,Kenneth Walker III,Under,16.5,-110,2026-12-22T01:09:22Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,betmgm,player_reception_yds,Xavier Worthy,Over,12.5,-111,2026-12-22T01:09:22Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,betmgm,player_reception_yds,Xavier Worthy,Under,12.5,-120,2026-12-22T01:09:22Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,betmgm,player_reception_yds,Emmett Johnson,Over,13.5,-125,2026-12-22T01:09:22Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,betmgm,player_reception_yds,Emmett Johnson,Under,13.5,-105,2026-12-22T01:09:22Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,betmgm,player_reception_yds,Travis Kelce,Over,41.5,-115,2026-12-22T01:09:22Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,betmgm,player_reception_yds,Travis Kelce,Under,41.5,-115,2026-12-22T01:09:22Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,betmgm,player_reception_yds,Noah Gray,Over,10.5,-125,2026-12-22T01:09:22Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,betmgm,player_reception_yds,Noah Gray,Under,10.5,-105,2026-12-22T01:09:22Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,betmgm,player_reception_yds,Hunter Henry,Over,24.5,-150,2026-12-22T01:09:22Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,betmgm,player_reception_yds,Hunter Henry,Under,24.5,110,2026-12-22T01:09:22Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,betmgm,player_reception_yds,Eli Raridon,Over,15.5,-135,2026-12-22T01:09:22Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,betmgm,player_reception_yds,Eli Raridon,Under,15.5,100,2026-12-22T01:09:22Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,betmgm,player_reception_yds,Cyrus Allen,Over,18.5,-115,2026-12-22T01:09:22Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,betmgm,player_reception_yds,Cyrus Allen,Under,18.5,-115,2026-12-22T01:09:22Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,betmgm,player_reception_yds,Rhamondre Stevenson,Over,18.5,-115,2026-12-22T01:09:22Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,betmgm,player_reception_yds,Rhamondre Stevenson,Under,18.5,-115,2026-12-22T01:09:22Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,betmgm,player_reception_yds,Mack Hollins,Over,26.5,-120,2026-12-22T01:09:22Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,betmgm,player_reception_yds,Mack Hollins,Under,26.5,-111,2026-12-22T01:09:22Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,betmgm,player_reception_yds,Romeo Doubs,Over,23.5,-140,2026-12-22T01:09:22Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,betmgm,player_reception_yds,Romeo Doubs,Under,23.5,105,2026-12-22T01:09:22Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,betmgm,player_rush_yds,Tommy DeVito,Over,15.5,-115,2026-12-22T01:09:22Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,betmgm,player_rush_yds,Tommy DeVito,Under,15.5,-115,2026-12-22T01:09:22Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,betmgm,player_rush_yds,Kenneth Walker III,Over,88.5,-115,2026-12-22T01:09:22Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,betmgm,player_rush_yds,Kenneth Walker III,Under,88.5,-115,2026-12-22T01:09:22Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,betmgm,player_rush_yds,Rhamondre Stevenson,Over,50.5,-120,2026-12-22T01:09:22Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,betmgm,player_rush_yds,Rhamondre Stevenson,Under,50.5,-111,2026-12-22T01:09:22Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,betmgm,player_rush_yds,Emmett Johnson,Over,16.5,-105,2026-12-22T01:09:22Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,betmgm,player_rush_yds,Emmett Johnson,Under,16.5,-125,2026-12-22T01:09:22Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,betmgm,player_rush_yds,Corey Kiner,Over,17.5,-111,2026-12-22T01:09:22Z
+2026-12-22T01:10:02Z,2026-12-22T01:17:00Z,7.0,b2759105c27a25289ea1938f290c50fd,New England Patriots,Kansas City Chiefs,betmgm,player_rush_yds,Corey Kiner,Under,17.5,-118,2026-12-22T01:09:22Z
